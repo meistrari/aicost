@@ -11083,22 +11083,22 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.00000528,
-                    "cacheCreationInputCost": 0.0000066,
-                    "cacheReadInputCost": 5.28e-7,
-                    "outputCost": 0.00002376
+                    "inputCost": 0.0000054,
+                    "cacheCreationInputCost": 0.00000675,
+                    "cacheReadInputCost": 5.4e-7,
+                    "outputCost": 0.0000243
                 }
             ],
             "maxTokens": null,
             "name": "us-gov.openai.gpt-5.6-terra",
             "type": "chat",
-            "inputCost": 0.00000264,
+            "inputCost": 0.0000027,
             "inputCostUnit": "token",
-            "outputCost": 0.00001584,
+            "outputCost": 0.0000162,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.64e-7,
+            "cacheReadInputCost": 2.7e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000033,
+            "cacheCreationInputCost": 0.000003375,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
@@ -11155,22 +11155,22 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 5.28e-7,
-                    "cacheCreationInputCost": 6.6e-7,
-                    "cacheReadInputCost": 5.28e-8,
-                    "outputCost": 0.000002376
+                    "inputCost": 5.4e-7,
+                    "cacheCreationInputCost": 6.75e-7,
+                    "cacheReadInputCost": 5.4e-8,
+                    "outputCost": 0.00000243
                 }
             ],
             "maxTokens": null,
             "name": "us-gov.openai.gpt-5.6-luna",
             "type": "chat",
-            "inputCost": 2.64e-7,
+            "inputCost": 2.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.000001584,
+            "outputCost": 0.00000162,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.64e-8,
+            "cacheReadInputCost": 2.7e-8,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 3.3e-7,
+            "cacheCreationInputCost": 3.375e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
         },
@@ -11201,11 +11201,11 @@
             "maxTokens": null,
             "name": "us-gov.openai.gpt-5.4",
             "type": "chat",
-            "inputCost": 0.0000033,
+            "inputCost": 0.000003375,
             "inputCostUnit": "token",
-            "outputCost": 0.0000198,
+            "outputCost": 0.00002025,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.3e-7,
+            "cacheReadInputCost": 3.375e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -50412,37 +50412,37 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 5e-8,
-                    "inputAudioCost": 0.000001,
-                    "inputCost": 0.000001,
-                    "outputCost": 0.000005
+                    "cacheReadInputCost": 1e-7,
+                    "inputAudioCost": 0.000002,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.8e-7,
-                    "inputAudioCost": 0.0000036,
-                    "inputCost": 0.0000036,
-                    "outputCost": 0.000018
+                    "cacheReadInputCost": 3.6e-7,
+                    "inputAudioCost": 0.0000072,
+                    "inputCost": 0.0000072,
+                    "outputCost": 0.000036
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 0.000002
+                    "inputAudioCost": 0.000004
                 }
             ],
             "maxTokens": null,
             "name": "gemini-4-carbon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "tokenPricing": [
@@ -51412,37 +51412,37 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 5e-8,
-                    "inputAudioCost": 0.000001,
-                    "inputCost": 0.000001,
-                    "outputCost": 0.000005
+                    "cacheReadInputCost": 1e-7,
+                    "inputAudioCost": 0.000002,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.8e-7,
-                    "inputAudioCost": 0.0000036,
-                    "inputCost": 0.0000036,
-                    "outputCost": 0.000018
+                    "cacheReadInputCost": 3.6e-7,
+                    "inputAudioCost": 0.0000072,
+                    "inputCost": 0.0000072,
+                    "outputCost": 0.000036
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 0.000002
+                    "inputAudioCost": 0.000004
                 }
             ],
             "maxTokens": null,
             "name": "vertex_ai/gemini-4-argon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "tokenPricing": [
@@ -51500,37 +51500,37 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 5e-8,
-                    "inputAudioCost": 0.000001,
-                    "inputCost": 0.000001,
-                    "outputCost": 0.000005
+                    "cacheReadInputCost": 1e-7,
+                    "inputAudioCost": 0.000002,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.8e-7,
-                    "inputAudioCost": 0.0000036,
-                    "inputCost": 0.0000036,
-                    "outputCost": 0.000018
+                    "cacheReadInputCost": 3.6e-7,
+                    "inputAudioCost": 0.0000072,
+                    "inputCost": 0.0000072,
+                    "outputCost": 0.000036
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 0.000002
+                    "inputAudioCost": 0.000004
                 }
             ],
             "maxTokens": null,
             "name": "vertex_ai/gemini-4-carbon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "tokenPricing": [
@@ -76449,22 +76449,22 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.00000528,
-                    "cacheCreationInputCost": 0.0000066,
-                    "cacheReadInputCost": 5.28e-7,
-                    "outputCost": 0.00002376
+                    "inputCost": 0.0000054,
+                    "cacheCreationInputCost": 0.00000675,
+                    "cacheReadInputCost": 5.4e-7,
+                    "outputCost": 0.0000243
                 }
             ],
             "maxTokens": null,
             "name": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra",
             "type": "responses",
-            "inputCost": 0.00000264,
+            "inputCost": 0.0000027,
             "inputCostUnit": "token",
-            "outputCost": 0.00001584,
+            "outputCost": 0.0000162,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.64e-7,
+            "cacheReadInputCost": 2.7e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000033,
+            "cacheCreationInputCost": 0.000003375,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
@@ -76505,22 +76505,22 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 5.28e-7,
-                    "cacheCreationInputCost": 6.6e-7,
-                    "cacheReadInputCost": 5.28e-8,
-                    "outputCost": 0.000002376
+                    "inputCost": 5.4e-7,
+                    "cacheCreationInputCost": 6.75e-7,
+                    "cacheReadInputCost": 5.4e-8,
+                    "outputCost": 0.00000243
                 }
             ],
             "maxTokens": null,
             "name": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna",
             "type": "responses",
-            "inputCost": 2.64e-7,
+            "inputCost": 2.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.000001584,
+            "outputCost": 0.00000162,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.64e-8,
+            "cacheReadInputCost": 2.7e-8,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 3.3e-7,
+            "cacheCreationInputCost": 3.375e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
         },
@@ -76528,11 +76528,11 @@
             "maxTokens": null,
             "name": "bedrock_mantle/us-gov-west-1/openai.gpt-5.4",
             "type": "responses",
-            "inputCost": 0.0000033,
+            "inputCost": 0.000003375,
             "inputCostUnit": "token",
-            "outputCost": 0.0000198,
+            "outputCost": 0.00002025,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.3e-7,
+            "cacheReadInputCost": 3.375e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -76820,11 +76820,11 @@
             "maxTokens": null,
             "name": "bedrock_mantle/us-gov-east-1/openai.gpt-5.4",
             "type": "responses",
-            "inputCost": 0.0000033,
+            "inputCost": 0.000003375,
             "inputCostUnit": "token",
-            "outputCost": 0.0000198,
+            "outputCost": 0.00002025,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.3e-7,
+            "cacheReadInputCost": 3.375e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -76835,22 +76835,22 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.00000528,
-                    "cacheCreationInputCost": 0.0000066,
-                    "cacheReadInputCost": 5.28e-7,
-                    "outputCost": 0.00002376
+                    "inputCost": 0.0000054,
+                    "cacheCreationInputCost": 0.00000675,
+                    "cacheReadInputCost": 5.4e-7,
+                    "outputCost": 0.0000243
                 }
             ],
             "maxTokens": null,
             "name": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra",
             "type": "responses",
-            "inputCost": 0.00000264,
+            "inputCost": 0.0000027,
             "inputCostUnit": "token",
-            "outputCost": 0.00001584,
+            "outputCost": 0.0000162,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.64e-7,
+            "cacheReadInputCost": 2.7e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000033,
+            "cacheCreationInputCost": 0.000003375,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
@@ -76859,22 +76859,22 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 5.28e-7,
-                    "cacheCreationInputCost": 6.6e-7,
-                    "cacheReadInputCost": 5.28e-8,
-                    "outputCost": 0.000002376
+                    "inputCost": 5.4e-7,
+                    "cacheCreationInputCost": 6.75e-7,
+                    "cacheReadInputCost": 5.4e-8,
+                    "outputCost": 0.00000243
                 }
             ],
             "maxTokens": null,
             "name": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna",
             "type": "responses",
-            "inputCost": 2.64e-7,
+            "inputCost": 2.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.000001584,
+            "outputCost": 0.00000162,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.64e-8,
+            "cacheReadInputCost": 2.7e-8,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 3.3e-7,
+            "cacheCreationInputCost": 3.375e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
         },
