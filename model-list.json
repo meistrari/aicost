@@ -52531,15 +52531,15 @@
             "maxTokens": null,
             "name": "github_copilot/gemini-4-carbon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "maxTokens": null,
@@ -64026,15 +64026,15 @@
             "maxTokens": null,
             "name": "replicate/google/gemini-4-carbon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
             "cacheReadInputCost": null,
             "cacheReadInputCostUnit": null,
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         }
     ],
     "resetdata": [
@@ -92359,15 +92359,15 @@
             "maxTokens": null,
             "name": "opencode_go/gemini-4-argon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "maxTokens": null,
