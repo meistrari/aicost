@@ -1,5 +1,5 @@
-// Last updated: 2026-12-01T06:14:09.580Z
-// Next update: 2026-12-01T12:14:09.580Z
+// Last updated: 2026-12-01T12:11:54.618Z
+// Next update: 2026-12-01T18:11:54.618Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "typesafe" | "gemini-api"
 
@@ -34465,166 +34465,166 @@ const provider16 = [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 2e-7,
-                    "cacheCreationInputCost": 0.0000025,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheReadInputCost": 2.5e-7,
+                    "cacheCreationInputCost": 0.000003125,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 272000,
-                    "cacheReadInputCost": 4e-7,
-                    "cacheCreationInputCost": 0.000005,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheReadInputCost": 5e-7,
+                    "cacheCreationInputCost": 0.00000625,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.000005,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost12h": 0.00000625,
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00001,
-                    "cacheCreationInputCost": 0.000005,
-                    "cacheReadInputCost": 4e-7,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheCreationInputCost12h": 0.0000125,
+                    "cacheCreationInputCost": 0.00000625,
+                    "cacheReadInputCost": 5e-7,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
-                },
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00004,
-                    "cacheCreationInputCost": 0.00002,
-                    "cacheReadInputCost": 0.0000016,
-                    "inputCost": 0.000016,
+                    "cacheCreationInputCost12h": 0.000025,
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
                     "outputCost": 0.00006
                 },
                 {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.00005,
+                    "cacheCreationInputCost": 0.000025,
+                    "cacheReadInputCost": 0.000002,
+                    "inputCost": 0.00002,
+                    "outputCost": 0.00009
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.00001
+                    "cacheCreationInputCost12h": 0.0000125
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost12h": 0.000025,
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "gpt-5.6",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.000005,
-                    "cacheReadInputCost": 2e-7,
-                    "cacheCreationInputCost": 0.0000025,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost12h": 0.00000625,
+                    "cacheReadInputCost": 2.5e-7,
+                    "cacheCreationInputCost": 0.000003125,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00001,
-                    "cacheReadInputCost": 4e-7,
-                    "cacheCreationInputCost": 0.000005,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheCreationInputCost12h": 0.0000125,
+                    "cacheReadInputCost": 5e-7,
+                    "cacheCreationInputCost": 0.00000625,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.000005,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost12h": 0.00000625,
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00001,
-                    "cacheCreationInputCost": 0.000005,
-                    "cacheReadInputCost": 4e-7,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheCreationInputCost12h": 0.0000125,
+                    "cacheCreationInputCost": 0.00000625,
+                    "cacheReadInputCost": 5e-7,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
-                },
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00004,
-                    "cacheCreationInputCost": 0.00002,
-                    "cacheReadInputCost": 0.0000016,
-                    "inputCost": 0.000016,
+                    "cacheCreationInputCost12h": 0.000025,
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
                     "outputCost": 0.00006
                 },
                 {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.00005,
+                    "cacheCreationInputCost": 0.000025,
+                    "cacheReadInputCost": 0.000002,
+                    "inputCost": 0.00002,
+                    "outputCost": 0.00009
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.00001
+                    "cacheCreationInputCost12h": 0.0000125
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost12h": 0.000025,
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -34876,48 +34876,48 @@ const provider16 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "daybreak-blue-latest",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "gpt-daybreak-blue-latest",
             "type": "responses",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "maxTokens": null,
