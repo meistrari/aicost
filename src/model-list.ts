@@ -1,5 +1,5 @@
-// Last updated: 2026-12-02T00:19:14.956Z
-// Next update: 2026-12-02T06:19:14.956Z
+// Last updated: 2026-12-02T06:13:49.721Z
+// Next update: 2026-12-02T12:13:49.721Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "typesafe" | "gemini-api"
 
@@ -40039,40 +40039,40 @@ const provider21 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000800002,
-                    "outputCost": 0.00004000003,
-                    "cacheReadInputCost": 8.0003e-7,
-                    "cacheCreationInputCost": 0.00000999999
+                    "inputCost": 0.00000999999,
+                    "outputCost": 0.00006000001,
+                    "cacheReadInputCost": 0.00000100002,
+                    "cacheCreationInputCost": 0.00001249997
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.00001599997,
-                    "outputCost": 0.00006000001,
-                    "cacheReadInputCost": 0.00000159999,
-                    "cacheCreationInputCost": 0.00001999998
+                    "inputCost": 0.00001999998,
+                    "outputCost": 0.0000899997,
+                    "cacheReadInputCost": 0.00000199997,
+                    "cacheCreationInputCost": 0.00002500001
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00000999999,
-                    "cacheReadInputCost": 8.0003e-7,
-                    "inputCost": 0.00000800002,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.00001249997,
+                    "cacheReadInputCost": 0.00000100002,
+                    "inputCost": 0.00000999999,
+                    "outputCost": 0.00004499999
                 }
             ],
             "maxTokens": null,
             "name": "databricks/databricks-gpt-5-6-sol",
             "type": "chat",
-            "inputCost": 0.00000400001,
+            "inputCost": 0.00000500003,
             "inputCostUnit": "token",
-            "outputCost": 0.00001999998,
+            "outputCost": 0.00002999997,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.9998e-7,
+            "cacheReadInputCost": 5.0001e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000500003,
+            "cacheCreationInputCost": 0.00000625002,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -40583,24 +40583,24 @@ const provider21 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000450002,
-                    "outputCost": 0.00002250003,
-                    "cacheReadInputCost": 2.2498e-7,
-                    "cacheCreationInputCost": 0.00000450002
+                    "inputCost": 0.00000899997,
+                    "outputCost": 0.00004499999,
+                    "cacheReadInputCost": 4.5003e-7,
+                    "cacheCreationInputCost": 0.00000899997
                 }
             ],
             "maxTokens": null,
             "name": "databricks/databricks-gemini-4-argon",
             "type": "chat",
-            "inputCost": 0.00000249998,
+            "inputCost": 0.00000500003,
             "inputCostUnit": "token",
-            "outputCost": 0.00001249997,
+            "outputCost": 0.00002500001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.2502e-7,
+            "cacheReadInputCost": 2.4997e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000249998,
+            "cacheCreationInputCost": 0.00000500003,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 3
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -40913,48 +40913,48 @@ const provider21 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.00000450002,
-                    "cacheReadInputCost": 2.2498e-7,
-                    "inputCost": 0.00000450002,
-                    "outputCost": 0.00002250003
+                    "cacheCreationInputCost": 0.00000899997,
+                    "cacheReadInputCost": 4.5003e-7,
+                    "inputCost": 0.00000899997,
+                    "outputCost": 0.00004499999
                 }
             ],
             "maxTokens": null,
             "name": "databricks/databricks-gemini-4-carbon",
             "type": "chat",
-            "inputCost": 0.00000249998,
+            "inputCost": 0.00000500003,
             "inputCostUnit": "token",
-            "outputCost": 0.00001249997,
+            "outputCost": 0.00002500001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.2502e-7,
+            "cacheReadInputCost": 2.4997e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000249998,
+            "cacheCreationInputCost": 0.00000500003,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 3
+            "priceTier": 5
         },
         {
             "tokenPricing": [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.00000450002,
-                    "cacheReadInputCost": 2.2498e-7,
-                    "inputCost": 0.00000450002,
-                    "outputCost": 0.00002250003
+                    "cacheCreationInputCost": 0.00000899997,
+                    "cacheReadInputCost": 4.5003e-7,
+                    "inputCost": 0.00000899997,
+                    "outputCost": 0.00004499999
                 }
             ],
             "maxTokens": null,
             "name": "databricks/system.ai.gemini-4-carbon",
             "type": "chat",
-            "inputCost": 0.00000249998,
+            "inputCost": 0.00000500003,
             "inputCostUnit": "token",
-            "outputCost": 0.00001249997,
+            "outputCost": 0.00002500001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.2502e-7,
+            "cacheReadInputCost": 2.4997e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000249998,
+            "cacheCreationInputCost": 0.00000500003,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 3
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -41085,16 +41085,26 @@ const provider21 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.00000675003,
+                    "cacheReadInputCost": 3.3747e-7,
+                    "inputCost": 0.00000675003,
+                    "outputCost": 0.00003375001
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/system.ai.gemini-4-neon",
             "type": "chat",
-            "inputCost": 0.000003,
+            "inputCost": 0.00000374997,
             "inputCostUnit": "token",
-            "outputCost": 0.000015,
+            "outputCost": 0.00001874999,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.5e-7,
+            "cacheReadInputCost": 1.8753e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000003,
+            "cacheCreationInputCost": 0.00000374997,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
