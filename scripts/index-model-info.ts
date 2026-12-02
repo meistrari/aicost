@@ -10,6 +10,7 @@ type OutputCostUnit = 'token' | 'request' | 'image' | null
 type CacheInputCostUnit = 'token' | null
 
 export type RawModel = {
+    introductoryPricing?: { validUntil: string, costMultiplier: number }
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
     litellm_provider?: string
@@ -33,6 +34,7 @@ type RawModelIndex = Record<string, RawModel>
 
 type IndexedModel = {
     nonGlobalCostMultiplier?: number
+    introductoryPricing?: { validUntil: string, costMultiplier: number }
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
     maxTokens: number | null
@@ -270,6 +272,7 @@ export function buildModelPerProvider(modelIndex: RawModelIndex): Record<string,
         const priceTier = calculatePriceTier(inputCost, outputCost, inputCostUnit, outputCostUnit)
 
         const structured: IndexedModel = {
+            ...(model.introductoryPricing ? { introductoryPricing: model.introductoryPricing } : {}),
             ...(model.pricingValidUntil ? { pricingValidUntil: model.pricingValidUntil } : {}),
             ...(model.tokenPricing?.length ? { tokenPricing: model.tokenPricing } : {}),
             maxTokens: toNullableNumber(model.max_tokens),

@@ -1,5 +1,5 @@
-// Last updated: 2026-12-02T18:09:07.988Z
-// Next update: 2026-12-03T00:09:07.988Z
+// Last updated: 2026-12-02T21:11:48.997Z
+// Next update: 2026-12-03T03:11:48.997Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "typesafe" | "gemini-api"
 
@@ -50427,36 +50427,39 @@ const provider30 = [
             "priceTier": 3
         },
         {
+            "introductoryPricing": {
+                "validUntil": "2026-12-01T00:00:00Z",
+                "costMultiplier": 0.5
+            },
             "tokenPricing": [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.000001,
-                    "outputCost": 0.000005,
-                    "cacheReadInputCost": 5e-8
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001,
+                    "cacheReadInputCost": 1e-7
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.0000036,
-                    "outputCost": 0.000018,
-                    "cacheReadInputCost": 1.8e-7
+                    "inputCost": 0.0000072,
+                    "outputCost": 0.000036,
+                    "cacheReadInputCost": 3.6e-7
                 }
             ],
             "maxTokens": 1048576,
             "name": "gemini-4-argon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "pricingValidUntil": "2026-12-01T00:00:00Z"
+            "priceTier": 4,
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
@@ -96799,49 +96802,52 @@ const provider122 = [
             "priceTier": 3
         },
         {
-            "pricingValidUntil": "2026-12-01T00:00:00Z",
+            "introductoryPricing": {
+                "validUntil": "2026-12-01T00:00:00Z",
+                "costMultiplier": 0.5
+            },
             "tokenPricing": [
                 {
                     "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000004,
+                    "outputCost": 0.00002,
+                    "cacheReadInputCost": 2.0000000000000002e-7
+                },
+                {
+                    "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "inputCost": 0.000002,
                     "outputCost": 0.00001,
                     "cacheReadInputCost": 1.0000000000000001e-7
                 },
                 {
-                    "serviceTier": "batch",
-                    "aboveInputTokens": 0,
-                    "inputCost": 0.000001,
-                    "outputCost": 0.000005,
-                    "cacheReadInputCost": 5.0000000000000004e-8
-                },
-                {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.000001,
-                    "outputCost": 0.000005,
-                    "cacheReadInputCost": 5.0000000000000004e-8
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001,
+                    "cacheReadInputCost": 1.0000000000000001e-7
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.0000036000000000000003,
-                    "outputCost": 0.000018,
-                    "cacheReadInputCost": 1.8e-7
+                    "inputCost": 0.0000072000000000000005,
+                    "outputCost": 0.000036,
+                    "cacheReadInputCost": 3.6e-7
                 }
             ],
             "maxTokens": null,
             "name": "gemini-4-argon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.0000000000000001e-7,
+            "cacheReadInputCost": 2.0000000000000002e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "pricingValidUntil": "2027-01-01T00:00:00Z",

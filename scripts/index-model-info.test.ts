@@ -66,9 +66,9 @@ describe('manual model additions', () => {
         expect(result['vertex-ai']?.map(model => model.name)).toEqual(['gemini-3.7-flash', 'gemini-4-argon'])
         expect(result['vertex-ai']?.[1]).toMatchObject({
             maxTokens: 1048576,
-            inputCost: 0.000002,
-            outputCost: 0.00001,
-            cacheReadInputCost: 0.0000001,
+            inputCost: 0.000004,
+            outputCost: 0.00002,
+            cacheReadInputCost: 0.0000002,
             cacheReadInputCostUnit: 'token',
         })
     })
