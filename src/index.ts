@@ -32,7 +32,6 @@ export type GoogleUsageMetadata = {
 
 type ProviderModel = {
     nonGlobalCostMultiplier?: number
-    introductoryPricing?: { validUntil: string, costMultiplier: number }
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
     maxTokens: number | null
@@ -74,12 +73,6 @@ function isProviderModel(model: unknown): model is ProviderModel {
     const candidate = model as Partial<ProviderModel>
     return typeof candidate.name === 'string' && typeof candidate.type === 'string'
         && (candidate.nonGlobalCostMultiplier === undefined || (typeof candidate.nonGlobalCostMultiplier === 'number' && Number.isFinite(candidate.nonGlobalCostMultiplier) && candidate.nonGlobalCostMultiplier > 0))
-        && (candidate.introductoryPricing === undefined || (candidate.introductoryPricing !== null
-            && typeof candidate.introductoryPricing.validUntil === 'string'
-            && Number.isFinite(Date.parse(candidate.introductoryPricing.validUntil))
-            && typeof candidate.introductoryPricing.costMultiplier === 'number'
-            && Number.isFinite(candidate.introductoryPricing.costMultiplier)
-            && candidate.introductoryPricing.costMultiplier > 0))
         && (candidate.pricingValidUntil === undefined || (typeof candidate.pricingValidUntil === 'string' && Number.isFinite(Date.parse(candidate.pricingValidUntil))))
 }
 
@@ -101,7 +94,6 @@ function preservesGooglePricingDimensions(list: AICostModelListGeneric): boolean
     return ['gemini-api', 'vertex-ai'].every(provider => (bundled[provider] ?? []).every((model) => {
         const remote = list[provider]?.find(candidate => candidate.name === model.name)
         return (provider !== 'gemini-api' || remote?.tokenPricing?.length)
-            && (model.introductoryPricing === undefined || remote?.introductoryPricing !== undefined)
             && (model.nonGlobalCostMultiplier === undefined || remote?.nonGlobalCostMultiplier !== undefined)
             && (model.tokenPricing ?? []).every((tier) => {
                 if (tier.inputAudioCost === undefined && tier.cacheReadAudioCost === undefined)
@@ -242,18 +234,12 @@ export async function calculateCost<P extends LooseString<AICostModelProvider>>(
         throw new Error('Invalid pricing date')
     if (modelInfo.pricingValidUntil && pricingTime >= Date.parse(modelInfo.pricingValidUntil))
         throw new Error(`Expired pricing for ${options.provider}/${options.model}; refresh rates before pricing this request`)
-    const introductoryPricing = modelInfo.introductoryPricing
-    const introductoryMultiplier = introductoryPricing && pricingTime < Date.parse(introductoryPricing.validUntil)
-        ? introductoryPricing.costMultiplier
-        : 1
     let regionalMultiplier = 1
     if (pricingProvider === 'vertex-ai' && options.region !== undefined && options.region !== 'global') {
         if (!options.region || modelInfo.nonGlobalCostMultiplier === undefined)
             throw new Error(`No regional pricing for ${options.provider}/${options.model} in ${options.region}`)
         regionalMultiplier = modelInfo.nonGlobalCostMultiplier
     }
-
-    regionalMultiplier *= introductoryMultiplier
 
     const metadata = options.usageMetadata
     const promptTokens = toNonNegativeAmount(metadata?.promptTokenCount, options.inputAmount)

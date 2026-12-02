@@ -10,7 +10,6 @@ type OutputCostUnit = 'token' | 'request' | 'image' | null
 type CacheInputCostUnit = 'token' | null
 
 export type RawModel = {
-    introductoryPricing?: { validUntil: string, costMultiplier: number }
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
     litellm_provider?: string
@@ -34,7 +33,6 @@ type RawModelIndex = Record<string, RawModel>
 
 type IndexedModel = {
     nonGlobalCostMultiplier?: number
-    introductoryPricing?: { validUntil: string, costMultiplier: number }
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
     maxTokens: number | null
@@ -216,7 +214,11 @@ function calculatePriceTier(inputCost: number | null, outputCost: number | null,
 }
 
 export function buildModelPerProvider(modelIndex: RawModelIndex): Record<string, IndexedModel[]> {
-    const modelList = Object.entries(modelIndex).map(([name, model]) => ({ name, model }))
+    const modelList = Object.entries(modelIndex).map(([name, model]) =>
+        model.litellm_provider === 'gemini' && name === 'gemini/gemini-4-argon'
+            ? { name: 'gemini-4-argon', model: { ...model, litellm_provider: 'gemini-api' } }
+            : { name, model },
+    )
 
     return modelList.reduce<Record<string, IndexedModel[]>>((acc, { model, name }) => {
         const litellmProvider = model.litellm_provider
@@ -272,7 +274,6 @@ export function buildModelPerProvider(modelIndex: RawModelIndex): Record<string,
         const priceTier = calculatePriceTier(inputCost, outputCost, inputCostUnit, outputCostUnit)
 
         const structured: IndexedModel = {
-            ...(model.introductoryPricing ? { introductoryPricing: model.introductoryPricing } : {}),
             ...(model.pricingValidUntil ? { pricingValidUntil: model.pricingValidUntil } : {}),
             ...(model.tokenPricing?.length ? { tokenPricing: model.tokenPricing } : {}),
             maxTokens: toNullableNumber(model.max_tokens),
@@ -306,7 +307,10 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
             byName.set(model.name, model)
         result[provider] = [...byName.values()]
     }
-    result['gemini-api'] = buildModelPerProvider(geminiApiModels)['gemini-api'] ?? []
+    const geminiModels = new Map((result['gemini-api'] ?? []).map(model => [model.name, model]))
+    for (const model of buildModelPerProvider(geminiApiModels)['gemini-api'] ?? [])
+        geminiModels.set(model.name, model)
+    result['gemini-api'] = [...geminiModels.values()]
     const vertexModels = new Map((result['vertex-ai'] ?? []).map(model => [model.name, model]))
     for (const model of result.vertex_ai ?? []) {
         if (!model.name.startsWith('vertex_ai/gemini-'))

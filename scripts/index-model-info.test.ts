@@ -58,19 +58,19 @@ describe('manual model additions', () => {
         expect(mergeAdditionalModels({}).typesafe?.[0]?.outputCost).toBe(0)
     })
 
-    it('adds Gemini 4 Argon under its bare Vertex AI name', () => {
-        const upstream = buildModelPerProvider({
-            'gemini-3.7-flash': { litellm_provider: 'vertex_ai-language-models', mode: 'chat', input_cost_per_token: 1 },
-        })
-        const result = mergeAdditionalModels(upstream)
-        expect(result['vertex-ai']?.map(model => model.name)).toEqual(['gemini-3.7-flash', 'gemini-4-argon'])
-        expect(result['vertex-ai']?.[1]).toMatchObject({
-            maxTokens: 1048576,
-            inputCost: 0.000004,
-            outputCost: 0.00002,
-            cacheReadInputCost: 0.0000002,
-            cacheReadInputCostUnit: 'token',
-        })
+    it('refreshes Argon aliases from upstream prices without manual overrides', () => {
+        for (const price of [0.000004, 0.000008]) {
+            const upstream = buildModelPerProvider({
+                'vertex_ai/gemini-4-argon': { litellm_provider: 'vertex_ai', mode: 'chat', input_cost_per_token: price },
+                'gemini/gemini-4-argon': { litellm_provider: 'gemini', mode: 'chat', input_cost_per_token: price * 2 },
+            })
+            const result = mergeAdditionalModels(upstream)
+            expect(result['vertex-ai']?.find(model => model.name === 'gemini-4-argon')).toMatchObject({ inputCost: price })
+            expect(result['gemini-api']?.find(model => model.name === 'gemini-4-argon')).toMatchObject({ inputCost: price * 2 })
+            expect(result['vertex-ai']?.find(model => model.name === 'gemini-4-argon')?.pricingValidUntil).toBeUndefined()
+            expect(result['gemini-api']?.find(model => model.name === 'gemini-4-argon')?.pricingValidUntil).toBeUndefined()
+            expect(mergeAdditionalModels(result)).toEqual(result)
+        }
     })
 
     it('keeps the generated JSON and TypeScript catalogs consistent', async () => {

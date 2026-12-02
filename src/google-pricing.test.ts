@@ -73,7 +73,7 @@ describe('Google backend and endpoint prices', () => {
         expect(await calculateCost({ ...request, ...model, usageMetadata: { trafficType: 'UNKNOWN' } }).then(() => null, (error: Error) => error.message)).toContain('Unsupported Google traffic type')
     })
 
-    it('uses canonical Vertex pricing across the introductory boundary for prefixed Gemini names', async () => {
+    it('uses canonical upstream Vertex pricing for prefixed Gemini names', async () => {
         const usage = { ...request, region: 'us-east1', usageMetadata: { promptTokenCount: 1000, trafficType: 'ON_DEMAND_PRIORITY' } }
         const alias = { ...usage, provider: 'vertex_ai' as const, model: 'vertex_ai/gemini-4-argon' as const }
         expect(await calculateCost(alias)).toEqual(await calculateCost({ ...usage, provider: 'vertex-ai', model: 'gemini-4-argon' }))
@@ -115,9 +115,9 @@ describe('Google backend and endpoint prices', () => {
 
     it('applies the endpoint premium to priority Argon rather than standard global rates', async () => {
         const cost = await calculateCost({ ...request, provider: 'vertex-ai', model: 'gemini-4-argon', region: 'us-central1', serviceTier: 'priority' })
-        expect(cost.inputCost).toBeCloseTo(0.00396, 12)
-        expect(cost.cacheReadInputCost).toBeCloseTo(0.000396, 12)
-        expect(cost.outputCost).toBeCloseTo(0.00198, 12)
+        expect(cost.inputCost).toBeCloseTo(0.00792, 12)
+        expect(cost.cacheReadInputCost).toBeCloseTo(0.000792, 12)
+        expect(cost.outputCost).toBeCloseTo(0.00396, 12)
     })
 
     it('rejects an unverified regional endpoint or a model missing from the direct API catalog', async () => {
@@ -192,29 +192,20 @@ describe('Google backend and endpoint prices', () => {
         expect(await calculateCost({ ...base, serviceTier: 'standard', usageMetadata: { serviceTier: 'PRIORITY' } }).then(() => null, (error: Error) => error.message)).toContain('Conflicting')
     })
 
-    it('switches Argon prices at the boundary while retaining historical rates', async () => {
-        const base = { ...request, provider: 'gemini-api', model: 'gemini-4-argon' }
-        expect((await calculateCost({ ...base, pricingDate: '2026-12-01T00:00:00Z' })).inputCost).toBeCloseTo(0.004, 12)
-        const cost = await calculateCost({ ...base, pricingDate: '2026-11-30T23:59:59Z' })
-        expect(cost.inputCost).toBeCloseTo(0.002, 12)
+    it('stops expired introductory prices while allowing an original pre-expiry request timestamp', async () => {
+        const base = { ...request, provider: 'gemini-api', model: 'gemini-3.8-flash' }
+        expect(await calculateCost({ ...base, pricingDate: '2027-01-01T00:00:00Z' }).then(() => null, (error: Error) => error.message)).toContain('Expired pricing')
+        const cost = await calculateCost({ ...base, pricingDate: '2026-12-31T23:59:59Z' })
+        expect(cost.inputCost).toBeCloseTo(0.00075, 12)
         expect(await calculateCost({ ...base, pricingDate: 'invalid' }).then(() => null, (error: Error) => error.message)).toContain('Invalid pricing date')
     })
 })
 
-for (const provider of ['gemini-api', 'vertex-ai'] as const) {
-    for (const [serviceTier, input, output, cache] of [
-        ['standard', 4, 20, 0.2],
-        ['batch', 2, 10, 0.1],
-        ['priority', 7.2, 36, 0.36],
-        ...(provider === 'gemini-api' ? [['flex', 2, 10, 0.1] as const] : []),
-    ] as const) {
-        it(`prices ${provider} Argon ${serviceTier} before and after the promotion`, async () => {
-            for (const [pricingDate, factor] of [['2026-11-30T23:59:59Z', 0.5], ['2026-12-01T00:00:00Z', 1], [undefined, 1]] as const) {
-                const cost = await calculateCost({ provider, model: 'gemini-4-argon', serviceTier, pricingDate, inputAmount: 1e6, outputAmount: 1e6, cacheReadInputTokens: 1e6 })
-                expect(cost.inputCost).toBeCloseTo(input * factor, 10)
-                expect(cost.outputCost).toBeCloseTo(output * factor, 10)
-                expect(cost.cacheReadInputCost).toBeCloseTo(cache * factor, 10)
-            }
-        })
+it('prices Argon after December 1 from the generated catalog', async () => {
+    for (const provider of ['gemini-api', 'vertex-ai'] as const) {
+        const cost = await calculateCost({ provider, model: 'gemini-4-argon', inputAmount: 1e6, outputAmount: 1e6, cacheReadInputTokens: 1e6, pricingDate: '2026-12-02' })
+        expect(cost.inputCost).toBe(4)
+        expect(cost.outputCost).toBe(20)
+        expect(cost.cacheReadInputCost).toBe(0.2)
     }
-}
+})

@@ -80,15 +80,6 @@ export const geminiApiModels: Record<string, RawModel> = {
         { input: 1.35, output: 6.75, cache: 0.135, audio: 1.35, cachedAudio: 0.135 },
         '2027-01-01T00:00:00Z',
     ),
-    // Post-introductory prices verified 2026-12-02 against the pricing page above.
-    'gemini-4-argon': {
-        ...model(
-            { input: 4, output: 20, cache: 0.2 },
-            { input: 2, output: 10, cache: 0.1 },
-            { input: 7.2, output: 36, cache: 0.36 },
-        ),
-        introductoryPricing: { validUntil: '2026-12-01T00:00:00Z', costMultiplier: 0.5 },
-    },
     'gemini-3.8-flash': model(
         { input: 0.75, output: 3.75, cache: 0.075 },
         { input: 0.375, output: 1.875, cache: 0.0375 },
