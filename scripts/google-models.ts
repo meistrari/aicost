@@ -80,12 +80,6 @@ export const geminiApiModels: Record<string, RawModel> = {
         { input: 1.35, output: 6.75, cache: 0.135, audio: 1.35, cachedAudio: 0.135 },
         '2027-01-01T00:00:00Z',
     ),
-    'gemini-4-argon': model(
-        { input: 2, output: 10, cache: 0.1 },
-        { input: 1, output: 5, cache: 0.05 },
-        { input: 3.6, output: 18, cache: 0.18 },
-        { pricingValidUntil: '2026-12-01T00:00:00Z' },
-    ),
     'gemini-3.8-flash': model(
         { input: 0.75, output: 3.75, cache: 0.075 },
         { input: 0.375, output: 1.875, cache: 0.0375 },
@@ -167,7 +161,6 @@ export const vertexNonGlobalMultipliers: Record<string, number> = {
 // Stop using introductory rates at the earliest UTC boundary instead of silently
 // extending them. This is an expiry guard, not an assertion about billing timezone.
 export const vertexPricingValidUntil: Record<string, string> = {
-    'gemini-4-argon': '2026-12-01T00:00:00Z',
     'gemini-3.8-flash': '2027-01-01T00:00:00Z',
     'gemini-3.7-flash': '2027-01-01T00:00:00Z',
     'gemini-3.6-flash': '2027-01-01T00:00:00Z',

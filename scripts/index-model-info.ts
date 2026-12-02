@@ -214,7 +214,11 @@ function calculatePriceTier(inputCost: number | null, outputCost: number | null,
 }
 
 export function buildModelPerProvider(modelIndex: RawModelIndex): Record<string, IndexedModel[]> {
-    const modelList = Object.entries(modelIndex).map(([name, model]) => ({ name, model }))
+    const modelList = Object.entries(modelIndex).map(([name, model]) =>
+        model.litellm_provider === 'gemini' && name === 'gemini/gemini-4-argon'
+            ? { name: 'gemini-4-argon', model: { ...model, litellm_provider: 'gemini-api' } }
+            : { name, model },
+    )
 
     return modelList.reduce<Record<string, IndexedModel[]>>((acc, { model, name }) => {
         const litellmProvider = model.litellm_provider
@@ -303,7 +307,10 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
             byName.set(model.name, model)
         result[provider] = [...byName.values()]
     }
-    result['gemini-api'] = buildModelPerProvider(geminiApiModels)['gemini-api'] ?? []
+    const geminiModels = new Map((result['gemini-api'] ?? []).map(model => [model.name, model]))
+    for (const model of buildModelPerProvider(geminiApiModels)['gemini-api'] ?? [])
+        geminiModels.set(model.name, model)
+    result['gemini-api'] = [...geminiModels.values()]
     const vertexModels = new Map((result['vertex-ai'] ?? []).map(model => [model.name, model]))
     for (const model of result.vertex_ai ?? []) {
         if (!model.name.startsWith('vertex_ai/gemini-'))

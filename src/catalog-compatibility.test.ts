@@ -64,7 +64,7 @@ test('refreshed permanent Google prices can remove the introductory expiry', () 
     const script = `
         const { AICostModelList } = await import(${JSON.stringify(new URL('./model-list.ts', import.meta.url).href)});
         const remote = structuredClone(AICostModelList);
-        const model = remote['gemini-api'].find(model => model.name === 'gemini-4-argon');
+        const model = remote['gemini-api'].find(model => model.name === 'gemini-3.8-flash');
         delete model.pricingValidUntil;
         model.inputCost = 4e-6;
         model.outputCost = 20e-6;
@@ -73,7 +73,7 @@ test('refreshed permanent Google prices can remove the introductory expiry', () 
         standard.outputCost = 20e-6;
         globalThis.fetch = async () => Response.json(remote);
         const { calculateCost } = await import(${JSON.stringify(new URL('./index.ts', import.meta.url).href)});
-        console.log(JSON.stringify(await calculateCost({ provider: 'gemini-api', model: 'gemini-4-argon', inputAmount: 1000, outputAmount: 100, pricingDate: '2026-12-02T00:00:00Z', strict: true })));
+        console.log(JSON.stringify(await calculateCost({ provider: 'gemini-api', model: 'gemini-3.8-flash', inputAmount: 1000, outputAmount: 100, pricingDate: '2027-01-02T00:00:00Z', strict: true })));
     `
     const result = Bun.spawnSync({ cmd: [process.execPath, '--eval', script], env: { ...process.env, NODE_ENV: 'test' }, stdout: 'pipe', stderr: 'pipe' })
     expect(result.exitCode).toBe(0)
