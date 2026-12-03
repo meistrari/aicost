@@ -1,5 +1,5 @@
-// Last updated: 2026-12-03T06:13:29.003Z
-// Next update: 2026-12-03T12:13:29.003Z
+// Last updated: 2026-12-03T12:11:43.322Z
+// Next update: 2026-12-03T18:11:43.322Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "typesafe"
 
@@ -10942,22 +10942,22 @@ const provider2 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.0000088,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "outputCost": 0.000033
+                    "inputCost": 0.000011,
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "outputCost": 0.0000495
                 }
             ],
             "maxTokens": null,
             "name": "us.openai.gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.0000044,
+            "inputCost": 0.0000055,
             "inputCostUnit": "token",
-            "outputCost": 0.000022,
+            "outputCost": 0.000033,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 5.5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000055,
+            "cacheCreationInputCost": 0.000006875,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -10966,24 +10966,24 @@ const provider2 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.000008,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "outputCost": 0.00003
+                    "inputCost": 0.00001,
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "global.openai.gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -76386,22 +76386,22 @@ const provider95 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.0000088,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "outputCost": 0.000033
+                    "inputCost": 0.000011,
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "outputCost": 0.0000495
                 }
             ],
             "maxTokens": null,
             "name": "bedrock_mantle/openai.gpt-5.6-sol",
             "type": "responses",
-            "inputCost": 0.0000044,
+            "inputCost": 0.0000055,
             "inputCostUnit": "token",
-            "outputCost": 0.000022,
+            "outputCost": 0.000033,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 5.5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000055,
+            "cacheCreationInputCost": 0.000006875,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
