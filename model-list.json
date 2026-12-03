@@ -36706,6 +36706,8 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.0001,
+                    "cacheCreationInputCost": 0.00005,
                     "cacheReadInputCost": 0.000004,
                     "inputCost": 0.00004,
                     "outputCost": 0.00015
@@ -52592,15 +52594,15 @@
             "maxTokens": null,
             "name": "github_copilot/gemini-4-argon",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.000004,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "maxTokens": null,
@@ -57949,20 +57951,6 @@
         },
         {
             "maxTokens": null,
-            "name": "mistral/zai-glm-5-4",
-            "type": "chat",
-            "inputCost": 0.0000014,
-            "inputCostUnit": "token",
-            "outputCost": 0.0000044,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 1.4e-7,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 3
-        },
-        {
-            "maxTokens": null,
             "name": "mistral/zai-glm-5-3",
             "type": "chat",
             "inputCost": 0.0000014,
@@ -57988,6 +57976,20 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "mistral/zai-glm-5-4",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1.4e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         },
         {
             "maxTokens": null,
