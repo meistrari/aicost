@@ -1,7 +1,7 @@
-// Last updated: 2026-12-04T00:20:25.920Z
-// Next update: 2026-12-04T06:20:25.920Z
+// Last updated: 2026-12-04T06:10:20.881Z
+// Next update: 2026-12-04T12:10:20.881Z
 
-export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "typesafe"
+export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "typesafe"
 
 // Generated from LiteLLM and manually maintained additions
 const provider0 = [
@@ -39177,6 +39177,16 @@ const provider20 = [
 
 const provider21 = [
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 1.75e-7,
+                    "cacheReadInputCost": 1.75e-7,
+                    "inputCost": 1.75e-7,
+                    "outputCost": 0
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-bge-large-en",
             "type": "embedding",
@@ -39849,6 +39859,16 @@ const provider21 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 2.625e-7,
+                    "cacheReadInputCost": 2.625e-7,
+                    "inputCost": 2.625e-7,
+                    "outputCost": 8.75e-7
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-gemma-3-12b",
             "type": "chat",
@@ -40325,6 +40345,16 @@ const provider21 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 2.625e-7,
+                    "cacheReadInputCost": 2.625e-7,
+                    "inputCost": 2.625e-7,
+                    "outputCost": 0.00000105
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-gpt-oss-120b",
             "type": "chat",
@@ -40339,6 +40369,16 @@ const provider21 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 1.225e-7,
+                    "cacheReadInputCost": 1.225e-7,
+                    "inputCost": 1.225e-7,
+                    "outputCost": 5.25e-7
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-gpt-oss-20b",
             "type": "chat",
@@ -40356,17 +40396,27 @@ const provider21 = [
             "maxTokens": null,
             "name": "databricks/databricks-grok-4-6",
             "type": "chat",
-            "inputCost": 0.00000249998,
+            "inputCost": 0.00000199998,
             "inputCostUnit": "token",
-            "outputCost": 0.00000750001,
+            "outputCost": 0.00000600001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 6.2503e-7,
+            "cacheReadInputCost": 5.0002e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000249998,
+            "cacheCreationInputCost": 0.00000199998,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 2.275e-7,
+                    "cacheReadInputCost": 2.275e-7,
+                    "inputCost": 2.275e-7,
+                    "outputCost": 0
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-gte-large-en",
             "type": "embedding",
@@ -40443,6 +40493,16 @@ const provider21 = [
             "priceTier": 4
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 8.75e-7,
+                    "cacheReadInputCost": 8.75e-7,
+                    "inputCost": 8.75e-7,
+                    "outputCost": 0.000002625
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-llama-4-maverick",
             "type": "chat",
@@ -40457,6 +40517,16 @@ const provider21 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 2.625e-7,
+                    "cacheReadInputCost": 2.625e-7,
+                    "inputCost": 2.625e-7,
+                    "outputCost": 7.875e-7
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-meta-llama-3-1-8b-instruct",
             "type": "chat",
@@ -40471,6 +40541,16 @@ const provider21 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 8.75e-7,
+                    "cacheReadInputCost": 8.75e-7,
+                    "inputCost": 8.75e-7,
+                    "outputCost": 0.000002625
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-meta-llama-3-3-70b-instruct",
             "type": "chat",
@@ -40509,6 +40589,16 @@ const provider21 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 2.625e-7,
+                    "cacheReadInputCost": 2.625e-7,
+                    "inputCost": 2.625e-7,
+                    "outputCost": 0.0000021
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-qwen3-next-80b-a3b-instruct",
             "type": "chat",
@@ -40523,6 +40613,16 @@ const provider21 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 3.5e-8,
+                    "cacheReadInputCost": 3.5e-8,
+                    "inputCost": 3.5e-8,
+                    "outputCost": 0
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-qwen3-embedding-0-6b",
             "type": "embedding",
@@ -40612,6 +40712,16 @@ const provider21 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 5.25e-7,
+                    "cacheReadInputCost": 1.225e-8,
+                    "inputCost": 5.25e-7,
+                    "outputCost": 0.0000021
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-deepseek-v4-1-flash-1017",
             "type": "chat",
@@ -40908,16 +41018,28 @@ const provider21 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 9.9999e-7,
+                    "inputCost": 0.00000400002,
+                    "outputCost": 0.00001200002
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-grok-4-7",
             "type": "chat",
-            "inputCost": 0.00000249998,
+            "inputCost": 0.00000199998,
+            "inputCostAbove200kTokens": 0.00000400002,
             "inputCostUnit": "token",
-            "outputCost": 0.00000750001,
+            "outputCost": 0.00000600001,
+            "outputCostAbove200kTokens": 0.00001200002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 6.2503e-7,
+            "cacheReadInputCost": 5.0002e-7,
+            "cacheReadInputCostAbove200kTokens": 9.9999e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000249998,
+            "cacheCreationInputCost": 0.00000199998,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -40936,6 +41058,16 @@ const provider21 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.0000035,
+                    "cacheReadInputCost": 3.5e-7,
+                    "inputCost": 0.0000035,
+                    "outputCost": 0.0000175
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/databricks-kimi-k3-1-pro",
             "type": "chat",
@@ -55609,7 +55741,7 @@ const provider36 = [
             "inputCostUnit": "token",
             "outputCost": 0.0000044,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.4e-7,
+            "cacheReadInputCost": 1.8e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -71561,7 +71693,7 @@ const provider86 = [
             "type": "chat",
             "inputCost": 1.3e-7,
             "inputCostUnit": "token",
-            "outputCost": 6.5e-7,
+            "outputCost": 5.9e-7,
             "outputCostUnit": "token",
             "cacheReadInputCost": 2e-9,
             "cacheReadInputCostUnit": "token",
@@ -97481,6 +97613,205 @@ const provider121 = [
 const provider122 = [
         {
             "maxTokens": null,
+            "name": "lyceum/z-ai/glm-5.3",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/z-ai/glm-5.3-instant",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/z-ai/glm-5.3-flash",
+            "type": "chat",
+            "inputCost": 2e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/z-ai/glm-5.3-flash-instant",
+            "type": "chat",
+            "inputCost": 2e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/moonshotai/kimi-k3.1-pro",
+            "type": "chat",
+            "inputCost": 0.000002,
+            "inputCostUnit": "token",
+            "outputCost": 0.00001,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/moonshotai/kimi-k2.7-code",
+            "type": "chat",
+            "inputCost": 0.00000125,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000045,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3.1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/deepseek/deepseek-v4.1-flash-1017",
+            "type": "chat",
+            "inputCost": 3.3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000013,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3.3e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/deepseek/deepseek-v4.1-flash",
+            "type": "chat",
+            "inputCost": 3.3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000013,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3.3e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/deepseek/deepseek-v4-flash-0731",
+            "type": "chat",
+            "inputCost": 2.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 3e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/minimax/minimax-m3.1-flash",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/qwen/qwen3.8-27b",
+            "type": "chat",
+            "inputCost": 4e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000024,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/qwen/qwen3.8-27b-instant",
+            "type": "chat",
+            "inputCost": 4e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000024,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/qwen/qwen3.8-2.4t-a95b",
+            "type": "chat",
+            "inputCost": 0.0000025,
+            "inputCostUnit": "token",
+            "outputCost": 0.000006,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6.3e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "lyceum/qwen/qwen3-embedding-8b",
+            "type": "embedding",
+            "inputCost": 2e-8,
+            "inputCostUnit": "token",
+            "outputCost": 0,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": null,
+            "cacheReadInputCostUnit": null,
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        }
+    ] as const
+
+const provider123 = [
+        {
+            "maxTokens": null,
             "name": "jev-1.13.0",
             "type": "completion",
             "inputCost": 4.2e-8,
@@ -97618,7 +97949,8 @@ export const AICostModelList: {
     readonly "openrouter": typeof provider119
     readonly "jina_ai": typeof provider120
     readonly "huawei_maas": typeof provider121
-    readonly "typesafe": typeof provider122
+    readonly "lyceum": typeof provider122
+    readonly "typesafe": typeof provider123
 } = {
     "abliteration": provider0,
     "bedrock": provider1,
@@ -97742,5 +98074,6 @@ export const AICostModelList: {
     "openrouter": provider119,
     "jina_ai": provider120,
     "huawei_maas": provider121,
-    "typesafe": provider122,
+    "lyceum": provider122,
+    "typesafe": provider123,
 }
