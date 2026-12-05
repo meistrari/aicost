@@ -1,5 +1,5 @@
-// Last updated: 2026-12-04T18:06:58.410Z
-// Next update: 2026-12-05T00:06:58.410Z
+// Last updated: 2026-12-05T00:15:44.987Z
+// Next update: 2026-12-05T06:15:44.987Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "typesafe"
 
@@ -8639,6 +8639,20 @@ const provider2 = [
             "priceTier": 4
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.9e-7,
+                    "outputCost": 8.4e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001015,
+                    "outputCost": 0.00000294
+                }
+            ],
             "maxTokens": null,
             "name": "deepseek.v3-v1:0",
             "type": "chat",
@@ -9942,6 +9956,20 @@ const provider2 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.25e-7,
+                    "outputCost": 9e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 7.875e-7,
+                    "outputCost": 0.00000315
+                }
+            ],
             "maxTokens": null,
             "name": "qwen.qwen3-coder-480b-a35b-v1:0",
             "type": "chat",
@@ -9968,6 +9996,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.1e-7,
                     "outputCost": 4.4e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.85e-7,
+                    "outputCost": 0.00000154
                 }
             ],
             "maxTokens": null,
@@ -41022,6 +41056,7 @@ const provider21 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
+                    "cacheCreationInputCost": 0.00000400002,
                     "cacheReadInputCost": 9.9999e-7,
                     "inputCost": 0.00000400002,
                     "outputCost": 0.00001200002
@@ -41040,6 +41075,7 @@ const provider21 = [
             "cacheReadInputCostAbove200kTokens": 9.9999e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": 0.00000199998,
+            "cacheCreationInputCostAbove200kTokens": 0.00000400002,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -56110,11 +56146,11 @@ const provider40 = [
             "maxTokens": null,
             "name": "groq/openai/gpt-oss-20b",
             "type": "chat",
-            "inputCost": 7.5e-8,
+            "inputCost": 1.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 3e-7,
+            "outputCost": 3.6e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.75e-8,
+            "cacheReadInputCost": 9e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -56124,11 +56160,11 @@ const provider40 = [
             "maxTokens": null,
             "name": "groq/openai/gpt-oss-safeguard-20b",
             "type": "chat",
-            "inputCost": 7.5e-8,
+            "inputCost": 1.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 3e-7,
+            "outputCost": 3.6e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.75e-8,
+            "cacheReadInputCost": 9e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,

@@ -8632,6 +8632,20 @@
             "priceTier": 4
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.9e-7,
+                    "outputCost": 8.4e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001015,
+                    "outputCost": 0.00000294
+                }
+            ],
             "maxTokens": null,
             "name": "deepseek.v3-v1:0",
             "type": "chat",
@@ -9935,6 +9949,20 @@
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.25e-7,
+                    "outputCost": 9e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 7.875e-7,
+                    "outputCost": 0.00000315
+                }
+            ],
             "maxTokens": null,
             "name": "qwen.qwen3-coder-480b-a35b-v1:0",
             "type": "chat",
@@ -9961,6 +9989,12 @@
                     "aboveInputTokens": 0,
                     "inputCost": 1.1e-7,
                     "outputCost": 4.4e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.85e-7,
+                    "outputCost": 0.00000154
                 }
             ],
             "maxTokens": null,
@@ -40996,6 +41030,7 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
+                    "cacheCreationInputCost": 0.00000400002,
                     "cacheReadInputCost": 9.9999e-7,
                     "inputCost": 0.00000400002,
                     "outputCost": 0.00001200002
@@ -41014,6 +41049,7 @@
             "cacheReadInputCostAbove200kTokens": 9.9999e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": 0.00000199998,
+            "cacheCreationInputCostAbove200kTokens": 0.00000400002,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -56065,11 +56101,11 @@
             "maxTokens": null,
             "name": "groq/openai/gpt-oss-20b",
             "type": "chat",
-            "inputCost": 7.5e-8,
+            "inputCost": 1.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 3e-7,
+            "outputCost": 3.6e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.75e-8,
+            "cacheReadInputCost": 9e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -56079,11 +56115,11 @@
             "maxTokens": null,
             "name": "groq/openai/gpt-oss-safeguard-20b",
             "type": "chat",
-            "inputCost": 7.5e-8,
+            "inputCost": 1.7e-7,
             "inputCostUnit": "token",
-            "outputCost": 3e-7,
+            "outputCost": 3.6e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3.75e-8,
+            "cacheReadInputCost": 9e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
