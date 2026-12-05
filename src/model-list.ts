@@ -1,5 +1,5 @@
-// Last updated: 2026-12-05T00:15:44.987Z
-// Next update: 2026-12-05T06:15:44.987Z
+// Last updated: 2026-12-05T06:09:10.986Z
+// Next update: 2026-12-05T12:09:10.986Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "typesafe"
 
@@ -800,6 +800,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3.6e-7,
                     "outputCost": 0.00000152
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000128,
+                    "outputCost": 0.0000053
                 }
             ],
             "maxTokens": null,
@@ -856,6 +862,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -878,6 +890,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 0.00000125
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000438
                 }
             ],
             "maxTokens": null,
@@ -1058,6 +1076,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3.6e-7,
                     "outputCost": 0.00000147
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000124,
+                    "outputCost": 0.00000515
                 }
             ],
             "maxTokens": null,
@@ -1114,6 +1138,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -1170,6 +1200,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3.7e-7,
                     "outputCost": 0.00000111
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001295,
+                    "outputCost": 0.000003885
                 }
             ],
             "maxTokens": null,
@@ -1192,6 +1228,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.8e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 6.3e-7,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -1214,6 +1256,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.8e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 6.3e-7,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -1236,6 +1284,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3.6e-7,
                     "outputCost": 0.0000018
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000126,
+                    "outputCost": 0.0000063
                 }
             ],
             "maxTokens": null,
@@ -1258,6 +1312,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -1632,6 +1692,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -1750,6 +1816,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -1978,6 +2050,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.8e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 6.3e-7,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -2000,6 +2078,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.8e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 6.3e-7,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -2022,6 +2106,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -2188,6 +2278,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3.6e-7,
                     "outputCost": 0.00000152
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000128,
+                    "outputCost": 0.0000053
                 }
             ],
             "maxTokens": null,
@@ -2244,6 +2340,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 7.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000252
                 }
             ],
             "maxTokens": null,
@@ -2558,6 +2660,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 0.00000125
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000438
                 }
             ],
             "maxTokens": null,
@@ -2750,6 +2858,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 0.00000125
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000438
                 }
             ],
             "maxTokens": null,
@@ -2806,6 +2920,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 2.5e-7,
                     "outputCost": 6e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 8.75e-7,
+                    "outputCost": 0.0000021
                 }
             ],
             "maxTokens": null,
@@ -3473,6 +3593,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3e-7,
                     "outputCost": 0.00000125
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.00000438
                 }
             ],
             "maxTokens": null,
@@ -3529,6 +3655,12 @@ const provider1 = [
                     "aboveInputTokens": 0,
                     "inputCost": 2.5e-7,
                     "outputCost": 6e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 8.75e-7,
+                    "outputCost": 0.0000021
                 }
             ],
             "maxTokens": null,
@@ -6974,6 +7106,13 @@ const provider2 = [
                     "outputCost": 0.00000125
                 },
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 1.5e-7,
+                    "outputCost": 0.00000125
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 1.3125e-7,
@@ -6998,6 +7137,12 @@ const provider2 = [
             "tokenPricing": [
                 {
                     "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "inputCost": 6.25e-7,
+                    "outputCost": 0.000005
+                },
+                {
+                    "serviceTier": "flex",
                     "aboveInputTokens": 0,
                     "inputCost": 6.25e-7,
                     "outputCost": 0.000005
@@ -7028,6 +7173,22 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.95e-8,
+                    "inputCost": 1.98e-7,
+                    "outputCost": 0.0000016555
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.7325e-7,
+                    "inputCost": 6.93e-7,
+                    "outputCost": 0.00000579425
+                }
+            ],
             "maxTokens": null,
             "name": "apac.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -7063,6 +7224,22 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 5.3625e-8,
+                    "inputCost": 2.145e-7,
+                    "outputCost": 0.0000017985
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.87688e-7,
+                    "inputCost": 7.5075e-7,
+                    "outputCost": 0.00000629475
+                }
+            ],
             "maxTokens": null,
             "name": "eu.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -7142,6 +7319,12 @@ const provider2 = [
                     "outputCost": 0.0000055
                 },
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 6.875e-7,
+                    "outputCost": 0.0000055
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000240625,
@@ -7193,6 +7376,13 @@ const provider2 = [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
+                    "inputCost": 0.00000125,
+                    "outputCost": 0.00000625
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.125e-7,
                     "inputCost": 0.00000125,
                     "outputCost": 0.00000625
                 },
@@ -8533,6 +8723,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.05e-7,
                     "inputCost": 4.2e-7,
                     "outputCost": 0.00000168
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.675e-7,
+                    "inputCost": 0.00000147,
+                    "outputCost": 0.00000588
                 }
             ],
             "maxTokens": null,
@@ -8736,6 +8933,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.3125e-7,
                     "inputCost": 5.25e-7,
                     "outputCost": 0.0000021
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.59375e-7,
+                    "inputCost": 0.0000018375,
+                    "outputCost": 0.00000735
                 }
             ],
             "maxTokens": null,
@@ -9090,6 +9294,13 @@ const provider2 = [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
+                    "inputCost": 1.5e-7,
+                    "outputCost": 0.00000125
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
                     "inputCost": 1.5e-7,
                     "outputCost": 0.00000125
                 },
@@ -9630,6 +9841,12 @@ const provider2 = [
                     "outputCost": 0.00000125
                 },
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3e-7,
+                    "outputCost": 0.00000125
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000105,
@@ -10026,6 +10243,12 @@ const provider2 = [
                     "outputCost": 3e-7
                 },
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 7.5e-8,
+                    "outputCost": 3e-7
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 2.625e-7,
@@ -10111,6 +10334,12 @@ const provider2 = [
             "tokenPricing": [
                 {
                     "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.6e-7,
+                    "outputCost": 0.00000133
+                },
+                {
+                    "serviceTier": "flex",
                     "aboveInputTokens": 0,
                     "inputCost": 2.6e-7,
                     "outputCost": 0.00000133
@@ -10490,6 +10719,20 @@ const provider2 = [
             "priceTier": 5
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.6e-8,
+                    "outputCost": 1.44e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.32e-7,
+                    "outputCost": 5.04e-7
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.nvidia.nemotron-nano-3-30b",
             "type": "chat",
@@ -10504,6 +10747,20 @@ const provider2 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.2e-7,
+                    "outputCost": 3.6e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.2e-7,
+                    "outputCost": 0.00000126
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.nvidia.nemotron-nano-12b-v2",
             "type": "chat",
@@ -10518,6 +10775,20 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.6e-8,
+                    "outputCost": 1.44e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.32e-7,
+                    "outputCost": 4.8e-7
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.nvidia.nemotron-nano-9b-v2",
             "type": "chat",
@@ -10532,6 +10803,20 @@ const provider2 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 9e-8,
+                    "outputCost": 3.9e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.15e-7,
+                    "outputCost": 0.000001365
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.nvidia.nemotron-super-3-120b",
             "type": "chat",
@@ -10546,6 +10831,20 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.2e-8,
+                    "outputCost": 1.8e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.47e-7,
+                    "outputCost": 6.3e-7
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.openai.gpt-oss-20b-1:0",
             "type": "chat",
@@ -10560,6 +10859,20 @@ const provider2 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 9e-8,
+                    "outputCost": 3.6e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.15e-7,
+                    "outputCost": 0.00000126
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.openai.gpt-oss-120b-1:0",
             "type": "chat",
@@ -10574,6 +10887,22 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000132,
+                    "cacheReadInputCost": 3.3e-7,
+                    "outputCost": 0.00000396
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000462,
+                    "cacheReadInputCost": 0.000001155,
+                    "outputCost": 0.00001386
+                }
+            ],
             "maxTokens": null,
             "name": "us-gov.xai.grok-4.6",
             "type": "chat",
@@ -10774,6 +11103,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 3.7e-7,
                     "outputCost": 0.00000111
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001295,
+                    "outputCost": 0.000003885
                 }
             ],
             "maxTokens": null,
@@ -13559,6 +13894,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.8e-7,
+                    "outputCost": 0.000001505
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 6.3e-7,
@@ -13580,6 +13921,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.95e-8,
+                    "inputCost": 1.98e-7,
+                    "outputCost": 0.0000016555
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -13681,6 +14029,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.2e-7,
                     "inputCost": 4.8e-7,
                     "outputCost": 0.00000192
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.2e-7,
+                    "inputCost": 0.00000168,
+                    "outputCost": 0.00000672
                 }
             ],
             "maxTokens": null,
@@ -13697,6 +14052,20 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.50833e-7,
+                    "outputCost": 0.000001016206
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001227916,
+                    "outputCost": 0.000003556719
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/ap-northeast-1/deepseek.v3-v1:0",
             "type": "chat",
@@ -13712,6 +14081,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.8e-7,
+                    "outputCost": 0.000001505
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -14015,6 +14390,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000128,
@@ -14265,6 +14646,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.35e-7,
                     "outputCost": 5.3e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.725e-7,
+                    "outputCost": 0.000001855
                 }
             ],
             "maxTokens": null,
@@ -14309,6 +14696,20 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.7e-7,
+                    "outputCost": 0.00000109
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 9.45e-7,
+                    "outputCost": 0.000003815
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/ap-northeast-1/qwen.qwen3-coder-480b-a35b-v1:0",
             "type": "chat",
@@ -14324,6 +14725,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.2e-7,
+                    "outputCost": 0.00000161
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -14536,6 +14943,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.1875e-7,
                     "inputCost": 4.75e-7,
                     "outputCost": 0.0000019
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.15625e-7,
+                    "inputCost": 0.0000016625,
+                    "outputCost": 0.00000665
                 }
             ],
             "maxTokens": null,
@@ -14553,6 +14967,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.8e-7,
+                    "outputCost": 0.00000148
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -14653,6 +15073,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.175e-7,
                     "inputCost": 4.7e-7,
                     "outputCost": 0.00000188
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.1125e-7,
+                    "inputCost": 0.000001645,
+                    "outputCost": 0.00000658
                 }
             ],
             "maxTokens": null,
@@ -14669,6 +15096,20 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.41212e-7,
+                    "outputCost": 9.88339e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001194242,
+                    "outputCost": 0.000003459187
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/ap-south-1/deepseek.v3-v1:0",
             "type": "chat",
@@ -14684,6 +15125,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.75e-7,
+                    "outputCost": 0.000001475
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -15043,6 +15490,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000147
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000124,
@@ -15293,6 +15746,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.3e-7,
                     "outputCost": 5.2e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.55e-7,
+                    "outputCost": 0.00000182
                 }
             ],
             "maxTokens": null,
@@ -15337,6 +15796,20 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.65e-7,
+                    "outputCost": 0.00000106
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 9.275e-7,
+                    "outputCost": 0.00000371
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/ap-south-1/qwen.qwen3-coder-480b-a35b-v1:0",
             "type": "chat",
@@ -15352,6 +15825,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.1e-7,
+                    "outputCost": 0.00000156
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -15564,6 +16043,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.35e-7,
                     "inputCost": 5.4e-7,
                     "outputCost": 0.00000216
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.725e-7,
+                    "inputCost": 0.00000189,
+                    "outputCost": 0.00000756
                 }
             ],
             "maxTokens": null,
@@ -15581,6 +16067,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.05e-7,
+                    "outputCost": 0.000001695
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -15689,6 +16181,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.6e-7,
+                    "outputCost": 0.000001315
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -15934,6 +16432,20 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3e-7,
+                    "outputCost": 8.7e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000105,
+                    "outputCost": 0.000003045
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/ap-southeast-3/deepseek.v3-v1:0",
             "type": "chat",
@@ -15949,6 +16461,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.6e-7,
+                    "outputCost": 0.00000132
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16088,6 +16606,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.15e-7,
                     "outputCost": 4.55e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.025e-7,
+                    "outputCost": 0.0000015925
                 }
             ],
             "maxTokens": null,
@@ -16132,6 +16656,20 @@ const provider2 = [
             "priceTier": 1
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.35e-7,
+                    "outputCost": 9.35e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 8.225e-7,
+                    "outputCost": 0.0000032725
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/ap-southeast-3/qwen.qwen3-coder-480b-a35b-v1:0",
             "type": "chat",
@@ -16309,6 +16847,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.0875e-7,
                     "inputCost": 4.35e-7,
                     "outputCost": 0.00000174
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.80625e-7,
+                    "inputCost": 0.0000015225,
+                    "outputCost": 0.00000609
                 }
             ],
             "maxTokens": null,
@@ -16326,6 +16871,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.65e-7,
+                    "outputCost": 0.000001355
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16363,6 +16914,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.05e-7,
+                    "outputCost": 0.000001695
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 7.175e-7,
@@ -16384,6 +16941,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.6e-7,
+                    "outputCost": 0.000001315
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16421,6 +16984,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.05e-7,
+                    "outputCost": 0.000001695
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 7.175e-7,
@@ -16442,6 +17011,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.4e-8,
+                    "inputCost": 1.76e-7,
+                    "outputCost": 0.000001485
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16480,6 +17056,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.6e-7,
+                    "outputCost": 0.000001335
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 5.6e-7,
@@ -16501,6 +17083,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.675e-8,
+                    "inputCost": 1.87e-7,
+                    "outputCost": 0.0000015455
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16525,6 +17114,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.7e-7,
+                    "outputCost": 0.000001405
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 5.95e-7,
@@ -16546,6 +17141,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 5.3625e-8,
+                    "inputCost": 2.145e-7,
+                    "outputCost": 0.0000017985
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16655,6 +17257,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.95e-7,
+                    "outputCost": 0.000001635
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -16794,6 +17402,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.45e-7,
                     "outputCost": 5.8e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 5.075e-7,
+                    "outputCost": 0.00000203
                 }
             ],
             "maxTokens": null,
@@ -16952,6 +17566,13 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.5375e-8,
+                    "inputCost": 1.815e-7,
+                    "outputCost": 0.000001496
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 1.58813e-7,
@@ -17031,6 +17652,22 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.5375e-8,
+                    "inputCost": 1.815e-7,
+                    "outputCost": 0.000001496
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.58813e-7,
+                    "inputCost": 6.3525e-7,
+                    "outputCost": 0.000005236
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-north-1/eu.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -17080,6 +17717,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.0875e-7,
                     "inputCost": 4.35e-7,
                     "outputCost": 0.00000174
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.80625e-7,
+                    "inputCost": 0.0000015225,
+                    "outputCost": 0.00000609
                 }
             ],
             "maxTokens": null,
@@ -17097,6 +17741,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.65e-7,
+                    "outputCost": 0.00000136
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -17316,6 +17966,13 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 6.6e-8,
+                    "inputCost": 2.64e-7,
+                    "outputCost": 0.0000022055
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 2.31e-7,
@@ -17423,6 +18080,22 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 6.6e-8,
+                    "inputCost": 2.64e-7,
+                    "outputCost": 0.0000022055
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.31e-7,
+                    "inputCost": 9.24e-7,
+                    "outputCost": 0.00000771925
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-south-1/eu.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -17472,6 +18145,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.6e-7,
                     "inputCost": 6.4e-7,
                     "outputCost": 0.000002605
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 5.6e-7,
+                    "inputCost": 0.00000224,
+                    "outputCost": 0.0000091175
                 }
             ],
             "maxTokens": null,
@@ -17489,6 +18169,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.405e-7,
+                    "outputCost": 0.00000205
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -18048,6 +18734,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.45e-7,
                     "outputCost": 5.8e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 5.075e-7,
+                    "outputCost": 0.00000203
                 }
             ],
             "maxTokens": null,
@@ -18093,6 +18785,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.1e-7,
+                    "outputCost": 0.00000156
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -18228,6 +18926,13 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.5375e-8,
+                    "inputCost": 1.815e-7,
+                    "outputCost": 0.0000016025
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 1.58813e-7,
@@ -18307,6 +19012,22 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.5375e-8,
+                    "inputCost": 1.815e-7,
+                    "outputCost": 0.0000016025
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.58813e-7,
+                    "inputCost": 6.3525e-7,
+                    "outputCost": 0.00000560875
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-south-2/eu.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -18356,6 +19077,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.1e-7,
                     "inputCost": 4.4e-7,
                     "outputCost": 0.00000176
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.85e-7,
+                    "inputCost": 0.00000154,
+                    "outputCost": 0.00000616
                 }
             ],
             "maxTokens": null,
@@ -18373,6 +19101,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.65e-7,
+                    "outputCost": 0.000001375
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -18395,6 +19129,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.675e-8,
+                    "inputCost": 1.87e-7,
+                    "outputCost": 0.0000015785
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -18503,6 +19244,22 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.675e-8,
+                    "inputCost": 1.87e-7,
+                    "outputCost": 0.0000015785
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.63625e-7,
+                    "inputCost": 6.545e-7,
+                    "outputCost": 0.00000552475
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-west-1/eu.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -18552,6 +19309,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.15e-7,
                     "inputCost": 4.6e-7,
                     "outputCost": 0.00000184
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.025e-7,
+                    "inputCost": 0.00000161,
+                    "outputCost": 0.00000644
                 }
             ],
             "maxTokens": null,
@@ -18569,6 +19333,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.7e-7,
+                    "outputCost": 0.000001435
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -19152,6 +19922,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.1e-7,
+                    "outputCost": 0.00000156
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000109,
@@ -19340,6 +20116,20 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.49993e-7,
+                    "outputCost": 0.000001303427
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001574974,
+                    "outputCost": 0.000004561993
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-west-2/deepseek.v3-v1:0",
             "type": "chat",
@@ -19383,6 +20173,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.1e-7,
+                    "outputCost": 0.00000176
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -19858,6 +20654,12 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "inputCost": 1.7e-7,
                     "outputCost": 6.85e-7
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 5.95e-7,
+                    "outputCost": 0.0000023975
                 }
             ],
             "maxTokens": null,
@@ -19902,6 +20704,20 @@ const provider2 = [
             "priceTier": 2
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.5e-7,
+                    "outputCost": 0.000001395
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.000001225,
+                    "outputCost": 0.0000048825
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-west-2/qwen.qwen3-coder-480b-a35b-v1:0",
             "type": "chat",
@@ -19917,6 +20733,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 4.1e-7,
+                    "outputCost": 0.00000206
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -20052,6 +20874,13 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 6.05e-8,
+                    "inputCost": 2.42e-7,
+                    "outputCost": 0.0000020295
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 2.1175e-7,
@@ -20131,6 +20960,22 @@ const provider2 = [
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 6.05e-8,
+                    "inputCost": 2.42e-7,
+                    "outputCost": 0.0000020295
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.1175e-7,
+                    "inputCost": 8.47e-7,
+                    "outputCost": 0.00000710325
+                }
+            ],
             "maxTokens": null,
             "name": "bedrock/eu-west-3/eu.amazon.nova-2-lite-v1:0",
             "type": "chat",
@@ -20180,6 +21025,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.475e-7,
                     "inputCost": 5.9e-7,
                     "outputCost": 0.00000236
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 5.1625e-7,
+                    "inputCost": 0.000002065,
+                    "outputCost": 0.00000826
                 }
             ],
             "maxTokens": null,
@@ -20197,6 +21049,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 2.2e-7,
+                    "outputCost": 0.000001845
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -20297,6 +21155,13 @@ const provider2 = [
                     "cacheReadInputCost": 1.25e-7,
                     "inputCost": 5e-7,
                     "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.375e-7,
+                    "inputCost": 0.00000175,
+                    "outputCost": 0.000007
                 }
             ],
             "maxTokens": null,
@@ -20314,6 +21179,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.9e-7,
+                    "outputCost": 0.000001565
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -20400,6 +21271,13 @@ const provider2 = [
                     "cacheReadInputCost": 1e-7,
                     "inputCost": 4e-7,
                     "outputCost": 0.0000016
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.5e-7,
+                    "inputCost": 0.0000014,
+                    "outputCost": 0.0000056
                 }
             ],
             "maxTokens": null,
@@ -20754,6 +21632,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000128,
@@ -21028,6 +21912,12 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 3.2e-7,
+                    "outputCost": 0.00000161
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "inputCost": 0.00000112,
@@ -21162,6 +22052,13 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.125e-8,
+                    "inputCost": 1.65e-7,
+                    "outputCost": 0.000001375
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 1.44375e-7,
@@ -21242,6 +22139,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.125e-8,
+                    "inputCost": 1.65e-7,
+                    "outputCost": 0.000001375
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -21324,6 +22228,13 @@ const provider2 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 5.3625e-8,
+                    "inputCost": 2.145e-7,
+                    "outputCost": 0.0000016755
+                },
+                {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 1.87688e-7,
@@ -21388,6 +22299,12 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 1.95e-7,
+                    "outputCost": 0.000001605
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
@@ -21482,6 +22399,13 @@ const provider2 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 4.125e-8,
+                    "inputCost": 1.65e-7,
+                    "outputCost": 0.000001375
+                },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
