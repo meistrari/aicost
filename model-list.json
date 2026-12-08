@@ -73095,6 +73095,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -73120,6 +73134,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73186,6 +73214,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73293,6 +73335,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.4e-7,
+                    "inputCost": 0.0000016,
+                    "outputCost": 0.0000048
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 4.8e-7,
+                    "inputCost": 0.0000032,
+                    "outputCost": 0.0000096
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "cacheReadInputCost": 6e-7,
@@ -73319,6 +73375,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.4e-7,
+                    "inputCost": 0.0000016,
+                    "outputCost": 0.0000048
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 4.8e-7,
+                    "inputCost": 0.0000032,
+                    "outputCost": 0.0000096
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "cacheReadInputCost": 6e-7,
@@ -73344,6 +73414,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.4e-7,
+                    "inputCost": 0.0000016,
+                    "outputCost": 0.0000048
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 4.8e-7,
+                    "inputCost": 0.0000032,
+                    "outputCost": 0.0000096
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73877,6 +73961,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -73902,6 +74000,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73929,6 +74041,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -73954,6 +74080,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73981,6 +74121,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74006,6 +74160,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74033,6 +74201,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74058,6 +74240,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74085,6 +74281,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74110,6 +74320,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74137,6 +74361,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74162,6 +74400,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74189,6 +74441,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74214,6 +74480,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74241,6 +74521,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74266,6 +74560,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74293,6 +74601,20 @@
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74318,6 +74640,20 @@
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,

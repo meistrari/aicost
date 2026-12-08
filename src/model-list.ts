@@ -1,5 +1,5 @@
-// Last updated: 2026-12-08T12:08:41.882Z
-// Next update: 2026-12-08T18:08:41.882Z
+// Last updated: 2026-12-08T18:07:09.226Z
+// Next update: 2026-12-09T00:07:09.226Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "typesafe"
 
@@ -73188,6 +73188,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -73213,6 +73227,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73279,6 +73307,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73386,6 +73428,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.4e-7,
+                    "inputCost": 0.0000016,
+                    "outputCost": 0.0000048
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 4.8e-7,
+                    "inputCost": 0.0000032,
+                    "outputCost": 0.0000096
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "cacheReadInputCost": 6e-7,
@@ -73412,6 +73468,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.4e-7,
+                    "inputCost": 0.0000016,
+                    "outputCost": 0.0000048
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 4.8e-7,
+                    "inputCost": 0.0000032,
+                    "outputCost": 0.0000096
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "cacheReadInputCost": 6e-7,
@@ -73437,6 +73507,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 2.4e-7,
+                    "inputCost": 0.0000016,
+                    "outputCost": 0.0000048
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 4.8e-7,
+                    "inputCost": 0.0000032,
+                    "outputCost": 0.0000096
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -73970,6 +74054,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -73995,6 +74093,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74022,6 +74134,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74047,6 +74173,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74074,6 +74214,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74099,6 +74253,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74126,6 +74294,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74151,6 +74333,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74178,6 +74374,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74203,6 +74413,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74230,6 +74454,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74255,6 +74493,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74282,6 +74534,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74307,6 +74573,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74334,6 +74614,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74359,6 +74653,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
@@ -74386,6 +74694,20 @@ const provider88 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
                     "inputCost": 0.0000025,
@@ -74411,6 +74733,20 @@ const provider88 = [
         },
         {
             "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1.6e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000002
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 200000,
+                    "cacheReadInputCost": 3.2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000004
+                },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 200000,
