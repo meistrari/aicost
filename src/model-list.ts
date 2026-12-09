@@ -1,5 +1,5 @@
-// Last updated: 2026-12-09T00:15:20.785Z
-// Next update: 2026-12-09T06:15:20.785Z
+// Last updated: 2026-12-09T06:12:07.846Z
+// Next update: 2026-12-09T12:12:07.846Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "typesafe"
 
@@ -22681,6 +22681,86 @@ const provider2 = [
             "cacheCreationInputCost": 0.000025,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 8.75e-7,
+                    "cacheReadInputCost": 1.3e-7,
+                    "inputCost": 7e-7,
+                    "outputCost": 0.0000022
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 8.75e-7,
+                    "cacheReadInputCost": 1.3e-7,
+                    "inputCost": 7e-7,
+                    "outputCost": 0.0000022
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.0000030625,
+                    "cacheReadInputCost": 4.55e-7,
+                    "inputCost": 0.00000245,
+                    "outputCost": 0.0000077
+                }
+            ],
+            "maxTokens": null,
+            "name": "global.zai.glm-5.4",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.00000175,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 9.625e-7,
+                    "cacheReadInputCost": 1.43e-7,
+                    "inputCost": 7.7e-7,
+                    "outputCost": 0.00000242
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 9.625e-7,
+                    "cacheReadInputCost": 1.43e-7,
+                    "inputCost": 7.7e-7,
+                    "outputCost": 0.00000242
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.00000336875,
+                    "cacheReadInputCost": 5.005e-7,
+                    "inputCost": 0.000002695,
+                    "outputCost": 0.00000847
+                }
+            ],
+            "maxTokens": null,
+            "name": "us.zai.glm-5.4",
+            "type": "chat",
+            "inputCost": 0.00000154,
+            "inputCostUnit": "token",
+            "outputCost": 0.00000484,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.86e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000001925,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
         }
     ] as const
 
@@ -58190,6 +58270,146 @@ const provider42 = [
 const provider43 = [
         {
             "maxTokens": null,
+            "name": "hyperbolic/deepseek-v4-flash-0731",
+            "type": "chat",
+            "inputCost": 6e-8,
+            "inputCostUnit": "token",
+            "outputCost": 1.8e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/deepseek-v4.1-flash",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/glm-5.3",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/glm-5.3-flash",
+            "type": "chat",
+            "inputCost": 1.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/hy4-preview",
+            "type": "chat",
+            "inputCost": 8.34e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.000002501,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4.2e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/kimi-k3",
+            "type": "chat",
+            "inputCost": 0.000003,
+            "inputCostUnit": "token",
+            "outputCost": 0.000015,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 4
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/mimo-v2.6-flash",
+            "type": "chat",
+            "inputCost": 1.4e-7,
+            "inputCostUnit": "token",
+            "outputCost": 2.8e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.8e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/minimax-m3",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/nemotron-3-ultra-550b-a55b",
+            "type": "chat",
+            "inputCost": 5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000022,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "hyperbolic/step-5-preview",
+            "type": "chat",
+            "inputCost": 0.000001,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000027,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
             "name": "hyperbolic/NousResearch/Hermes-3-Llama-3.1-70B",
             "type": "chat",
             "inputCost": 1.2e-7,
@@ -64344,24 +64564,24 @@ const provider61 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00001,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003,
-                    "cacheReadInputCost": 8e-7
+                    "cacheCreationInputCost": 0.0000125,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045,
+                    "cacheReadInputCost": 0.000001
                 }
             ],
             "maxTokens": null,
             "name": "perplexity/openai/gpt-5.6-sol",
             "type": "responses",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -65141,7 +65361,8 @@ const provider61 = [
                     "aboveInputTokens": 200000,
                     "inputCost": 0.000004,
                     "outputCost": 0.000012,
-                    "cacheReadInputCost": 0.000001
+                    "cacheReadInputCost": 0.000001,
+                    "cacheCreationInputCost": 0.000004
                 }
             ],
             "maxTokens": null,
@@ -65156,8 +65377,9 @@ const provider61 = [
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostAbove200kTokens": 0.000001,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.000002,
+            "cacheCreationInputCostAbove200kTokens": 0.000004,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
         {
@@ -94803,56 +95025,56 @@ const provider106 = [
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000005,
-                    "cacheReadInputCost": 4e-7,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheCreationInputCost": 0.00000625,
+                    "cacheReadInputCost": 5e-7,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.00006
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00002,
-                    "cacheReadInputCost": 0.0000016,
-                    "inputCost": 0.000016,
-                    "outputCost": 0.00006
+                    "cacheCreationInputCost": 0.000025,
+                    "cacheReadInputCost": 0.000002,
+                    "inputCost": 0.00002,
+                    "outputCost": 0.00009
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "perplexity_orchestrator/openai/gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -95310,6 +95532,20 @@ const provider106 = [
         },
         {
             "maxTokens": null,
+            "name": "perplexity_orchestrator/google/gemini-4-carbon",
+            "type": "chat",
+            "inputCost": 0.000004,
+            "inputCostUnit": "token",
+            "outputCost": 0.00002,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 4
+        },
+        {
+            "maxTokens": null,
             "name": "perplexity_orchestrator/google/gemini-4-neon",
             "type": "chat",
             "inputCost": 0.000003,
@@ -95500,13 +95736,27 @@ const provider106 = [
         },
         {
             "maxTokens": null,
-            "name": "perplexity_orchestrator/perplexity/glm-5.3-flash",
+            "name": "perplexity_orchestrator/amazon/ergo-1.0",
             "type": "chat",
-            "inputCost": 1.5e-7,
+            "inputCost": 0.000001,
             "inputCostUnit": "token",
-            "outputCost": 5e-7,
+            "outputCost": 0.000003,
             "outputCostUnit": "token",
             "cacheReadInputCost": 3e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.00000125,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "perplexity_orchestrator/perplexity/glm-5.3-flash",
+            "type": "chat",
+            "inputCost": 0,
+            "inputCostUnit": "token",
+            "outputCost": 0,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 0,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
