@@ -43280,6 +43280,30 @@
             "cacheCreationInputCost": 0,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.00000245,
+                    "cacheReadInputCost": 4.55e-7,
+                    "inputCost": 0.00000245,
+                    "outputCost": 0.0000077
+                }
+            ],
+            "maxTokens": null,
+            "name": "databricks/databricks-glm-5-4",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.00000439999,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.5998e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.0000014,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
         }
     ],
     "deepinfra": [
@@ -51243,6 +51267,20 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot",
+            "type": "chat",
+            "inputCost": 3.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000011,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
         }
     ],
     "friendliai": [
