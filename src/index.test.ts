@@ -267,13 +267,22 @@ describe('calculateCost cache pricing', () => {
         expect(cost.outputCost).toBe(0.003)
     })
 
-    it('returns a token unit for tier-only cache-creation pricing', async () => {
-        const cost = await calculateCost({
-            provider: 'vertex-ai',
-            model: 'gemini-2.5-pro',
-            inputAmount: 200_001,
-            cacheCreationInputTokens: 400,
-        })
+    it('returns a token unit for tier-only cache-creation pricing', () => {
+        // No catalog model has this shape today, so a fresh process injects one through the remote catalog.
+        const script = `
+            const { AICostModelList } = await import(${JSON.stringify(new URL('./model-list.ts', import.meta.url).href)});
+            const remote = structuredClone(AICostModelList);
+            const model = remote['vertex-ai'].find(model => model.name === 'gemini-2.5-pro');
+            model.cacheCreationInputCost = null;
+            model.cacheCreationInputCostUnit = 'token';
+            model.tokenPricing.find(tier => tier.serviceTier === 'standard' && tier.aboveInputTokens === 200000).cacheCreationInputCost = 2.5e-7;
+            globalThis.fetch = async () => Response.json(remote);
+            const { calculateCost } = await import(${JSON.stringify(new URL('./index.ts', import.meta.url).href)});
+            console.log(JSON.stringify(await calculateCost({ provider: 'vertex-ai', model: 'gemini-2.5-pro', inputAmount: 200001, cacheCreationInputTokens: 400 })));
+        `
+        const result = Bun.spawnSync({ cmd: [process.execPath, '--eval', script], env: { ...process.env, NODE_ENV: 'test' }, stdout: 'pipe', stderr: 'pipe' })
+        expect(result.exitCode).toBe(0)
+        const cost = JSON.parse(result.stdout.toString()) as { cacheCreationInputCost: number, cacheCreationInputCostUnit: string | null }
 
         expect(cost.cacheCreationInputCost).toBe(0.0001)
         expect(cost.cacheCreationInputCostUnit).toBe('token')
