@@ -7,14 +7,13 @@
         "release": "bunx bumpp && npm publish",
         "build": "bunx unbuild",
         "index": "bun run scripts/index-model-info.ts",
-        "prepare": "mise-en-place postinstall",
-        "postinstall": "mise-en-place postinstall"
+        "prepare": "mise-en-place postinstall"
     },
     "keywords": [],
     "author": "Henrique Cunha <henrique@meistrari.com>",
     "license": "ISC",
     "devDependencies": {
-        "@meistrari/mise-en-place": "^2.21.1",
+        "@meistrari/mise-en-place": "2.9.0",
         "@types/bun": "latest",
         "bumpp": "^9.3.0",
         "typescript": "^5.3.3",
