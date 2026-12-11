@@ -1,5 +1,5 @@
-// Last updated: 2026-12-10T18:07:18.688Z
-// Next update: 2026-12-11T00:07:18.688Z
+// Last updated: 2026-12-11T00:18:36.924Z
+// Next update: 2026-12-11T06:18:36.924Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "typesafe"
 
@@ -43283,15 +43283,15 @@ const provider21 = [
             "maxTokens": null,
             "name": "databricks/databricks-kimi-k3-1-pro-fast",
             "type": "chat",
-            "inputCost": 0.00000199997,
+            "inputCost": 0.00000399994,
             "inputCostUnit": "token",
-            "outputCost": 0.00000999999,
+            "outputCost": 0.00001999998,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.9999e-7,
+            "cacheReadInputCost": 3.9998e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.00000199997,
+            "cacheCreationInputCost": 0.00000399994,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 3
+            "priceTier": 4
         },
         {
             "maxTokens": null,
