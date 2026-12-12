@@ -67099,6 +67099,20 @@
         },
         {
             "maxTokens": null,
+            "name": "resetdata/deepseek/deepseek-v4.1-flash",
+            "type": "chat",
+            "inputCost": 1.446e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5.784e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.905e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
             "name": "resetdata/google/gemma-4-26b-a4b-it",
             "type": "chat",
             "inputCost": 6.054e-8,
