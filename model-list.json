@@ -46008,19 +46008,19 @@
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000125,
-                    "outputCost": 0.00000625,
-                    "cacheReadInputCost": 1.5e-7
+                    "inputCost": 7e-7,
+                    "outputCost": 0.000006,
+                    "cacheReadInputCost": 1e-7
                 }
             ],
             "maxTokens": null,
             "name": "sail/moonshotai/Kimi-K3",
             "type": "chat",
-            "inputCost": 0.0000025,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.0000125,
+            "outputCost": 0.00001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.5e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -46054,8 +46054,8 @@
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "inputCost": 5e-8,
-                    "outputCost": 1.8e-7,
+                    "inputCost": 7e-8,
+                    "outputCost": 5e-7,
                     "cacheReadInputCost": 1e-8
                 }
             ],
@@ -46064,7 +46064,7 @@
             "type": "chat",
             "inputCost": 1.1e-7,
             "inputCostUnit": "token",
-            "outputCost": 3.5e-7,
+            "outputCost": 5e-7,
             "outputCostUnit": "token",
             "cacheReadInputCost": 2e-8,
             "cacheReadInputCostUnit": "token",
@@ -46125,11 +46125,57 @@
                     "aboveInputTokens": 0,
                     "inputCost": 5e-8,
                     "outputCost": 1.5e-7,
-                    "cacheReadInputCost": 4e-9
+                    "cacheReadInputCost": 0
                 }
             ],
             "maxTokens": null,
             "name": "sail/deepseek-ai/DeepSeek-V4.1-Flash",
+            "type": "chat",
+            "inputCost": 9e-8,
+            "inputCostUnit": "token",
+            "outputCost": 3e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 5e-8,
+                    "outputCost": 1.5e-7,
+                    "cacheReadInputCost": 0
+                }
+            ],
+            "maxTokens": null,
+            "name": "sail/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "type": "chat",
+            "inputCost": 9e-8,
+            "inputCostUnit": "token",
+            "outputCost": 3e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputCost": 5e-8,
+                    "outputCost": 1.5e-7,
+                    "cacheReadInputCost": 0
+                }
+            ],
+            "maxTokens": null,
+            "name": "sail/deepseek-ai/DeepSeek-V4.1-Flash-1214",
             "type": "chat",
             "inputCost": 9e-8,
             "inputCostUnit": "token",
@@ -54374,6 +54420,20 @@
         },
         {
             "maxTokens": null,
+            "name": "vertex_ai/meta/muse-ember-1.1",
+            "type": "responses",
+            "inputCost": 7e-8,
+            "inputCostUnit": "token",
+            "outputCost": 3.5e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
             "name": "vertex_ai/meta/muse-spark-1.3",
             "type": "responses",
             "inputCost": 0.00000125,
@@ -58615,6 +58675,20 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+            "type": "chat",
+            "inputCost": 6e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000024,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1.4e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
         }
     ],
     "gradient_ai": [
@@ -60813,11 +60887,11 @@
             "maxTokens": null,
             "name": "meta/muse-ember-1.1",
             "type": "chat",
-            "inputCost": 0,
+            "inputCost": 7e-8,
             "inputCostUnit": "token",
-            "outputCost": 0,
+            "outputCost": 3.5e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 0,
+            "cacheReadInputCost": 2e-9,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -70585,6 +70659,34 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "type": "chat",
+            "inputCost": 2.4e-7,
+            "inputCostUnit": "token",
+            "outputCost": 9.6e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4.8e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+            "type": "chat",
+            "inputCost": 6e-8,
+            "inputCostUnit": "token",
+            "outputCost": 2.4e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1.2e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
         }
     ],
     "v0": [
