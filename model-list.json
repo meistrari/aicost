@@ -29745,6 +29745,126 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 0.00002
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.00004,
+                    "cacheCreationInputCost": 0.00002,
+                    "cacheReadInputCost": 8e-7,
+                    "inputCost": 0.000016,
+                    "outputCost": 0.00006
+                }
+            ],
+            "maxTokens": null,
+            "name": "azure/gpt-6.3-astra",
+            "type": "chat",
+            "inputCost": 0.000008,
+            "inputCostUnit": "token",
+            "outputCost": 0.00004,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.00001,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 0.000022
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000044,
+                    "cacheCreationInputCost": 0.000022,
+                    "cacheReadInputCost": 8.8e-7,
+                    "inputCost": 0.0000176,
+                    "outputCost": 0.000066
+                }
+            ],
+            "maxTokens": null,
+            "name": "azure/us/gpt-6.3-astra",
+            "type": "chat",
+            "inputCost": 0.0000088,
+            "inputCostUnit": "token",
+            "outputCost": 0.000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000011,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 0.000022
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000044,
+                    "cacheCreationInputCost": 0.000022,
+                    "cacheReadInputCost": 8.8e-7,
+                    "inputCost": 0.0000176,
+                    "outputCost": 0.000066
+                }
+            ],
+            "maxTokens": null,
+            "name": "azure/eu/gpt-6.3-astra",
+            "type": "chat",
+            "inputCost": 0.0000088,
+            "inputCostUnit": "token",
+            "outputCost": 0.000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000011,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 0.000022
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000044,
+                    "cacheCreationInputCost": 0.000022,
+                    "cacheReadInputCost": 8.8e-7,
+                    "inputCost": 0.0000176,
+                    "outputCost": 0.000066
+                }
+            ],
+            "maxTokens": null,
+            "name": "azure/apac/gpt-6.3-astra",
+            "type": "chat",
+            "inputCost": 0.0000088,
+            "inputCostUnit": "token",
+            "outputCost": 0.000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000011,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
         }
     ],
     "azure_ai": [
@@ -32252,6 +32372,20 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "azure_ai/FW-Kimi-K3.1-Pro",
+            "type": "chat",
+            "inputCost": 0.0000025,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000125,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.5e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         }
     ],
     "azure_text": [
@@ -43660,6 +43794,20 @@
             "cacheCreationInputCost": 0.0000014,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "databricks/databricks-deepseek-v4-1-flash-1214",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 3e-7,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 2
         }
     ],
     "deepinfra": [
@@ -55778,6 +55926,27 @@
             "cacheCreationInputCost": 0.00001,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000004
+                }
+            ],
+            "maxTokens": null,
+            "name": "github_copilot/kimi-k3.1-pro",
+            "type": "chat",
+            "inputCost": 0.000002,
+            "inputCostUnit": "token",
+            "outputCost": 0.00001,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000002,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
         }
     ],
     "chatgpt": [
