@@ -52157,6 +52157,29 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 0.0000012,
+                    "outputCost": 0.00000465
+                }
+            ],
+            "maxTokens": null,
+            "name": "fireworks_ai/accounts/fireworks/models/minimax-m4",
+            "type": "chat",
+            "inputCost": 8e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000031,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         }
     ],
     "friendliai": [
@@ -58666,11 +58689,11 @@
             "maxTokens": null,
             "name": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214",
             "type": "chat",
-            "inputCost": 3e-7,
+            "inputCost": 2.5e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000012,
+            "outputCost": 0.000001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7e-9,
+            "cacheReadInputCost": 5e-9,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -58680,11 +58703,11 @@
             "maxTokens": null,
             "name": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
             "type": "chat",
-            "inputCost": 6e-7,
+            "inputCost": 5e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000024,
+            "outputCost": 0.000002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.4e-8,
+            "cacheReadInputCost": 1e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
