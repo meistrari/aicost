@@ -70920,6 +70920,20 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+            "type": "chat",
+            "inputCost": 4.8e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.00000192,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 9.6e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
         }
     ],
     "v0": [
