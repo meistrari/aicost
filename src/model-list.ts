@@ -1,5 +1,5 @@
-// Last updated: 2026-12-19T00:12:55.037Z
-// Next update: 2026-12-19T06:12:55.037Z
+// Last updated: 2026-12-19T06:08:19.374Z
+// Next update: 2026-12-19T12:08:19.374Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "typesafe"
 
@@ -43144,38 +43144,38 @@ const provider21 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.000016,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000016,
-                    "outputCost": 0.00008
+                    "cacheCreationInputCost": 0.00001999998,
+                    "cacheReadInputCost": 8.0003e-7,
+                    "inputCost": 0.00001599997,
+                    "outputCost": 0.0000800002
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000032,
-                    "cacheReadInputCost": 0.0000016,
-                    "inputCost": 0.000032,
-                    "outputCost": 0.00012
+                    "cacheCreationInputCost": 0.00004000003,
+                    "cacheReadInputCost": 0.00000159999,
+                    "inputCost": 0.00003200001,
+                    "outputCost": 0.0001200003
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000016,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000016,
-                    "outputCost": 0.00006
+                    "cacheCreationInputCost": 0.00001999998,
+                    "cacheReadInputCost": 8.0003e-7,
+                    "inputCost": 0.00001599997,
+                    "outputCost": 0.0000599998
                 }
             ],
             "maxTokens": null,
             "name": "databricks/system.ai.gpt-6-3-astra",
             "type": "chat",
-            "inputCost": 0.000008,
+            "inputCost": 0.00000800002,
             "inputCostUnit": "token",
-            "outputCost": 0.00004,
+            "outputCost": 0.00004000003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 3.9998e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000008,
+            "cacheCreationInputCost": 0.00000999999,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -43825,13 +43825,13 @@ const provider21 = [
             "maxTokens": null,
             "name": "databricks/databricks-deepseek-v4-1-flash-1214",
             "type": "chat",
-            "inputCost": 3e-7,
+            "inputCost": 2.4997e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000012,
+            "outputCost": 0.00000100002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCost": 4.97e-9,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 3e-7,
+            "cacheCreationInputCost": 2.4997e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
         },
@@ -43839,13 +43839,13 @@ const provider21 = [
             "maxTokens": null,
             "name": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
             "type": "chat",
-            "inputCost": 3e-7,
+            "inputCost": 5.0001e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000012,
+            "outputCost": 0.00000199997,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCost": 1.001e-8,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 3e-7,
+            "cacheCreationInputCost": 5.0001e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
         }
@@ -75369,6 +75369,34 @@ const provider86 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "wandb/Qwen/Qwen4-35B-A3B",
+            "type": "chat",
+            "inputCost": 6e-8,
+            "inputCostUnit": "token",
+            "outputCost": 3.6e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "type": "chat",
+            "inputCost": 1.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 6e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
         }
     ] as const
 
