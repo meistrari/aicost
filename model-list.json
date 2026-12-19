@@ -43808,6 +43808,20 @@
             "cacheCreationInputCost": 3e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 6e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 3e-7,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 2
         }
     ],
     "deepinfra": [
@@ -56131,6 +56145,20 @@
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": 0.000002,
             "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "github_copilot/gemini-helium",
+            "type": "chat",
+            "inputCost": 0.0000015,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000075,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
             "priceTier": 3
         }
     ],
