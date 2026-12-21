@@ -1,5 +1,5 @@
-// Last updated: 2026-12-21T12:07:38.218Z
-// Next update: 2026-12-21T18:07:38.219Z
+// Last updated: 2026-12-21T18:06:03.917Z
+// Next update: 2026-12-22T00:06:03.917Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "typesafe"
 
@@ -29820,28 +29820,28 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.000022
+                    "cacheCreationInputCost12h": 0.000024
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.000044,
-                    "cacheCreationInputCost": 0.000022,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000176,
-                    "outputCost": 0.000066
+                    "cacheCreationInputCost12h": 0.000048,
+                    "cacheCreationInputCost": 0.000024,
+                    "cacheReadInputCost": 9.6e-7,
+                    "inputCost": 0.0000192,
+                    "outputCost": 0.000072
                 }
             ],
             "maxTokens": null,
             "name": "azure/eu/gpt-6.3-astra",
             "type": "chat",
-            "inputCost": 0.0000088,
+            "inputCost": 0.0000096,
             "inputCostUnit": "token",
-            "outputCost": 0.000044,
+            "outputCost": 0.000048,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 4.8e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000011,
+            "cacheCreationInputCost": 0.000012,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -29850,28 +29850,28 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost12h": 0.000022
+                    "cacheCreationInputCost12h": 0.000024
                 },
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost12h": 0.000044,
-                    "cacheCreationInputCost": 0.000022,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000176,
-                    "outputCost": 0.000066
+                    "cacheCreationInputCost12h": 0.000048,
+                    "cacheCreationInputCost": 0.000024,
+                    "cacheReadInputCost": 9.6e-7,
+                    "inputCost": 0.0000192,
+                    "outputCost": 0.000072
                 }
             ],
             "maxTokens": null,
             "name": "azure/apac/gpt-6.3-astra",
             "type": "chat",
-            "inputCost": 0.0000088,
+            "inputCost": 0.0000096,
             "inputCostUnit": "token",
-            "outputCost": 0.000044,
+            "outputCost": 0.000048,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 4.8e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000011,
+            "cacheCreationInputCost": 0.000012,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         }
@@ -52269,6 +52269,29 @@ const provider28 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 1.875e-7,
+                    "outputCost": 6.25e-7
+                }
+            ],
+            "maxTokens": null,
+            "name": "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash",
+            "type": "chat",
+            "inputCost": 1.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
         }
     ] as const
 
@@ -52332,6 +52355,20 @@ const provider29 = [
         {
             "maxTokens": null,
             "name": "friendliai/zai-org/GLM-5.1",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "friendliai/zai-org/GLM-5.4",
             "type": "chat",
             "inputCost": 0.0000014,
             "inputCostUnit": "token",
