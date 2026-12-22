@@ -1,5 +1,5 @@
-// Last updated: 2026-12-22T06:09:38.469Z
-// Next update: 2026-12-22T12:09:38.469Z
+// Last updated: 2026-12-22T12:07:32.799Z
+// Next update: 2026-12-22T18:07:32.799Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "typesafe"
 
@@ -1056,8 +1056,8 @@ const provider1 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.65e-7,
-                    "outputCost": 0.000001515
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
                 },
                 {
                     "serviceTier": "flex",
@@ -1378,7 +1378,7 @@ const provider1 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.55e-7,
+                    "inputCost": 3.6e-7,
                     "outputCost": 0.00000147
                 },
                 {
@@ -2800,8 +2800,8 @@ const provider1 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.65e-7,
-                    "outputCost": 0.000001515
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
                 },
                 {
                     "serviceTier": "flex",
@@ -13362,7 +13362,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.6e-8,
-                    "outputCost": 1.38e-7
+                    "outputCost": 1.44e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -17190,7 +17190,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.50833e-7,
-                    "outputCost": 0.0000010162055
+                    "outputCost": 0.000001016206
                 },
                 {
                     "serviceTier": "flex",
@@ -17260,8 +17260,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 1.75e-7
+                    "inputCost": 6e-8,
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -17330,7 +17330,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 5e-8
                 },
                 {
@@ -17366,7 +17366,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.8e-7,
-                    "outputCost": 7.25e-7
+                    "outputCost": 7.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -17435,7 +17435,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -17575,7 +17575,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -17610,8 +17610,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.65e-7,
-                    "outputCost": 0.000001515
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
                 },
                 {
                     "serviceTier": "flex",
@@ -17646,7 +17646,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.2e-7,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -17680,8 +17680,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.45e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -17715,7 +17715,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -17786,7 +17786,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -17856,7 +17856,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -18608,7 +18608,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
+                    "inputCost": 6e-8,
                     "outputCost": 1.7e-7
                 },
                 {
@@ -18643,8 +18643,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.35e-7,
-                    "outputCost": 2.25e-7
+                    "inputCost": 1.4e-7,
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -18678,8 +18678,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 4.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 5e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -18713,8 +18713,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.75e-7,
-                    "outputCost": 7.05e-7
+                    "inputCost": 1.7e-7,
+                    "outputCost": 7.1e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -18783,7 +18783,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -18923,7 +18923,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -18958,8 +18958,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -18994,7 +18994,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 6e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -19028,7 +19028,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.55e-7,
+                    "inputCost": 3.6e-7,
                     "outputCost": 0.00000147
                 },
                 {
@@ -19064,7 +19064,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.2e-7,
-                    "outputCost": 3.55e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -19098,7 +19098,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -19133,8 +19133,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.35e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -19204,7 +19204,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.55e-7
+                    "outputCost": 3.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -19239,7 +19239,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.8e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -19274,7 +19274,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.55e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -19449,7 +19449,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.1e-7,
-                    "outputCost": 0.000001565
+                    "outputCost": 0.00000156
                 },
                 {
                     "serviceTier": "flex",
@@ -20420,8 +20420,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.55e-7
+                    "inputCost": 4e-8,
+                    "outputCost": 1.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -20455,8 +20455,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 4.55e-7
+                    "inputCost": 1.1e-7,
+                    "outputCost": 4.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -20525,8 +20525,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.35e-7,
-                    "outputCost": 9.35e-7
+                    "inputCost": 2.3e-7,
+                    "outputCost": 9.3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -20994,7 +20994,7 @@ const provider2 = [
                     "cacheCreationInputCost": 0,
                     "cacheReadInputCost": 4.4e-8,
                     "inputCost": 1.76e-7,
-                    "outputCost": 0.000001485
+                    "outputCost": 0.0000014685
                 },
                 {
                     "serviceTier": "flex",
@@ -21092,7 +21092,7 @@ const provider2 = [
                     "cacheCreationInputCost": 0,
                     "cacheReadInputCost": 4.675e-8,
                     "inputCost": 1.87e-7,
-                    "outputCost": 0.0000015455
+                    "outputCost": 0.0000019505
                 },
                 {
                     "serviceTier": "flex",
@@ -21166,7 +21166,7 @@ const provider2 = [
                     "cacheCreationInputCost": 0,
                     "cacheReadInputCost": 5.3625e-8,
                     "inputCost": 2.145e-7,
-                    "outputCost": 0.0000017985
+                    "outputCost": 0.0000019785
                 },
                 {
                     "serviceTier": "flex",
@@ -21430,7 +21430,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -21464,7 +21464,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
+                    "inputCost": 5e-8,
                     "outputCost": 2e-7
                 },
                 {
@@ -21499,7 +21499,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.45e-7,
+                    "inputCost": 1.5e-7,
                     "outputCost": 5.8e-7
                 },
                 {
@@ -21535,7 +21535,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -22557,7 +22557,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
+                    "inputCost": 6e-8,
                     "outputCost": 1.7e-7
                 },
                 {
@@ -22592,8 +22592,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.35e-7,
-                    "outputCost": 2.25e-7
+                    "inputCost": 1.4e-7,
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -22627,8 +22627,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 4.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 5e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -22662,8 +22662,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.75e-7,
-                    "outputCost": 7.05e-7
+                    "inputCost": 1.7e-7,
+                    "outputCost": 7.1e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -22732,7 +22732,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -22767,8 +22767,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 1.15e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -22872,8 +22872,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -22908,7 +22908,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 6e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -22942,7 +22942,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
+                    "inputCost": 1.2e-7,
                     "outputCost": 3.5e-7
                 },
                 {
@@ -22977,7 +22977,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -23012,8 +23012,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.35e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -23083,7 +23083,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -23117,7 +23117,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
+                    "inputCost": 5e-8,
                     "outputCost": 2e-7
                 },
                 {
@@ -23188,7 +23188,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.15e-7
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -23469,7 +23469,7 @@ const provider2 = [
                     "cacheCreationInputCost": 0,
                     "cacheReadInputCost": 4.5375e-8,
                     "inputCost": 1.815e-7,
-                    "outputCost": 0.0000016025
+                    "outputCost": 0.0000015125
                 },
                 {
                     "serviceTier": "flex",
@@ -24070,7 +24070,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
+                    "inputCost": 6e-8,
                     "outputCost": 1.7e-7
                 },
                 {
@@ -24105,8 +24105,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.35e-7,
-                    "outputCost": 2.25e-7
+                    "inputCost": 1.4e-7,
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -24140,8 +24140,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 4.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 5e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -24175,8 +24175,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.75e-7,
-                    "outputCost": 7.05e-7
+                    "inputCost": 1.7e-7,
+                    "outputCost": 7.1e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -24245,7 +24245,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -24280,8 +24280,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 1.15e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -24385,8 +24385,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -24421,7 +24421,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 6e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -24455,7 +24455,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
+                    "inputCost": 1.2e-7,
                     "outputCost": 3.5e-7
                 },
                 {
@@ -24490,7 +24490,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -24525,8 +24525,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.35e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -24631,7 +24631,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.8e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -24701,7 +24701,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.15e-7
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25029,8 +25029,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.499925e-7,
-                    "outputCost": 0.0000013034265
+                    "inputCost": 4.49992e-7,
+                    "outputCost": 0.000001303426
                 },
                 {
                     "serviceTier": "flex",
@@ -25136,7 +25136,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 7e-8,
-                    "outputCost": 2.25e-7
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25171,7 +25171,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.8e-7,
-                    "outputCost": 2.95e-7
+                    "outputCost": 3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25240,7 +25240,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.35e-7,
+                    "inputCost": 2.3e-7,
                     "outputCost": 9.3e-7
                 },
                 {
@@ -25311,7 +25311,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.9e-7,
-                    "outputCost": 0.000001165
+                    "outputCost": 0.00000117
                 },
                 {
                     "serviceTier": "flex",
@@ -25345,8 +25345,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.55e-7,
-                    "outputCost": 1.55e-7
+                    "inputCost": 1.5e-7,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25415,8 +25415,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 1.15e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25450,8 +25450,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.55e-7,
-                    "outputCost": 4.65e-7
+                    "inputCost": 1.5e-7,
+                    "outputCost": 4.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25485,8 +25485,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
-                    "outputCost": 1.85e-7
+                    "inputCost": 5e-8,
+                    "outputCost": 1.8e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25520,7 +25520,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
+                    "inputCost": 5e-8,
                     "outputCost": 1.8e-7
                 },
                 {
@@ -25555,8 +25555,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 4.65e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 4.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25590,8 +25590,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 2.35e-7
+                    "inputCost": 5e-8,
+                    "outputCost": 2.3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25625,8 +25625,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 4.65e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 4.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -25660,8 +25660,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 1.55e-7
+                    "inputCost": 6e-8,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -26567,8 +26567,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 1.75e-7
+                    "inputCost": 6e-8,
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -26637,7 +26637,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 5e-8
                 },
                 {
@@ -26673,7 +26673,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.8e-7,
-                    "outputCost": 7.25e-7
+                    "outputCost": 7.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -26742,7 +26742,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -26882,7 +26882,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -26917,8 +26917,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -26987,8 +26987,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.65e-7,
-                    "outputCost": 0.000001515
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
                 },
                 {
                     "serviceTier": "flex",
@@ -27023,7 +27023,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.2e-7,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -27057,8 +27057,8 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.45e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -27092,7 +27092,7 @@ const provider2 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -27163,7 +27163,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -27233,7 +27233,7 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -27637,8 +27637,8 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost": 0,
                     "cacheReadInputCost": 4.125e-8,
-                    "inputCost": 1.65e-7,
-                    "outputCost": 0.000001375
+                    "inputCost": 1.595e-7,
+                    "outputCost": 0.000001342
                 },
                 {
                     "serviceTier": "flex",
@@ -27993,8 +27993,8 @@ const provider2 = [
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost": 0,
                     "cacheReadInputCost": 4.125e-8,
-                    "inputCost": 1.65e-7,
-                    "outputCost": 0.000001375
+                    "inputCost": 1.595e-7,
+                    "outputCost": 0.0000013255
                 },
                 {
                     "serviceTier": "flex",
@@ -28280,10 +28280,10 @@ const provider2 = [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 6.25e-7,
-                    "cacheReadInputCost": 1.5e-8,
-                    "inputCost": 5e-7,
-                    "outputCost": 0.0000015
+                    "cacheCreationInputCost": 0.00000125,
+                    "cacheReadInputCost": 3e-8,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000003
                 }
             ],
             "maxTokens": null,
@@ -28304,10 +28304,10 @@ const provider2 = [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 6.875e-7,
-                    "cacheReadInputCost": 1.65e-8,
-                    "inputCost": 5.5e-7,
-                    "outputCost": 0.00000165
+                    "cacheCreationInputCost": 0.000001375,
+                    "cacheReadInputCost": 3.3e-8,
+                    "inputCost": 0.0000011,
+                    "outputCost": 0.0000033
                 }
             ],
             "maxTokens": null,
@@ -51172,6 +51172,62 @@ const provider21 = [
             "cacheCreationInputCost": 5.0001e-7,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 2
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000004
+                }
+            ],
+            "maxTokens": null,
+            "name": "databricks/system.ai.claude-opus-5-6",
+            "type": "chat",
+            "inputCost": 0.000004,
+            "inputCostUnit": "token",
+            "outputCost": 0.00002,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000004,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 4
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000002
+                }
+            ],
+            "maxTokens": null,
+            "name": "databricks/system.ai.claude-sonnet-5-6",
+            "type": "chat",
+            "inputCost": 0.000002,
+            "inputCostUnit": "token",
+            "outputCost": 0.00001,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000002,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "databricks/system.ai.gemini-helium",
+            "type": "chat",
+            "inputCost": 0.0000015,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000075,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.0000015,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
         }
     ] as const
 
@@ -81616,6 +81672,64 @@ const provider75 = [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.0000025,
+                    "cacheReadInputCost": 1e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000008
+                }
+            ],
+            "maxTokens": null,
+            "name": "vertex_ai/claude-opus-5-6",
+            "type": "chat",
+            "inputCost": 0.000004,
+            "inputCostUnit": "token",
+            "outputCost": 0.00002,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 4
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.0000025,
+                    "cacheReadInputCost": 1e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.00001
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000008
+                }
+            ],
+            "maxTokens": null,
+            "name": "vertex_ai/claude-opus-5-6@default",
+            "type": "chat",
+            "inputCost": 0.000004,
+            "inputCostUnit": "token",
+            "outputCost": 0.00002,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 4
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
                     "cacheCreationInputCost": 0.000003125,
                     "cacheReadInputCost": 2.5e-7,
                     "inputCost": 0.0000025,
@@ -81912,6 +82026,64 @@ const provider75 = [
             ],
             "maxTokens": null,
             "name": "vertex_ai/claude-sonnet-5-5@default",
+            "type": "chat",
+            "inputCost": 0.000002,
+            "inputCostUnit": "token",
+            "outputCost": 0.00001,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.0000025,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.00000125,
+                    "cacheReadInputCost": 5e-8,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000005
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000004
+                }
+            ],
+            "maxTokens": null,
+            "name": "vertex_ai/claude-sonnet-5-6",
+            "type": "chat",
+            "inputCost": 0.000002,
+            "inputCostUnit": "token",
+            "outputCost": 0.00001,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.0000025,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.00000125,
+                    "cacheReadInputCost": 5e-8,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000005
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.000004
+                }
+            ],
+            "maxTokens": null,
+            "name": "vertex_ai/claude-sonnet-5-6@default",
             "type": "chat",
             "inputCost": 0.000002,
             "inputCostUnit": "token",
@@ -92265,7 +92437,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.50833e-7,
-                    "outputCost": 0.0000010162055
+                    "outputCost": 0.000001016206
                 },
                 {
                     "serviceTier": "flex",
@@ -92334,8 +92506,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 1.75e-7
+                    "inputCost": 6e-8,
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -92404,7 +92576,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 5e-8
                 },
                 {
@@ -92440,7 +92612,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.8e-7,
-                    "outputCost": 7.25e-7
+                    "outputCost": 7.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -92579,7 +92751,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -92719,7 +92891,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -92754,8 +92926,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -92824,8 +92996,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.65e-7,
-                    "outputCost": 0.000001515
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
                 },
                 {
                     "serviceTier": "flex",
@@ -92895,7 +93067,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.2e-7,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -92929,8 +93101,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.45e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -92964,7 +93136,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -93035,7 +93207,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -93105,7 +93277,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -93629,7 +93801,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
+                    "inputCost": 6e-8,
                     "outputCost": 1.7e-7
                 },
                 {
@@ -93664,8 +93836,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.35e-7,
-                    "outputCost": 2.25e-7
+                    "inputCost": 1.4e-7,
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -93699,8 +93871,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 4.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 5e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -93734,8 +93906,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.75e-7,
-                    "outputCost": 7.05e-7
+                    "inputCost": 1.7e-7,
+                    "outputCost": 7.1e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -93874,7 +94046,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -94014,7 +94186,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -94049,8 +94221,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -94085,7 +94257,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 6e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -94119,7 +94291,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.55e-7,
+                    "inputCost": 3.6e-7,
                     "outputCost": 0.00000147
                 },
                 {
@@ -94190,7 +94362,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.2e-7,
-                    "outputCost": 3.55e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -94224,7 +94396,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -94259,8 +94431,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.35e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -94330,7 +94502,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.55e-7
+                    "outputCost": 3.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -94365,7 +94537,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.8e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -94400,7 +94572,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.55e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -94680,7 +94852,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.1e-7,
-                    "outputCost": 0.000001565
+                    "outputCost": 0.00000156
                 },
                 {
                     "serviceTier": "flex",
@@ -96919,8 +97091,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.55e-7
+                    "inputCost": 4e-8,
+                    "outputCost": 1.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -97024,8 +97196,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 4.55e-7
+                    "inputCost": 1.1e-7,
+                    "outputCost": 4.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -97129,8 +97301,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.35e-7,
-                    "outputCost": 9.35e-7
+                    "inputCost": 2.3e-7,
+                    "outputCost": 9.3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -98110,7 +98282,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -98144,7 +98316,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
+                    "inputCost": 5e-8,
                     "outputCost": 2e-7
                 },
                 {
@@ -98249,7 +98421,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.45e-7,
+                    "inputCost": 1.5e-7,
                     "outputCost": 5.8e-7
                 },
                 {
@@ -98285,7 +98457,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -98320,7 +98492,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -99544,7 +99716,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
+                    "inputCost": 6e-8,
                     "outputCost": 1.7e-7
                 },
                 {
@@ -99579,8 +99751,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.35e-7,
-                    "outputCost": 2.25e-7
+                    "inputCost": 1.4e-7,
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -99614,8 +99786,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 4.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 5e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -99649,8 +99821,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.75e-7,
-                    "outputCost": 7.05e-7
+                    "inputCost": 1.7e-7,
+                    "outputCost": 7.1e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -99789,7 +99961,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -99824,8 +99996,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 1.15e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -99929,8 +100101,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -99965,7 +100137,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 6e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -99999,7 +100171,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
+                    "inputCost": 1.2e-7,
                     "outputCost": 3.5e-7
                 },
                 {
@@ -100034,7 +100206,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -100069,8 +100241,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.35e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -100140,7 +100312,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1e-7,
-                    "outputCost": 3.95e-7
+                    "outputCost": 4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -100174,7 +100346,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
+                    "inputCost": 5e-8,
                     "outputCost": 2e-7
                 },
                 {
@@ -100245,7 +100417,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.15e-7
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -100559,7 +100731,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
+                    "inputCost": 6e-8,
                     "outputCost": 1.7e-7
                 },
                 {
@@ -100594,8 +100766,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.35e-7,
-                    "outputCost": 2.25e-7
+                    "inputCost": 1.4e-7,
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -100629,8 +100801,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 4.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 5e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -100664,8 +100836,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.75e-7,
-                    "outputCost": 7.05e-7
+                    "inputCost": 1.7e-7,
+                    "outputCost": 7.1e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -100804,7 +100976,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.95e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 8.8e-7
                 },
                 {
@@ -100839,8 +101011,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 1.15e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -100944,8 +101116,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -100980,7 +101152,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 6e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101014,7 +101186,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
+                    "inputCost": 1.2e-7,
                     "outputCost": 3.5e-7
                 },
                 {
@@ -101049,7 +101221,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -101084,8 +101256,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.35e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.4e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101190,7 +101362,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.75e-7
+                    "outputCost": 1.8e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101260,7 +101432,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 4e-8,
-                    "outputCost": 1.15e-7
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101574,8 +101746,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.499925e-7,
-                    "outputCost": 0.0000013034265
+                    "inputCost": 4.49992e-7,
+                    "outputCost": 0.000001303426
                 },
                 {
                     "serviceTier": "flex",
@@ -101645,7 +101817,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 7e-8,
-                    "outputCost": 2.25e-7
+                    "outputCost": 2.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101680,7 +101852,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.8e-7,
-                    "outputCost": 2.95e-7
+                    "outputCost": 3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101749,7 +101921,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.35e-7,
+                    "inputCost": 2.3e-7,
                     "outputCost": 9.3e-7
                 },
                 {
@@ -101890,7 +102062,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 3.9e-7,
-                    "outputCost": 0.000001165
+                    "outputCost": 0.00000117
                 },
                 {
                     "serviceTier": "flex",
@@ -101924,8 +102096,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.55e-7,
-                    "outputCost": 1.55e-7
+                    "inputCost": 1.5e-7,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -101994,8 +102166,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 1.15e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 1.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102065,7 +102237,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 8e-8,
-                    "outputCost": 2.35e-7
+                    "outputCost": 2.3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102169,8 +102341,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.55e-7,
-                    "outputCost": 4.65e-7
+                    "inputCost": 1.5e-7,
+                    "outputCost": 4.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102204,8 +102376,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
-                    "outputCost": 1.85e-7
+                    "inputCost": 5e-8,
+                    "outputCost": 1.8e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102239,7 +102411,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 4.5e-8,
+                    "inputCost": 5e-8,
                     "outputCost": 1.8e-7
                 },
                 {
@@ -102309,8 +102481,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 4.65e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 4.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102344,8 +102516,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 2.35e-7
+                    "inputCost": 5e-8,
+                    "outputCost": 2.3e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102379,8 +102551,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 1.15e-7,
-                    "outputCost": 4.65e-7
+                    "inputCost": 1.2e-7,
+                    "outputCost": 4.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102414,8 +102586,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 1.55e-7
+                    "inputCost": 6e-8,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102904,8 +103076,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 5.5e-8,
-                    "outputCost": 1.75e-7
+                    "inputCost": 6e-8,
+                    "outputCost": 1.7e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -102974,7 +103146,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 5e-8
                 },
                 {
@@ -103010,7 +103182,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.8e-7,
-                    "outputCost": 7.25e-7
+                    "outputCost": 7.2e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -103149,7 +103321,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -103289,7 +103461,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.05e-7,
+                    "inputCost": 3e-7,
                     "outputCost": 9.1e-7
                 },
                 {
@@ -103324,8 +103496,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 2.5e-8,
-                    "outputCost": 2.5e-8
+                    "inputCost": 3e-8,
+                    "outputCost": 3e-8
                 },
                 {
                     "serviceTier": "flex",
@@ -103394,8 +103566,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.65e-7,
-                    "outputCost": 0.000001515
+                    "inputCost": 3.6e-7,
+                    "outputCost": 0.00000152
                 },
                 {
                     "serviceTier": "flex",
@@ -103465,7 +103637,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 1.2e-7,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -103499,8 +103671,8 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
-                    "outputCost": 1.45e-7
+                    "inputCost": 3e-8,
+                    "outputCost": 1.5e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -103534,7 +103706,7 @@ const provider95 = [
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
-                    "inputCost": 3.5e-8,
+                    "inputCost": 3e-8,
                     "outputCost": 1.4e-7
                 },
                 {
@@ -103605,7 +103777,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
@@ -103675,7 +103847,7 @@ const provider95 = [
                     "aboveInputTokens": 0,
                     "cacheReadInputCost": 0,
                     "inputCost": 9e-8,
-                    "outputCost": 3.65e-7
+                    "outputCost": 3.6e-7
                 },
                 {
                     "serviceTier": "flex",
