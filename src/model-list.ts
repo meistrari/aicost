@@ -1,5 +1,5 @@
-// Last updated: 2026-12-23T00:13:52.246Z
-// Next update: 2026-12-23T06:13:52.246Z
+// Last updated: 2026-12-23T06:09:03.559Z
+// Next update: 2026-12-23T12:09:03.559Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "typesafe"
 
@@ -51178,19 +51178,19 @@ const provider21 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost1h": 0.000004
+                    "cacheCreationInputCost1h": 0.00000800002
                 }
             ],
             "maxTokens": null,
             "name": "databricks/system.ai.claude-opus-5-6",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.00000400001,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00001999998,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCost": 1.9999e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000004,
+            "cacheCreationInputCost": 0.00000500003,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
@@ -51199,33 +51199,43 @@ const provider21 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost1h": 0.000002
+                    "cacheCreationInputCost1h": 0.00000400001
                 }
             ],
             "maxTokens": null,
             "name": "databricks/system.ai.claude-sonnet-5-6",
             "type": "chat",
-            "inputCost": 0.000002,
+            "inputCost": 0.00000199997,
             "inputCostUnit": "token",
-            "outputCost": 0.00001,
+            "outputCost": 0.00000999999,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 1.0003e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000002,
+            "cacheCreationInputCost": 0.00000249998,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
         {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost": 0.00000269998,
+                    "cacheReadInputCost": 1.3502e-7,
+                    "inputCost": 0.00000269998,
+                    "outputCost": 0.00001349998
+                }
+            ],
             "maxTokens": null,
             "name": "databricks/system.ai.gemini-helium",
             "type": "chat",
-            "inputCost": 0.0000015,
+            "inputCost": 0.00000150002,
             "inputCostUnit": "token",
-            "outputCost": 0.0000075,
+            "outputCost": 0.00000750002,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 7.498e-8,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000015,
+            "cacheCreationInputCost": 0.00000150002,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         }
@@ -70548,6 +70558,29 @@ const provider53 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.5e-9,
+                    "inputCost": 1.5e-7,
+                    "outputCost": 6e-7
+                }
+            ],
+            "maxTokens": null,
+            "name": "mistral/deepseek-v4-1-flash-1214",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7e-9,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
         }
     ] as const
 
