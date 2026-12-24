@@ -15980,11 +15980,11 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 100000,
-                    "inputCost": 5.5e-7,
-                    "outputCost": 0.00000275,
                     "cacheCreationInputCost": 6.875e-7,
                     "cacheCreationInputCost1h": 0.0000011,
-                    "cacheReadInputCost": 5.5e-8
+                    "cacheReadInputCost": 5.5e-8,
+                    "inputCost": 5.5e-7,
+                    "outputCost": 0.00000275
                 }
             ],
             "maxTokens": null,
