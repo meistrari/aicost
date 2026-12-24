@@ -31866,6 +31866,7 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 5e-7,
                     "cacheCreationInputCost": 5e-7,
                     "cacheReadInputCost": 4e-8,
                     "inputCost": 4e-7,
@@ -31874,6 +31875,7 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000001,
                     "cacheCreationInputCost": 0.000001,
                     "cacheReadInputCost": 8e-8,
                     "inputCost": 8e-7,
@@ -31930,6 +31932,7 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 5e-7,
                     "cacheCreationInputCost": 5e-7,
                     "cacheReadInputCost": 4e-8,
                     "inputCost": 4e-7,
@@ -31938,6 +31941,7 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000001,
                     "cacheCreationInputCost": 0.000001,
                     "cacheReadInputCost": 8e-8,
                     "inputCost": 8e-7,
@@ -37688,12 +37692,20 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 5e-7
+                    "cacheCreationInputCost12h": 5e-7,
+                    "cacheReadInputCost": 4e-8,
+                    "inputCost": 4e-7,
+                    "cacheCreationInputCost": 5e-7,
+                    "outputCost": 0.0000024
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000001
+                    "cacheCreationInputCost12h": 0.000001,
+                    "cacheReadInputCost": 8e-8,
+                    "inputCost": 8e-7,
+                    "cacheCreationInputCost": 0.000001,
+                    "outputCost": 0.0000036
                 },
                 {
                     "serviceTier": "standard",
@@ -37746,12 +37758,20 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 5e-7
+                    "cacheCreationInputCost12h": 5e-7,
+                    "cacheReadInputCost": 4e-8,
+                    "inputCost": 4e-7,
+                    "cacheCreationInputCost": 5e-7,
+                    "outputCost": 0.0000024
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000001
+                    "cacheCreationInputCost12h": 0.000001,
+                    "cacheReadInputCost": 8e-8,
+                    "inputCost": 8e-7,
+                    "cacheCreationInputCost": 0.000001,
+                    "outputCost": 0.0000036
                 },
                 {
                     "serviceTier": "standard",
@@ -59536,29 +59556,6 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
-        },
-        {
-            "tokenPricing": [
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.125e-8,
-                    "inputCost": 5.625e-7,
-                    "outputCost": 0.00000225
-                }
-            ],
-            "maxTokens": null,
-            "name": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
-            "type": "chat",
-            "inputCost": 4.5e-7,
-            "inputCostUnit": "token",
-            "outputCost": 0.0000018,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 9e-9,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 2
         },
         {
             "tokenPricing": [

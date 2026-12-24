@@ -1,5 +1,5 @@
-// Last updated: 2026-12-24T12:07:34.121Z
-// Next update: 2026-12-24T18:07:34.121Z
+// Last updated: 2026-12-24T18:06:12.390Z
+// Next update: 2026-12-25T00:06:12.390Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "opencode_go" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "typesafe"
 
@@ -31875,6 +31875,7 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 5e-7,
                     "cacheCreationInputCost": 5e-7,
                     "cacheReadInputCost": 4e-8,
                     "inputCost": 4e-7,
@@ -31883,6 +31884,7 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000001,
                     "cacheCreationInputCost": 0.000001,
                     "cacheReadInputCost": 8e-8,
                     "inputCost": 8e-7,
@@ -31939,6 +31941,7 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
+                    "cacheCreationInputCost12h": 5e-7,
                     "cacheCreationInputCost": 5e-7,
                     "cacheReadInputCost": 4e-8,
                     "inputCost": 4e-7,
@@ -31947,6 +31950,7 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
+                    "cacheCreationInputCost12h": 0.000001,
                     "cacheCreationInputCost": 0.000001,
                     "cacheReadInputCost": 8e-8,
                     "inputCost": 8e-7,
@@ -37698,12 +37702,20 @@ const provider5 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 5e-7
+                    "cacheCreationInputCost12h": 5e-7,
+                    "cacheReadInputCost": 4e-8,
+                    "inputCost": 4e-7,
+                    "cacheCreationInputCost": 5e-7,
+                    "outputCost": 0.0000024
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000001
+                    "cacheCreationInputCost12h": 0.000001,
+                    "cacheReadInputCost": 8e-8,
+                    "inputCost": 8e-7,
+                    "cacheCreationInputCost": 0.000001,
+                    "outputCost": 0.0000036
                 },
                 {
                     "serviceTier": "standard",
@@ -37756,12 +37768,20 @@ const provider5 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 5e-7
+                    "cacheCreationInputCost12h": 5e-7,
+                    "cacheReadInputCost": 4e-8,
+                    "inputCost": 4e-7,
+                    "cacheCreationInputCost": 5e-7,
+                    "outputCost": 0.0000024
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000001
+                    "cacheCreationInputCost12h": 0.000001,
+                    "cacheReadInputCost": 8e-8,
+                    "inputCost": 8e-7,
+                    "cacheCreationInputCost": 0.000001,
+                    "outputCost": 0.0000036
                 },
                 {
                     "serviceTier": "standard",
@@ -59570,29 +59590,6 @@ const provider29 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
-        },
-        {
-            "tokenPricing": [
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.125e-8,
-                    "inputCost": 5.625e-7,
-                    "outputCost": 0.00000225
-                }
-            ],
-            "maxTokens": null,
-            "name": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
-            "type": "chat",
-            "inputCost": 4.5e-7,
-            "inputCostUnit": "token",
-            "outputCost": 0.0000018,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 9e-9,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 2
         },
         {
             "tokenPricing": [
