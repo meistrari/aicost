@@ -1,5 +1,5 @@
-// Last updated: 2026-12-25T00:13:58.838Z
-// Next update: 2026-12-25T06:13:58.838Z
+// Last updated: 2026-12-25T06:09:27.508Z
+// Next update: 2026-12-25T12:09:27.508Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "opencode_go" | "opencode" | "typesafe"
 
@@ -60397,6 +60397,29 @@ const provider29 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.25e-7,
+                    "inputCost": 0.00000175,
+                    "outputCost": 0.0000055
+                }
+            ],
+            "maxTokens": null,
+            "name": "fireworks_ai/accounts/fireworks/models/glm-5p4",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         }
     ] as const
 
@@ -69198,11 +69221,11 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro",
             "type": "chat",
-            "inputCost": 0.00000172,
+            "inputCost": 0.0000017,
             "inputCostUnit": "token",
-            "outputCost": 0.00000515,
+            "outputCost": 0.0000034,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.7e-7,
+            "cacheReadInputCost": 1.3e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -69212,11 +69235,11 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813",
             "type": "chat",
-            "inputCost": 0.00000172,
+            "inputCost": 0.0000017,
             "inputCostUnit": "token",
-            "outputCost": 0.00000515,
+            "outputCost": 0.0000034,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.7e-7,
+            "cacheReadInputCost": 1.3e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -69226,15 +69249,15 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash",
             "type": "chat",
-            "inputCost": 4e-7,
+            "inputCost": 1.3e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000016,
+            "outputCost": 3.9e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-8,
+            "cacheReadInputCost": 4e-9,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 2
+            "priceTier": 1
         },
         {
             "maxTokens": null,
@@ -69254,15 +69277,15 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/deepseek-flash",
             "type": "chat",
-            "inputCost": 4e-7,
+            "inputCost": 1.3e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000016,
+            "outputCost": 3.9e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-8,
+            "cacheReadInputCost": 4e-9,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 2
+            "priceTier": 1
         },
         {
             "maxTokens": null,
@@ -69310,11 +69333,11 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/deepseek-v4-pro",
             "type": "chat",
-            "inputCost": 0.00000172,
+            "inputCost": 0.0000017,
             "inputCostUnit": "token",
-            "outputCost": 0.00000515,
+            "outputCost": 0.0000034,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1.7e-7,
+            "cacheReadInputCost": 1.3e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -69324,23 +69347,23 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/deepseek-v4.1-flash",
             "type": "chat",
-            "inputCost": 4e-7,
+            "inputCost": 1.3e-7,
             "inputCostUnit": "token",
-            "outputCost": 0.0000016,
+            "outputCost": 3.9e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-8,
+            "cacheReadInputCost": 4e-9,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 2
+            "priceTier": 1
         },
         {
             "maxTokens": null,
             "name": "inferenceapis/glm-5.3",
             "type": "chat",
-            "inputCost": 0.00000182,
+            "inputCost": 0.00000164,
             "inputCostUnit": "token",
-            "outputCost": 0.00000572,
+            "outputCost": 0.00000515,
             "outputCostUnit": "token",
             "cacheReadInputCost": 3.4e-7,
             "cacheReadInputCostUnit": "token",
@@ -69366,15 +69389,15 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/gpt-oss-120b",
             "type": "chat",
-            "inputCost": 2e-7,
+            "inputCost": 5e-8,
             "inputCostUnit": "token",
-            "outputCost": 8e-7,
+            "outputCost": 2.2e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": null,
-            "cacheReadInputCostUnit": null,
+            "cacheReadInputCost": 3e-8,
+            "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 2
+            "priceTier": 1
         },
         {
             "maxTokens": null,
@@ -69590,15 +69613,15 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/openai/gpt-oss-120b",
             "type": "chat",
-            "inputCost": 2e-7,
+            "inputCost": 5e-8,
             "inputCostUnit": "token",
-            "outputCost": 8e-7,
+            "outputCost": 2.2e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": null,
-            "cacheReadInputCostUnit": null,
+            "cacheReadInputCost": 3e-8,
+            "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 2
+            "priceTier": 1
         },
         {
             "maxTokens": null,
@@ -69688,9 +69711,9 @@ const provider49 = [
             "maxTokens": null,
             "name": "inferenceapis/zai-org/GLM-5.3",
             "type": "chat",
-            "inputCost": 0.00000182,
+            "inputCost": 0.00000164,
             "inputCostUnit": "token",
-            "outputCost": 0.00000572,
+            "outputCost": 0.00000515,
             "outputCostUnit": "token",
             "cacheReadInputCost": 3.4e-7,
             "cacheReadInputCostUnit": "token",
@@ -71700,29 +71723,6 @@ const provider55 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
-        },
-        {
-            "tokenPricing": [
-                {
-                    "serviceTier": "batch",
-                    "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.5e-9,
-                    "inputCost": 1.5e-7,
-                    "outputCost": 6e-7
-                }
-            ],
-            "maxTokens": null,
-            "name": "mistral/deepseek-v4-1-flash-1214",
-            "type": "chat",
-            "inputCost": 3e-7,
-            "inputCostUnit": "token",
-            "outputCost": 0.0000012,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 7e-9,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 2
         }
     ] as const
 
@@ -110974,6 +110974,20 @@ const provider115 = [
         },
         {
             "maxTokens": null,
+            "name": "oathbreaker/oathbreaker-glm-5.4",
+            "type": "chat",
+            "inputCost": 0.000003,
+            "inputCostUnit": "token",
+            "outputCost": 0.000004,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
             "name": "oathbreaker/oathbreaker-glm-5.3-flash",
             "type": "chat",
             "inputCost": 4e-7,
@@ -112581,7 +112595,7 @@ const provider120 = [
             "inputCostUnit": "token",
             "outputCost": 8e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2e-8,
+            "cacheReadInputCost": 6e-9,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -112638,6 +112652,34 @@ const provider120 = [
             "outputCost": 0.00000348,
             "outputCostUnit": "token",
             "cacheReadInputCost": 1.65e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "empiriolabs/ernie-5-5-flash-preview",
+            "type": "chat",
+            "inputCost": 2.1e-7,
+            "inputCostUnit": "token",
+            "outputCost": 8.475e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.1e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "empiriolabs/ernie-light-dt-1-0",
+            "type": "chat",
+            "inputCost": 8.475e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.000002955,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 8.475e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -112708,6 +112750,20 @@ const provider120 = [
             "outputCost": 0.000006,
             "outputCostUnit": "token",
             "cacheReadInputCost": 2.5e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "maxTokens": null,
+            "name": "empiriolabs/fugu-max-v2-0",
+            "type": "chat",
+            "inputCost": 0.000001,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000045,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -113175,6 +113231,20 @@ const provider120 = [
         },
         {
             "maxTokens": null,
+            "name": "empiriolabs/muse-glimmer-1-5-30b",
+            "type": "chat",
+            "inputCost": 1.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 6e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1.2e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
             "name": "empiriolabs/muse-glimmer-30b",
             "type": "chat",
             "inputCost": 2e-7,
@@ -113289,29 +113359,29 @@ const provider120 = [
             "maxTokens": null,
             "name": "empiriolabs/perplexity-advanced-deep-research",
             "type": "chat",
-            "inputCost": 0.000012,
+            "inputCost": 0.000003,
             "inputCostUnit": "token",
-            "outputCost": 0.00006,
+            "outputCost": 0.000012,
             "outputCostUnit": "token",
-            "cacheReadInputCost": null,
-            "cacheReadInputCostUnit": null,
+            "cacheReadInputCost": 1.5e-7,
+            "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 5
+            "priceTier": 3
         },
         {
             "maxTokens": null,
             "name": "empiriolabs/perplexity-deep-research",
             "type": "chat",
-            "inputCost": 0.0000048,
+            "inputCost": 0.000003,
             "inputCostUnit": "token",
-            "outputCost": 0.000019,
+            "outputCost": 0.000012,
             "outputCostUnit": "token",
-            "cacheReadInputCost": null,
-            "cacheReadInputCostUnit": null,
+            "cacheReadInputCost": 1.5e-7,
+            "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 4
+            "priceTier": 3
         },
         {
             "maxTokens": null,
@@ -114159,20 +114229,6 @@ const provider120 = [
         },
         {
             "maxTokens": null,
-            "name": "empiriolabs/step-5-preview",
-            "type": "chat",
-            "inputCost": 0.000001,
-            "inputCostUnit": "token",
-            "outputCost": 0.0000027,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 3
-        },
-        {
-            "maxTokens": null,
             "name": "empiriolabs/stepaudio-2-5-chat",
             "type": "chat",
             "inputCost": 0.0000015,
@@ -114240,6 +114296,34 @@ const provider120 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "empiriolabs/unlimited-ocr-2",
+            "type": "chat",
+            "inputCost": 1.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 6e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": null,
+            "cacheReadInputCostUnit": null,
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "empiriolabs/unlimited-svg",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000012,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": null,
+            "cacheReadInputCostUnit": null,
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
         }
     ] as const
 
