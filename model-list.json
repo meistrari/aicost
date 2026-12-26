@@ -112809,8 +112809,8 @@
             "inputCostUnit": "token",
             "outputCost": 0.0000044,
             "outputCostUnit": "token",
-            "cacheReadInputCost": null,
-            "cacheReadInputCostUnit": null,
+            "cacheReadInputCost": 2.6e-7,
+            "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3
@@ -112865,8 +112865,8 @@
             "inputCostUnit": "token",
             "outputCost": 2.5e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": null,
-            "cacheReadInputCostUnit": null,
+            "cacheReadInputCost": 6.75e-8,
+            "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
@@ -112907,7 +112907,7 @@
             "inputCostUnit": "token",
             "outputCost": 0.000004,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 2.2e-7,
+            "cacheReadInputCost": 1.9e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -114646,6 +114646,20 @@
         }
     ],
     "lyceum": [
+        {
+            "maxTokens": null,
+            "name": "lyceum/z-ai/glm-5.4",
+            "type": "chat",
+            "inputCost": 0.0000014,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000044,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
         {
             "maxTokens": null,
             "name": "lyceum/z-ai/glm-5.3",
