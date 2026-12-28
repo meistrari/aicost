@@ -1,5 +1,5 @@
-// Last updated: 2026-12-27T00:14:49.474Z
-// Next update: 2026-12-27T06:14:49.474Z
+// Last updated: 2026-12-28T00:15:46.479Z
+// Next update: 2026-12-28T06:15:46.479Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "opencode_go" | "opencode" | "typesafe"
 
@@ -41461,7 +41461,7 @@ const provider13 = [
             "maxTokens": null,
             "name": "embed-multilingual-light-v3.0",
             "type": "embedding",
-            "inputCost": 0.0001,
+            "inputCost": 1e-7,
             "inputCostUnit": "token",
             "outputCost": 0,
             "outputCostUnit": "token",
@@ -41469,7 +41469,7 @@ const provider13 = [
             "cacheReadInputCostUnit": null,
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 5
+            "priceTier": 1
         }
     ] as const
 
@@ -75321,8 +75321,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000625,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
         {
@@ -75335,8 +75335,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000625,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
         {
@@ -75349,8 +75349,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000625,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
         {
@@ -75363,8 +75363,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 3e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000375,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
         {
@@ -75377,8 +75377,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 1e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000125,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
         {
@@ -75639,8 +75639,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000625,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
         {
@@ -75653,8 +75653,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000625,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
         {
@@ -75667,8 +75667,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.0000025,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
         {
@@ -75681,8 +75681,8 @@ const provider64 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 3e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
+            "cacheCreationInputCost": 0.00000375,
+            "cacheCreationInputCostUnit": "token",
             "priceTier": 4
         },
         {
@@ -76188,6 +76188,20 @@ const provider64 = [
         },
         {
             "maxTokens": null,
+            "name": "perplexity/perplexity/hydra-1-flash",
+            "type": "responses",
+            "inputCost": 1.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        },
+        {
+            "maxTokens": null,
             "name": "perplexity/perplexity/nemotron-3.5-lightning-30b-a3b",
             "type": "responses",
             "inputCost": 1.15e-8,
@@ -76285,6 +76299,20 @@ const provider64 = [
             "priceTier": 4
         },
         {
+            "maxTokens": null,
+            "name": "perplexity/anthropic/claude-opus-5-6",
+            "type": "responses",
+            "inputCost": 0.000004,
+            "inputCostUnit": "token",
+            "outputCost": 0.00002,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 4
+        },
+        {
             "tokenPricing": [
                 {
                     "serviceTier": "standard",
@@ -76321,6 +76349,30 @@ const provider64 = [
             ],
             "maxTokens": null,
             "name": "perplexity/openai/gpt-6.2-astra",
+            "type": "responses",
+            "inputCost": 0.000008,
+            "inputCostUnit": "token",
+            "outputCost": 0.00004,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.00001,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 272000,
+                    "inputCost": 0.000016,
+                    "outputCost": 0.00006,
+                    "cacheReadInputCost": 8e-7,
+                    "cacheCreationInputCost": 0.00002
+                }
+            ],
+            "maxTokens": null,
+            "name": "perplexity/openai/gpt-6.3-astra",
             "type": "responses",
             "inputCost": 0.000008,
             "inputCostUnit": "token",
@@ -76479,6 +76531,20 @@ const provider64 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 4
+        },
+        {
+            "maxTokens": null,
+            "name": "perplexity/google/gemini-helium",
+            "type": "responses",
+            "inputCost": 0.0000015,
+            "inputCostUnit": "token",
+            "outputCost": 0.0000075,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         },
         {
             "tokenPricing": [
