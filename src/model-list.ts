@@ -1,5 +1,5 @@
-// Last updated: 2026-12-29T00:16:55.692Z
-// Next update: 2026-12-29T06:16:55.692Z
+// Last updated: 2026-12-29T06:09:17.779Z
+// Next update: 2026-12-29T12:09:17.779Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "opencode_go" | "opencode" | "typesafe"
 
@@ -51962,6 +51962,48 @@ const provider22 = [
             "cacheCreationInputCost": 0.00000150002,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.00001999998
+                }
+            ],
+            "maxTokens": null,
+            "name": "databricks/system.ai.claude-fable-5-1-pre-efs-zdr",
+            "type": "chat",
+            "inputCost": 0.00000999999,
+            "inputCostUnit": "token",
+            "outputCost": 0.00005000002,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.4997e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.00001249997,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "cacheCreationInputCost1h": 0.00001599997
+                }
+            ],
+            "maxTokens": null,
+            "name": "databricks/system.ai.claude-fable-5-2-pre-efs-zdr",
+            "type": "chat",
+            "inputCost": 0.00000800002,
+            "inputCostUnit": "token",
+            "outputCost": 0.00004000003,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1.9999e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": 0.00000999999,
+            "cacheCreationInputCostUnit": "token",
+            "priceTier": 5
         }
     ] as const
 
@@ -85743,6 +85785,20 @@ const provider89 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 1
+        },
+        {
+            "maxTokens": null,
+            "name": "wandb/thinkingmachines/Inkling-2-Small",
+            "type": "chat",
+            "inputCost": 3e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.000001,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 2.9e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 2
         }
     ] as const
 
