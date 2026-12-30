@@ -72,26 +72,6 @@ export const geminiApiModels: Record<string, RawModel> = {
         { input: 0.75, output: 4.5, cache: 0.075, audio: 0.75, cachedAudio: 0.075 },
         { input: 2.7, output: 16.2, cache: 0.27, audio: 2.7, cachedAudio: 0.27 },
     ),
-    // Standard: 01FB-5D61-EA5A, 2156-A528-227F, 43CF-1C24-D5F0.
-    // Flex audio cache 791B-DB56-1F3D is $0.075/M, unlike text at $0.0375/M.
-    'gemini-3.7-flash': skuModel(
-        { input: 0.75, output: 3.75, cache: 0.075, audio: 0.75, cachedAudio: 0.075 },
-        { input: 0.375, output: 1.875, cache: 0.0375, audio: 0.375, cachedAudio: 0.075 },
-        { input: 1.35, output: 6.75, cache: 0.135, audio: 1.35, cachedAudio: 0.135 },
-        '2027-01-01T00:00:00Z',
-    ),
-    'gemini-3.8-flash': model(
-        { input: 0.75, output: 3.75, cache: 0.075 },
-        { input: 0.375, output: 1.875, cache: 0.0375 },
-        { input: 1.35, output: 6.75, cache: 0.135 },
-        { pricingValidUntil: '2027-01-01T00:00:00Z' },
-    ),
-    'gemini-3.6-flash': model(
-        { input: 0.75, output: 3.75, cache: 0.075 },
-        { input: 0.375, output: 1.875, cache: 0.0375 },
-        { input: 1.35, output: 6.75, cache: 0.135 },
-        { pricingValidUntil: '2027-01-01T00:00:00Z' },
-    ),
     'gemini-3.5-flash-lite': model(
         { input: 0.3, output: 2.5, cache: 0.03 },
         { input: 0.15, output: 1.25, cache: 0.02 },
@@ -158,12 +138,31 @@ export const vertexNonGlobalMultipliers: Record<string, number> = {
     'gemini-2.5-flash-lite': 1,
 }
 
-// Stop using introductory rates at the earliest UTC boundary instead of silently
-// extending them. This is an expiry guard, not an assertion about billing timezone.
-export const vertexPricingValidUntil: Record<string, string> = {
-    'gemini-3.8-flash': '2027-01-01T00:00:00Z',
-    'gemini-3.7-flash': '2027-01-01T00:00:00Z',
-    'gemini-3.6-flash': '2027-01-01T00:00:00Z',
+export function applyGemini37AudioAndBatchCacheRules(model: {
+    inputCost: number | null
+    cacheReadInputCost: number | null
+    tokenPricing?: TokenPricingTier[]
+}): TokenPricingTier[] {
+    const tiers = [...(model.tokenPricing ?? [])]
+    if (!tiers.some(t => t.serviceTier === 'standard' && t.aboveInputTokens === 0))
+        tiers.unshift({ serviceTier: 'standard', aboveInputTokens: 0 })
+
+    return tiers.map(({ serviceTier, aboveInputTokens, ...rates }) => {
+        const standard = serviceTier === 'standard'
+        const input = rates.inputCost ?? (standard ? model.inputCost : undefined)
+        const cache = rates.cacheReadInputCost ?? (standard ? model.cacheReadInputCost : undefined)
+        if (serviceTier === 'batch')
+            delete rates.cacheReadInputCost
+        // Gemini API SKU 791B-DB56-1F3D priced promotional Flex audio cache separately.
+        const audioCache = serviceTier === 'flex' && cache === 0.0375e-6 ? 0.075e-6 : cache
+        return {
+            serviceTier,
+            aboveInputTokens,
+            inputAudioCost: input,
+            cacheReadAudioCost: serviceTier === 'batch' ? undefined : audioCache ?? undefined,
+            ...rates,
+        }
+    })
 }
 
 // Explicit Vertex audio dimensions verified against the Standard, Priority and

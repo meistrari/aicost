@@ -2,7 +2,7 @@ import { extractTokenPricing } from '../src/token-pricing'
 import type { TokenPricingTier } from '../src/token-pricing'
 import { join } from 'node:path'
 import { additionalModels } from './additional-models'
-import { geminiApiModels, vertexAudioPricing, vertexNonGlobalMultipliers, vertexPricingValidUntil } from './google-models'
+import { applyGemini37AudioAndBatchCacheRules, geminiApiModels, vertexAudioPricing, vertexNonGlobalMultipliers } from './google-models'
 
 type ModelMode = 'chat' | 'completion' | 'embedding' | 'responses'
 type InputCostUnit = 'token' | 'request' | 'pixel' | null
@@ -32,6 +32,7 @@ export type RawModel = {
 type RawModelIndex = Record<string, RawModel>
 
 type IndexedModel = {
+    promotion?: { endsAt: string, unchanged: ('input' | 'output')[] }
     nonGlobalCostMultiplier?: number
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
@@ -213,12 +214,20 @@ function calculatePriceTier(inputCost: number | null, outputCost: number | null,
     return 5
 }
 
+const flashNames = ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash']
+
 export function buildModelPerProvider(modelIndex: RawModelIndex): Record<string, IndexedModel[]> {
     const modelList = Object.entries(modelIndex).map(([name, model]) =>
         model.litellm_provider === 'gemini' && name === 'gemini/gemini-4-argon'
             ? { name: 'gemini-4-argon', model: { ...model, litellm_provider: 'gemini-api' } }
             : { name, model },
     )
+
+    for (const name of flashNames) {
+        const model = modelIndex[`gemini/${name}`]
+        if (model?.litellm_provider === 'gemini')
+            modelList.push({ name, model: { ...model, litellm_provider: 'gemini-api' } })
+    }
 
     return modelList.reduce<Record<string, IndexedModel[]>>((acc, { model, name }) => {
         const litellmProvider = model.litellm_provider
@@ -310,6 +319,9 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
     const geminiModels = new Map((result['gemini-api'] ?? []).map(model => [model.name, model]))
     for (const model of buildModelPerProvider(geminiApiModels)['gemini-api'] ?? [])
         geminiModels.set(model.name, model)
+    const flash37 = geminiModels.get('gemini-3.7-flash')
+    if (flash37)
+        geminiModels.set(flash37.name, { ...flash37, tokenPricing: applyGemini37AudioAndBatchCacheRules(flash37) })
     result['gemini-api'] = [...geminiModels.values()]
     const vertexModels = new Map((result['vertex-ai'] ?? []).map(model => [model.name, model]))
     for (const model of result.vertex_ai ?? []) {
@@ -330,7 +342,6 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
             ...model,
             ...(patches ? { tokenPricing: [...tiers.values()] } : {}),
             ...(vertexNonGlobalMultipliers[model.name] === undefined ? {} : { nonGlobalCostMultiplier: vertexNonGlobalMultipliers[model.name] }),
-            ...(vertexPricingValidUntil[model.name] ? { pricingValidUntil: vertexPricingValidUntil[model.name] } : {}),
         }
     })
     return result
@@ -370,9 +381,77 @@ export function createModelListFileContent(modelPerProvider: Record<string, Inde
     return modelListFileContent
 }
 
+export function validateFlashPricing(modelPerProvider: Record<string, IndexedModel[]>) {
+    for (const provider of ['gemini-api', 'vertex-ai']) {
+        for (const name of flashNames) {
+            const rate = modelPerProvider[provider]?.find(m => m.name === name)
+            for (const service of ['standard', 'batch', 'flex', 'priority']) {
+                const tier = service === 'standard' ? rate : rate?.tokenPricing?.find(t => t.serviceTier === service && t.aboveInputTokens === 0)
+                if ((tier?.inputCost ?? 0) <= 0 || (tier?.outputCost ?? 0) <= 0)
+                    throw new Error(`Incomplete Flash pricing for ${provider}/${name} (${service})`)
+                const unpricedBatch = provider === 'gemini-api' && name === 'gemini-3.7-flash' && service === 'batch'
+                if (!unpricedBatch && (tier?.cacheReadInputCost ?? 0) <= 0)
+                    throw new Error(`Missing cache pricing for ${provider}/${name} (${service})`)
+            }
+        }
+    }
+}
+
+function samePrice(a: number | null, b: number | null) {
+    return a != null && b != null && Math.abs(a - b) <= Number.EPSILON * Math.max(Math.abs(a), Math.abs(b))
+}
+
+export function trackPromotions(previous: Record<string, IndexedModel[]>, current: Record<string, IndexedModel[]>, now = Date.now()) {
+    const stale: string[] = []
+    const missing: string[] = []
+    for (const [provider, models] of Object.entries(previous)) {
+        for (const old of models) {
+            const endsAt = old.pricingValidUntil ?? old.promotion?.endsAt
+            if (!endsAt)
+                continue
+            const tracked = old.promotion?.unchanged ?? (['input', 'output'] as const)
+            const model = current[provider]?.find(m => m.name === old.name)
+            if (!model) {
+                if (tracked.length)
+                    missing.push(`${provider}/${old.name}`)
+                continue
+            }
+            if (model.pricingValidUntil && model.pricingValidUntil !== endsAt)
+                continue
+            const unchanged = tracked.filter(key =>
+                samePrice(old[`${key}Cost`], model[`${key}Cost`])
+                && model[`${key}CostUnit`] === old[`${key}CostUnit`])
+            if (unchanged.length || model.pricingValidUntil)
+                model.promotion = { endsAt, unchanged }
+            if (unchanged.length && now >= Date.parse(endsAt) + 24 * 60 * 60 * 1000)
+                stale.push(`${provider}/${model.name} (${unchanged.join(' and ')})`)
+        }
+    }
+    const warnings = []
+    if (stale.length)
+        warnings.push(`Promotion ended at least 24h ago. Prices still unchanged: ${stale.join(', ')}`)
+    if (missing.length)
+        warnings.push(`Promotion tracking lost for missing models: ${missing.join(', ')}`)
+    if (warnings.length)
+        console.warn(`::warning::${warnings.join(' | ').replaceAll('%', '%25').replace(/[\r\n]/g, ' ')}`)
+}
+
+export function parsePreviousCatalog(text: string): Record<string, IndexedModel[]> {
+    try {
+        return JSON.parse(text)
+    }
+    catch {
+        throw new Error('Invalid model-list.json. Restore a valid copy from main to preserve promotion history, then rerun bun run index.')
+    }
+}
+
 async function main(): Promise<void> {
+    const file = Bun.file(MODEL_LIST_JSON_PATH)
+    const previous = await file.exists() ? parsePreviousCatalog(await file.text()) : {}
     const modelIndex = await fetchModelIndex()
     const modelPerProvider = mergeAdditionalModels(buildModelPerProvider(modelIndex))
+    validateFlashPricing(modelPerProvider)
+    trackPromotions(previous, modelPerProvider)
     const modelPerProviderContent = JSON.stringify(modelPerProvider, null, 4)
     const modelListFileContent = createModelListFileContent(modelPerProvider)
 
