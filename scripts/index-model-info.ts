@@ -2,7 +2,7 @@ import { extractTokenPricing } from '../src/token-pricing'
 import type { TokenPricingTier } from '../src/token-pricing'
 import { join } from 'node:path'
 import { additionalModels } from './additional-models'
-import { geminiApiModels, vertexAudioPricing, vertexNonGlobalMultipliers, vertexPricingValidUntil } from './google-models'
+import { gemini37Tiers, geminiApiModels, vertexAudioPricing, vertexNonGlobalMultipliers } from './google-models'
 
 type ModelMode = 'chat' | 'completion' | 'embedding' | 'responses'
 type InputCostUnit = 'token' | 'request' | 'pixel' | null
@@ -213,12 +213,20 @@ function calculatePriceTier(inputCost: number | null, outputCost: number | null,
     return 5
 }
 
+const flashNames = ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash']
+
 export function buildModelPerProvider(modelIndex: RawModelIndex): Record<string, IndexedModel[]> {
     const modelList = Object.entries(modelIndex).map(([name, model]) =>
         model.litellm_provider === 'gemini' && name === 'gemini/gemini-4-argon'
             ? { name: 'gemini-4-argon', model: { ...model, litellm_provider: 'gemini-api' } }
             : { name, model },
     )
+
+    for (const name of flashNames) {
+        const model = modelIndex[`gemini/${name}`]
+        if (model?.litellm_provider === 'gemini')
+            modelList.push({ name, model: { ...model, litellm_provider: 'gemini-api' } })
+    }
 
     return modelList.reduce<Record<string, IndexedModel[]>>((acc, { model, name }) => {
         const litellmProvider = model.litellm_provider
@@ -310,6 +318,9 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
     const geminiModels = new Map((result['gemini-api'] ?? []).map(model => [model.name, model]))
     for (const model of buildModelPerProvider(geminiApiModels)['gemini-api'] ?? [])
         geminiModels.set(model.name, model)
+    const flash37 = geminiModels.get('gemini-3.7-flash')
+    if (flash37)
+        geminiModels.set(flash37.name, { ...flash37, tokenPricing: gemini37Tiers(flash37.tokenPricing) })
     result['gemini-api'] = [...geminiModels.values()]
     const vertexModels = new Map((result['vertex-ai'] ?? []).map(model => [model.name, model]))
     for (const model of result.vertex_ai ?? []) {
@@ -330,7 +341,6 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
             ...model,
             ...(patches ? { tokenPricing: [...tiers.values()] } : {}),
             ...(vertexNonGlobalMultipliers[model.name] === undefined ? {} : { nonGlobalCostMultiplier: vertexNonGlobalMultipliers[model.name] }),
-            ...(vertexPricingValidUntil[model.name] ? { pricingValidUntil: vertexPricingValidUntil[model.name] } : {}),
         }
     })
     return result
@@ -373,6 +383,16 @@ export function createModelListFileContent(modelPerProvider: Record<string, Inde
 async function main(): Promise<void> {
     const modelIndex = await fetchModelIndex()
     const modelPerProvider = mergeAdditionalModels(buildModelPerProvider(modelIndex))
+    // A partial refresh must not replace the last working Flash prices.
+    for (const provider of ['gemini-api', 'vertex-ai']) {
+        for (const name of flashNames) {
+            const rate = modelPerProvider[provider]?.find(m => m.name === name)
+            const tiers = ['batch', 'flex', 'priority'].map(service =>
+                rate?.tokenPricing?.find(t => t.serviceTier === service && t.aboveInputTokens === 0))
+            if ([rate, ...tiers].some(t => (t?.inputCost ?? 0) <= 0 || (t?.outputCost ?? 0) <= 0))
+                throw new Error(`Incomplete Flash pricing for ${provider}/${name}`)
+        }
+    }
     const modelPerProviderContent = JSON.stringify(modelPerProvider, null, 4)
     const modelListFileContent = createModelListFileContent(modelPerProvider)
 

@@ -68,9 +68,6 @@ test('refreshed permanent Google prices can remove the introductory expiry', () 
         delete model.pricingValidUntil;
         model.inputCost = 4e-6;
         model.outputCost = 20e-6;
-        const standard = model.tokenPricing.find(tier => tier.serviceTier === 'standard');
-        standard.inputCost = 4e-6;
-        standard.outputCost = 20e-6;
         globalThis.fetch = async () => Response.json(remote);
         const { calculateCost } = await import(${JSON.stringify(new URL('./index.ts', import.meta.url).href)});
         console.log(JSON.stringify(await calculateCost({ provider: 'gemini-api', model: 'gemini-3.8-flash', inputAmount: 1000, outputAmount: 100, pricingDate: '2027-01-02T00:00:00Z', strict: true })));

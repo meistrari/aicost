@@ -1,5 +1,5 @@
-// Last updated: 2026-12-30T12:07:22.986Z
-// Next update: 2026-12-30T18:07:22.986Z
+// Last updated: 2026-12-30T14:53:46.619Z
+// Next update: 2026-12-30T20:53:46.619Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "gnani" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "opencode_go" | "opencode" | "typesafe"
 
@@ -61484,8 +61484,7 @@ const provider32 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "pricingValidUntil": "2027-01-01T00:00:00Z"
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
@@ -61523,8 +61522,7 @@ const provider32 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "pricingValidUntil": "2027-01-01T00:00:00Z"
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
@@ -61562,8 +61560,7 @@ const provider32 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "pricingValidUntil": "2027-01-01T00:00:00Z"
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
@@ -110516,6 +110513,127 @@ const provider114 = [
         {
             "tokenPricing": [
                 {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 3.75e-7,
+                    "outputCost": 0.000001875
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 3.75e-7,
+                    "outputCost": 0.000001875
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000135,
+                    "outputCost": 0.00000675,
+                    "cacheReadInputCost": 1.35e-7
+                }
+            ],
+            "maxTokens": null,
+            "name": "gemini-3.6-flash",
+            "type": "chat",
+            "inputCost": 7.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.00000375,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 0,
+                    "inputAudioCost": 7.5e-7,
+                    "cacheReadAudioCost": 7.5e-8
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "inputAudioCost": 3.75e-7,
+                    "inputCost": 3.75e-7,
+                    "outputCost": 0.000001875
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "inputAudioCost": 3.75e-7,
+                    "cacheReadAudioCost": 7.5e-8,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 3.75e-7,
+                    "outputCost": 0.000001875
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputAudioCost": 0.00000135,
+                    "cacheReadAudioCost": 1.35e-7,
+                    "inputCost": 0.00000135,
+                    "outputCost": 0.00000675,
+                    "cacheReadInputCost": 1.35e-7
+                }
+            ],
+            "maxTokens": null,
+            "name": "gemini-3.7-flash",
+            "type": "chat",
+            "inputCost": 7.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.00000375,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 3.75e-7,
+                    "outputCost": 0.000001875
+                },
+                {
+                    "serviceTier": "flex",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 3.75e-8,
+                    "inputCost": 3.75e-7,
+                    "outputCost": 0.000001875
+                },
+                {
+                    "serviceTier": "priority",
+                    "aboveInputTokens": 0,
+                    "inputCost": 0.00000135,
+                    "outputCost": 0.00000675,
+                    "cacheReadInputCost": 1.35e-7
+                }
+            ],
+            "maxTokens": null,
+            "name": "gemini-3.8-flash",
+            "type": "chat",
+            "inputCost": 7.5e-7,
+            "inputCostUnit": "token",
+            "outputCost": 0.00000375,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
                     "inputCost": 0.0000015,
@@ -110558,147 +110676,6 @@ const provider114 = [
             "outputCost": 0.000009,
             "outputCostUnit": "token",
             "cacheReadInputCost": 1.5e-7,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 3
-        },
-        {
-            "pricingValidUntil": "2027-01-01T00:00:00Z",
-            "tokenPricing": [
-                {
-                    "serviceTier": "standard",
-                    "aboveInputTokens": 0,
-                    "inputCost": 7.5e-7,
-                    "outputCost": 0.00000375,
-                    "cacheReadInputCost": 7.5e-8,
-                    "inputAudioCost": 7.5e-7,
-                    "cacheReadAudioCost": 7.5e-8
-                },
-                {
-                    "serviceTier": "batch",
-                    "aboveInputTokens": 0,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875,
-                    "inputAudioCost": 3.75e-7
-                },
-                {
-                    "serviceTier": "flex",
-                    "aboveInputTokens": 0,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputAudioCost": 3.75e-7,
-                    "cacheReadAudioCost": 7.5e-8
-                },
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7,
-                    "inputAudioCost": 0.00000135,
-                    "cacheReadAudioCost": 1.35e-7
-                }
-            ],
-            "maxTokens": null,
-            "name": "gemini-3.7-flash",
-            "type": "chat",
-            "inputCost": 7.5e-7,
-            "inputCostUnit": "token",
-            "outputCost": 0.00000375,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 3
-        },
-        {
-            "pricingValidUntil": "2027-01-01T00:00:00Z",
-            "tokenPricing": [
-                {
-                    "serviceTier": "standard",
-                    "aboveInputTokens": 0,
-                    "inputCost": 7.5e-7,
-                    "outputCost": 0.00000375,
-                    "cacheReadInputCost": 7.5e-8
-                },
-                {
-                    "serviceTier": "batch",
-                    "aboveInputTokens": 0,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875,
-                    "cacheReadInputCost": 3.75e-8
-                },
-                {
-                    "serviceTier": "flex",
-                    "aboveInputTokens": 0,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875,
-                    "cacheReadInputCost": 3.75e-8
-                },
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
-                }
-            ],
-            "maxTokens": null,
-            "name": "gemini-3.8-flash",
-            "type": "chat",
-            "inputCost": 7.5e-7,
-            "inputCostUnit": "token",
-            "outputCost": 0.00000375,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
-            "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": null,
-            "cacheCreationInputCostUnit": null,
-            "priceTier": 3
-        },
-        {
-            "pricingValidUntil": "2027-01-01T00:00:00Z",
-            "tokenPricing": [
-                {
-                    "serviceTier": "standard",
-                    "aboveInputTokens": 0,
-                    "inputCost": 7.5e-7,
-                    "outputCost": 0.00000375,
-                    "cacheReadInputCost": 7.5e-8
-                },
-                {
-                    "serviceTier": "batch",
-                    "aboveInputTokens": 0,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875,
-                    "cacheReadInputCost": 3.75e-8
-                },
-                {
-                    "serviceTier": "flex",
-                    "aboveInputTokens": 0,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875,
-                    "cacheReadInputCost": 3.75e-8
-                },
-                {
-                    "serviceTier": "priority",
-                    "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
-                }
-            ],
-            "maxTokens": null,
-            "name": "gemini-3.6-flash",
-            "type": "chat",
-            "inputCost": 7.5e-7,
-            "inputCostUnit": "token",
-            "outputCost": 0.00000375,
-            "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,

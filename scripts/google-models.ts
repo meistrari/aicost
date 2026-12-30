@@ -22,7 +22,6 @@ function tier(rates: Rates, serviceTier: string, aboveInputTokens = 0): TokenPri
 function model(standard: Rates, discounted: Rates, priority: Rates, options?: {
     batch?: Rates
     long?: { standard: Rates, discounted: Rates, priority: Rates }
-    pricingValidUntil?: string
 }): RawModel {
     return {
         litellm_provider: 'gemini-api',
@@ -30,7 +29,6 @@ function model(standard: Rates, discounted: Rates, priority: Rates, options?: {
         input_cost_per_token: standard.input / 1e6,
         output_cost_per_token: standard.output / 1e6,
         cache_read_input_token_cost: standard.cache / 1e6,
-        pricingValidUntil: options?.pricingValidUntil,
         tokenPricing: [
             tier(standard, 'standard'),
             tier(options?.batch ?? discounted, 'batch'),
@@ -52,9 +50,9 @@ function model(standard: Rates, discounted: Rates, priority: Rates, options?: {
 // SKUs remain active. These tiers are verified against Gemini API service
 // AEFD-7695-64FA at https://cloud.google.com/skus (2026-10-30).
 // No separate Batch cache tariff was verified; do not borrow Flex's cache rate.
-function skuModel(standard: Rates, flex: Rates & { audio: number }, priority: Rates, pricingValidUntil?: string): RawModel {
+function skuModel(standard: Rates, flex: Rates & { audio: number }, priority: Rates): RawModel {
     return {
-        ...model(standard, flex, priority, { pricingValidUntil }),
+        ...model(standard, flex, priority),
         tokenPricing: [
             tier(standard, 'standard'),
             { serviceTier: 'batch', aboveInputTokens: 0, inputCost: flex.input / 1e6, outputCost: flex.output / 1e6, inputAudioCost: flex.audio / 1e6 },
@@ -71,26 +69,6 @@ export const geminiApiModels: Record<string, RawModel> = {
         { input: 1.5, output: 9, cache: 0.15, audio: 1.5, cachedAudio: 0.15 },
         { input: 0.75, output: 4.5, cache: 0.075, audio: 0.75, cachedAudio: 0.075 },
         { input: 2.7, output: 16.2, cache: 0.27, audio: 2.7, cachedAudio: 0.27 },
-    ),
-    // Standard: 01FB-5D61-EA5A, 2156-A528-227F, 43CF-1C24-D5F0.
-    // Flex audio cache 791B-DB56-1F3D is $0.075/M, unlike text at $0.0375/M.
-    'gemini-3.7-flash': skuModel(
-        { input: 0.75, output: 3.75, cache: 0.075, audio: 0.75, cachedAudio: 0.075 },
-        { input: 0.375, output: 1.875, cache: 0.0375, audio: 0.375, cachedAudio: 0.075 },
-        { input: 1.35, output: 6.75, cache: 0.135, audio: 1.35, cachedAudio: 0.135 },
-        '2027-01-01T00:00:00Z',
-    ),
-    'gemini-3.8-flash': model(
-        { input: 0.75, output: 3.75, cache: 0.075 },
-        { input: 0.375, output: 1.875, cache: 0.0375 },
-        { input: 1.35, output: 6.75, cache: 0.135 },
-        { pricingValidUntil: '2027-01-01T00:00:00Z' },
-    ),
-    'gemini-3.6-flash': model(
-        { input: 0.75, output: 3.75, cache: 0.075 },
-        { input: 0.375, output: 1.875, cache: 0.0375 },
-        { input: 1.35, output: 6.75, cache: 0.135 },
-        { pricingValidUntil: '2027-01-01T00:00:00Z' },
     ),
     'gemini-3.5-flash-lite': model(
         { input: 0.3, output: 2.5, cache: 0.03 },
@@ -158,12 +136,25 @@ export const vertexNonGlobalMultipliers: Record<string, number> = {
     'gemini-2.5-flash-lite': 1,
 }
 
-// Stop using introductory rates at the earliest UTC boundary instead of silently
-// extending them. This is an expiry guard, not an assertion about billing timezone.
-export const vertexPricingValidUntil: Record<string, string> = {
-    'gemini-3.8-flash': '2027-01-01T00:00:00Z',
-    'gemini-3.7-flash': '2027-01-01T00:00:00Z',
-    'gemini-3.6-flash': '2027-01-01T00:00:00Z',
+// LiteLLM omits the audio dimensions required by published SDKs. Keep the
+// verified Gemini API SKUs only where missing (Flex audio cache 791B-DB56-1F3D).
+export function gemini37Tiers(tiers: TokenPricingTier[] = []): TokenPricingTier[] {
+    const audio: TokenPricingTier[] = [
+        { serviceTier: 'standard', aboveInputTokens: 0, inputAudioCost: 0.75e-6, cacheReadAudioCost: 0.075e-6 },
+        { serviceTier: 'batch', aboveInputTokens: 0, inputAudioCost: 0.375e-6 },
+        { serviceTier: 'flex', aboveInputTokens: 0, inputAudioCost: 0.375e-6, cacheReadAudioCost: 0.075e-6 },
+        { serviceTier: 'priority', aboveInputTokens: 0, inputAudioCost: 1.35e-6, cacheReadAudioCost: 0.135e-6 },
+    ]
+    const rates = new Map(audio.map(t => [`${t.serviceTier}:${t.aboveInputTokens}`, t]))
+    for (const tier of tiers) {
+        const key = `${tier.serviceTier}:${tier.aboveInputTokens}`
+        const merged = { ...rates.get(key), ...tier }
+        // No verified direct API Batch cache SKU.
+        if (tier.serviceTier === 'batch')
+            delete merged.cacheReadInputCost
+        rates.set(key, merged)
+    }
+    return [...rates.values()]
 }
 
 // Explicit Vertex audio dimensions verified against the Standard, Priority and

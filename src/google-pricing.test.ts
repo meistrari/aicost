@@ -127,7 +127,6 @@ describe('Google backend and endpoint prices', () => {
 
     for (const [model, input, output, cache] of [
         ['gemini-3.5-flash', 1.5, 9, 0.15],
-        ['gemini-3.7-flash', 0.75, 3.75, 0.075],
     ] as const) {
         it(`prices ${model} direct API standard usage from published billing SKUs`, async () => {
             const cost = await calculateCost({ ...request, provider: 'gemini-api', model })
@@ -145,11 +144,14 @@ describe('Google backend and endpoint prices', () => {
         })
     }
 
-    it('retains the distinct Gemini 3.7 Flex audio cache SKU in mixed usage', async () => {
-        const cost = await calculateCost({ ...request, provider: 'gemini-api', model: 'gemini-3.7-flash', serviceTier: 'flex', usageMetadata: mixedAudioUsage })
-        expect(cost.inputCost).toBeCloseTo(600 * 0.375 / 1e6, 12)
-        expect(cost.cacheReadInputCost).toBeCloseTo((100 * 0.0375 + 300 * 0.075) / 1e6, 12)
-        expect(cost.outputCost).toBeCloseTo(30 * 1.875 / 1e6, 12)
+    it('combines current Gemini 3.7 text prices with verified Flex audio SKUs', async () => {
+        const base = { ...request, provider: 'gemini-api' as const, model: 'gemini-3.7-flash' as const }
+        const flex = (await getModelInfo(base))?.tokenPricing?.find(t => t.serviceTier === 'flex')
+        const cost = await calculateCost({ ...base, serviceTier: 'flex', usageMetadata: mixedAudioUsage })
+        expect(cost.inputCost).toBeCloseTo(100 * flex!.inputCost! + 500 * 0.375e-6, 12)
+        expect(cost.cacheReadInputCost).toBeCloseTo(100 * flex!.cacheReadInputCost! + 300 * 0.075e-6, 12)
+        expect(cost.outputCost).toBeCloseTo(30 * flex!.outputCost!, 12)
+        await expect(calculateCost({ ...base, serviceTier: 'batch' })).rejects.toThrow('Missing cache read rate')
     })
 
     it('retains standard cache prices in discounted direct Gemini long-context requests', async () => {
@@ -192,11 +194,19 @@ describe('Google backend and endpoint prices', () => {
         expect(await calculateCost({ ...base, serviceTier: 'standard', usageMetadata: { serviceTier: 'PRIORITY' } }).then(() => null, (error: Error) => error.message)).toContain('Conflicting')
     })
 
-    it('stops expired introductory prices while allowing an original pre-expiry request timestamp', async () => {
+    it('keeps the current Flash rates usable across January until the catalog refreshes', async () => {
+        for (const provider of ['gemini-api', 'vertex-ai'] as const) {
+            for (const model of ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash'] as const) {
+                const base = { ...request, provider, model }
+                const before = await calculateCost({ ...base, pricingDate: '2026-12-31T23:59:59Z' })
+                expect(before.inputCost).toBeGreaterThan(0)
+                expect(await calculateCost({ ...base, pricingDate: '2027-01-01T00:00:00Z' })).toEqual(before)
+            }
+        }
+    })
+
+    it('rejects invalid pricing dates', async () => {
         const base = { ...request, provider: 'gemini-api', model: 'gemini-3.8-flash' }
-        expect(await calculateCost({ ...base, pricingDate: '2027-01-01T00:00:00Z' }).then(() => null, (error: Error) => error.message)).toContain('Expired pricing')
-        const cost = await calculateCost({ ...base, pricingDate: '2026-12-31T23:59:59Z' })
-        expect(cost.inputCost).toBeCloseTo(0.00075, 12)
         expect(await calculateCost({ ...base, pricingDate: 'invalid' }).then(() => null, (error: Error) => error.message)).toContain('Invalid pricing date')
     })
 })

@@ -58,6 +58,30 @@ describe('manual model additions', () => {
         expect(mergeAdditionalModels({}).typesafe?.[0]?.outputCost).toBe(0)
     })
 
+    it('refreshes Flash prices on both providers without dropping the Gemini 3.7 audio SKUs', () => {
+        for (const price of [0.75e-6, 1.5e-6]) {
+            for (const name of ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash']) {
+                const raw = {
+                    mode: 'chat' as const, input_cost_per_token: price, output_cost_per_token: price * 5,
+                    tokenPricing: ['batch', 'flex', 'priority'].map(serviceTier => ({ serviceTier, aboveInputTokens: 0, inputCost: price / 2 })),
+                }
+                const catalog = mergeAdditionalModels(buildModelPerProvider({
+                    [name]: { ...raw, litellm_provider: 'vertex_ai-language-models' },
+                    [`gemini/${name}`]: { ...raw, litellm_provider: 'gemini' },
+                }))
+                for (const provider of ['gemini-api', 'vertex-ai']) {
+                    const flash = catalog[provider]?.find(m => m.name === name)
+                    expect(flash?.pricingValidUntil).toBeUndefined()
+                    expect(flash?.inputCost).toBe(price)
+                    expect(flash?.outputCost).toBe(price * 5)
+                    expect(flash?.tokenPricing?.find(t => t.serviceTier === 'flex')?.inputCost).toBe(price / 2)
+                    if (provider === 'gemini-api' && name === 'gemini-3.7-flash')
+                        expect(flash?.tokenPricing?.find(t => t.serviceTier === 'flex')?.cacheReadAudioCost).toBe(0.075e-6)
+                }
+            }
+        }
+    })
+
     it('refreshes Argon aliases from upstream prices without manual overrides', () => {
         for (const price of [0.000004, 0.000008]) {
             const upstream = buildModelPerProvider({
