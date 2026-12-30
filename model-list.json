@@ -54486,6 +54486,22 @@
             "priceTier": 1
         }
     ],
+    "gnani": [
+        {
+            "maxTokens": null,
+            "name": "gnani/evon-v3.5",
+            "type": "chat",
+            "inputCost": 1.5055523e-7,
+            "inputCostUnit": "token",
+            "outputCost": 5.9146698e-7,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 4.301578e-8,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 1
+        }
+    ],
     "fal_ai": [
         {
             "maxTokens": null,
