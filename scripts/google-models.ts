@@ -136,9 +136,7 @@ export const vertexNonGlobalMultipliers: Record<string, number> = {
     'gemini-2.5-flash-lite': 1,
 }
 
-// LiteLLM omits the audio dimensions required by published SDKs. Keep the
-// verified Gemini API SKUs only where missing (Flex audio cache 791B-DB56-1F3D).
-export function gemini37Tiers(tiers: TokenPricingTier[] = []): TokenPricingTier[] {
+export function applyGemini37AudioAndBatchCacheRules(tiers: TokenPricingTier[] = []): TokenPricingTier[] {
     const audio: TokenPricingTier[] = [
         { serviceTier: 'standard', aboveInputTokens: 0, inputAudioCost: 0.75e-6, cacheReadAudioCost: 0.075e-6 },
         { serviceTier: 'batch', aboveInputTokens: 0, inputAudioCost: 0.375e-6 },

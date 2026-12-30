@@ -2,7 +2,7 @@ import { extractTokenPricing } from '../src/token-pricing'
 import type { TokenPricingTier } from '../src/token-pricing'
 import { join } from 'node:path'
 import { additionalModels } from './additional-models'
-import { gemini37Tiers, geminiApiModels, vertexAudioPricing, vertexNonGlobalMultipliers } from './google-models'
+import { applyGemini37AudioAndBatchCacheRules, geminiApiModels, vertexAudioPricing, vertexNonGlobalMultipliers } from './google-models'
 
 type ModelMode = 'chat' | 'completion' | 'embedding' | 'responses'
 type InputCostUnit = 'token' | 'request' | 'pixel' | null
@@ -320,7 +320,7 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
         geminiModels.set(model.name, model)
     const flash37 = geminiModels.get('gemini-3.7-flash')
     if (flash37)
-        geminiModels.set(flash37.name, { ...flash37, tokenPricing: gemini37Tiers(flash37.tokenPricing) })
+        geminiModels.set(flash37.name, { ...flash37, tokenPricing: applyGemini37AudioAndBatchCacheRules(flash37.tokenPricing) })
     result['gemini-api'] = [...geminiModels.values()]
     const vertexModels = new Map((result['vertex-ai'] ?? []).map(model => [model.name, model]))
     for (const model of result.vertex_ai ?? []) {
@@ -380,10 +380,8 @@ export function createModelListFileContent(modelPerProvider: Record<string, Inde
     return modelListFileContent
 }
 
-async function main(): Promise<void> {
-    const modelIndex = await fetchModelIndex()
-    const modelPerProvider = mergeAdditionalModels(buildModelPerProvider(modelIndex))
-    // A partial refresh must not replace the last working Flash prices.
+export function checkFlashPricing(modelPerProvider: Record<string, IndexedModel[]>, now = Date.now()) {
+    const stale: string[] = []
     for (const provider of ['gemini-api', 'vertex-ai']) {
         for (const name of flashNames) {
             const rate = modelPerProvider[provider]?.find(m => m.name === name)
@@ -391,8 +389,19 @@ async function main(): Promise<void> {
                 rate?.tokenPricing?.find(t => t.serviceTier === service && t.aboveInputTokens === 0))
             if ([rate, ...tiers].some(t => (t?.inputCost ?? 0) <= 0 || (t?.outputCost ?? 0) <= 0))
                 throw new Error(`Incomplete Flash pricing for ${provider}/${name}`)
+            if (rate?.inputCost === 0.75e-6 || rate?.outputCost === 3.75e-6)
+                stale.push(`${provider}/${name}`)
         }
     }
+    const warningFrom = Date.parse('2027-01-01T00:00:00Z') + 24 * 60 * 60 * 1000
+    if (stale.length && now >= warningFrom)
+        console.warn(`::warning::Flash standard pricing still uses promotional input ($0.75/M) or output ($3.75/M) after 24h: ${stale.join(', ')}`)
+}
+
+async function main(): Promise<void> {
+    const modelIndex = await fetchModelIndex()
+    const modelPerProvider = mergeAdditionalModels(buildModelPerProvider(modelIndex))
+    checkFlashPricing(modelPerProvider)
     const modelPerProviderContent = JSON.stringify(modelPerProvider, null, 4)
     const modelListFileContent = createModelListFileContent(modelPerProvider)
 

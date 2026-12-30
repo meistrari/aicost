@@ -1,6 +1,6 @@
-import { describe, expect, it } from 'bun:test'
+import { describe, expect, it, spyOn } from 'bun:test'
 import { AICostModelList } from '../src/model-list'
-import { buildModelPerProvider, createModelListFileContent, mergeAdditionalModels } from './index-model-info'
+import { buildModelPerProvider, checkFlashPricing, createModelListFileContent, mergeAdditionalModels } from './index-model-info'
 
 describe('manual model additions', () => {
     it('restores verified Vertex audio dimensions without erasing text prices or duplicating tiers', () => {
@@ -105,4 +105,34 @@ describe('manual model additions', () => {
         expect(generated).toContain('"typesafe"')
         expect(generated).toContain('"jev-1.13.0"')
     })
+})
+
+it('warns once per run only for Flash routes still on introductory rates after 24 hours', async () => {
+    const catalog = await Bun.file(new URL('../model-list.json', import.meta.url)).json() as ReturnType<typeof buildModelPerProvider>
+    const routes = ['gemini-api', 'vertex-ai'].flatMap(provider =>
+        catalog[provider]!.filter(m => /^gemini-3\.[678]-flash$/.test(m.name)))
+    expect(routes).toHaveLength(6)
+    for (const m of routes)
+        Object.assign(m, { inputCost: 0.75e-6, outputCost: 3.75e-6 })
+    const warn = spyOn(console, 'warn').mockImplementation(() => {})
+    try {
+        const afterDay = Date.parse('2027-01-02T00:00:00Z')
+        checkFlashPricing(catalog, afterDay - 1)
+        expect(warn).not.toHaveBeenCalled()
+        checkFlashPricing(catalog, afterDay)
+        expect(warn).toHaveBeenCalledTimes(1)
+        expect(warn.mock.calls[0]?.[0].match(/gemini-3\.[678]-flash/g)).toHaveLength(6)
+        for (const m of routes)
+            Object.assign(m, { inputCost: 1.5e-6, outputCost: 7.5e-6 })
+        checkFlashPricing(catalog, afterDay)
+        expect(warn).toHaveBeenCalledTimes(1)
+        routes[0]!.outputCost = 3.75e-6
+        checkFlashPricing(catalog, afterDay)
+        expect(warn.mock.calls[1]?.[0]).toEndWith(`gemini-api/${routes[0]!.name}`)
+        routes[0]!.inputCost = null
+        expect(() => checkFlashPricing(catalog, afterDay)).toThrow('Incomplete Flash pricing')
+    }
+    finally {
+        warn.mockRestore()
+    }
 })
