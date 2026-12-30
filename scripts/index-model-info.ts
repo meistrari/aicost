@@ -321,7 +321,7 @@ export function mergeAdditionalModels(models: Record<string, IndexedModel[]>): R
         geminiModels.set(model.name, model)
     const flash37 = geminiModels.get('gemini-3.7-flash')
     if (flash37)
-        geminiModels.set(flash37.name, { ...flash37, tokenPricing: applyGemini37AudioAndBatchCacheRules(flash37.tokenPricing) })
+        geminiModels.set(flash37.name, { ...flash37, tokenPricing: applyGemini37AudioAndBatchCacheRules(flash37) })
     result['gemini-api'] = [...geminiModels.values()]
     const vertexModels = new Map((result['vertex-ai'] ?? []).map(model => [model.name, model]))
     for (const model of result.vertex_ai ?? []) {
@@ -385,10 +385,14 @@ export function validateFlashPricing(modelPerProvider: Record<string, IndexedMod
     for (const provider of ['gemini-api', 'vertex-ai']) {
         for (const name of flashNames) {
             const rate = modelPerProvider[provider]?.find(m => m.name === name)
-            const tiers = ['batch', 'flex', 'priority'].map(service =>
-                rate?.tokenPricing?.find(t => t.serviceTier === service && t.aboveInputTokens === 0))
-            if ([rate, ...tiers].some(t => (t?.inputCost ?? 0) <= 0 || (t?.outputCost ?? 0) <= 0))
-                throw new Error(`Incomplete Flash pricing for ${provider}/${name}`)
+            for (const service of ['standard', 'batch', 'flex', 'priority']) {
+                const tier = service === 'standard' ? rate : rate?.tokenPricing?.find(t => t.serviceTier === service && t.aboveInputTokens === 0)
+                if ((tier?.inputCost ?? 0) <= 0 || (tier?.outputCost ?? 0) <= 0)
+                    throw new Error(`Incomplete Flash pricing for ${provider}/${name} (${service})`)
+                const unpricedBatch = provider === 'gemini-api' && name === 'gemini-3.7-flash' && service === 'batch'
+                if (!unpricedBatch && (tier?.cacheReadInputCost ?? 0) <= 0)
+                    throw new Error(`Missing cache pricing for ${provider}/${name} (${service})`)
+            }
         }
     }
 }

@@ -138,23 +138,31 @@ export const vertexNonGlobalMultipliers: Record<string, number> = {
     'gemini-2.5-flash-lite': 1,
 }
 
-export function applyGemini37AudioAndBatchCacheRules(tiers: TokenPricingTier[] = []): TokenPricingTier[] {
-    const audio: TokenPricingTier[] = [
-        { serviceTier: 'standard', aboveInputTokens: 0, inputAudioCost: 0.75e-6, cacheReadAudioCost: 0.075e-6 },
-        { serviceTier: 'batch', aboveInputTokens: 0, inputAudioCost: 0.375e-6 },
-        { serviceTier: 'flex', aboveInputTokens: 0, inputAudioCost: 0.375e-6, cacheReadAudioCost: 0.075e-6 },
-        { serviceTier: 'priority', aboveInputTokens: 0, inputAudioCost: 1.35e-6, cacheReadAudioCost: 0.135e-6 },
-    ]
-    const rates = new Map(audio.map(t => [`${t.serviceTier}:${t.aboveInputTokens}`, t]))
-    for (const tier of tiers) {
-        const key = `${tier.serviceTier}:${tier.aboveInputTokens}`
-        const merged = { ...rates.get(key), ...tier }
-        // No verified direct API Batch cache SKU.
-        if (tier.serviceTier === 'batch')
-            delete merged.cacheReadInputCost
-        rates.set(key, merged)
-    }
-    return [...rates.values()]
+export function applyGemini37AudioAndBatchCacheRules(model: {
+    inputCost: number | null
+    cacheReadInputCost: number | null
+    tokenPricing?: TokenPricingTier[]
+}): TokenPricingTier[] {
+    const tiers = [...(model.tokenPricing ?? [])]
+    if (!tiers.some(t => t.serviceTier === 'standard' && t.aboveInputTokens === 0))
+        tiers.unshift({ serviceTier: 'standard', aboveInputTokens: 0 })
+
+    return tiers.map(({ serviceTier, aboveInputTokens, ...rates }) => {
+        const standard = serviceTier === 'standard'
+        const input = rates.inputCost ?? (standard ? model.inputCost : undefined)
+        const cache = rates.cacheReadInputCost ?? (standard ? model.cacheReadInputCost : undefined)
+        if (serviceTier === 'batch')
+            delete rates.cacheReadInputCost
+        // Gemini API SKU 791B-DB56-1F3D priced promotional Flex audio cache separately.
+        const audioCache = serviceTier === 'flex' && cache === 0.0375e-6 ? 0.075e-6 : cache
+        return {
+            serviceTier,
+            aboveInputTokens,
+            inputAudioCost: input,
+            cacheReadAudioCost: serviceTier === 'batch' ? undefined : audioCache ?? undefined,
+            ...rates,
+        }
+    })
 }
 
 // Explicit Vertex audio dimensions verified against the Standard, Priority and

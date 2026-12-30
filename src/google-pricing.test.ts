@@ -148,9 +148,11 @@ describe('Google backend and endpoint prices', () => {
         const base = { ...request, provider: 'gemini-api' as const, model: 'gemini-3.7-flash' as const }
         const flex = (await getModelInfo(base))?.tokenPricing?.find(t => t.serviceTier === 'flex')
         const cost = await calculateCost({ ...base, serviceTier: 'flex', usageMetadata: mixedAudioUsage })
-        expect(cost.inputCost).toBeCloseTo(100 * flex!.inputCost! + 500 * 0.375e-6, 12)
-        expect(cost.cacheReadInputCost).toBeCloseTo(100 * flex!.cacheReadInputCost! + 300 * 0.075e-6, 12)
-        expect(cost.outputCost).toBeCloseTo(30 * flex!.outputCost!, 12)
+        if (!flex?.inputCost || !flex.inputAudioCost || !flex.cacheReadInputCost || !flex.cacheReadAudioCost || !flex.outputCost)
+            throw new Error('Incomplete Flex pricing')
+        expect(cost.inputCost).toBeCloseTo(100 * flex.inputCost + 500 * flex.inputAudioCost, 12)
+        expect(cost.cacheReadInputCost).toBeCloseTo(100 * flex.cacheReadInputCost + 300 * flex.cacheReadAudioCost, 12)
+        expect(cost.outputCost).toBeCloseTo(30 * flex.outputCost, 12)
         await expect(calculateCost({ ...base, serviceTier: 'batch' })).rejects.toThrow('Missing cache read rate')
     })
 

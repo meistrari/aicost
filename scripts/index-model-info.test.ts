@@ -58,12 +58,12 @@ describe('manual model additions', () => {
         expect(mergeAdditionalModels({}).typesafe?.[0]?.outputCost).toBe(0)
     })
 
-    it('refreshes Flash prices on both providers without dropping the Gemini 3.7 audio SKUs', () => {
-        for (const price of [0.75e-6, 1.5e-6]) {
+    it('refreshes Flash prices on both providers including Gemini 3.7 audio', () => {
+        for (const [price, flexAudioCache] of [[0.75e-6, 0.075e-6], [1.5e-6, 0.075e-6], [2e-6, 0.1e-6]] as const) {
             for (const name of ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash']) {
                 const raw = {
-                    mode: 'chat' as const, input_cost_per_token: price, output_cost_per_token: price * 5,
-                    tokenPricing: ['batch', 'flex', 'priority'].map(serviceTier => ({ serviceTier, aboveInputTokens: 0, inputCost: price / 2 })),
+                    mode: 'chat' as const, input_cost_per_token: price, output_cost_per_token: price * 5, cache_read_input_token_cost: price / 10,
+                    tokenPricing: ['batch', 'flex', 'priority'].map(serviceTier => ({ serviceTier, aboveInputTokens: 0, inputCost: price / 2, cacheReadInputCost: price / 20 })),
                 }
                 const catalog = mergeAdditionalModels(buildModelPerProvider({
                     [name]: { ...raw, litellm_provider: 'vertex_ai-language-models' },
@@ -75,8 +75,14 @@ describe('manual model additions', () => {
                     expect(flash?.inputCost).toBe(price)
                     expect(flash?.outputCost).toBe(price * 5)
                     expect(flash?.tokenPricing?.find(t => t.serviceTier === 'flex')?.inputCost).toBe(price / 2)
-                    if (provider === 'gemini-api' && name === 'gemini-3.7-flash')
-                        expect(flash?.tokenPricing?.find(t => t.serviceTier === 'flex')?.cacheReadAudioCost).toBe(0.075e-6)
+                    if (provider === 'gemini-api' && name === 'gemini-3.7-flash') {
+                        const tiers = flash?.tokenPricing
+                        expect(tiers?.find(t => t.serviceTier === 'standard')).toMatchObject({ inputAudioCost: price, cacheReadAudioCost: price / 10 })
+                        for (const service of ['flex', 'batch', 'priority'])
+                            expect(tiers?.find(t => t.serviceTier === service)?.inputAudioCost).toBe(price / 2)
+                        expect(tiers?.find(t => t.serviceTier === 'flex')?.cacheReadAudioCost).toBe(flexAudioCache)
+                        expect(tiers?.find(t => t.serviceTier === 'priority')?.cacheReadAudioCost).toBe(price / 20)
+                    }
                 }
             }
         }
@@ -109,6 +115,41 @@ describe('manual model additions', () => {
 
 it('rejects incomplete Flash prices before replacing the catalog', () => {
     expect(() => validateFlashPricing({})).toThrow('Incomplete Flash pricing')
+})
+
+it('keeps explicit upstream audio prices over text defaults', () => {
+    const catalog = mergeAdditionalModels(buildModelPerProvider({
+        'gemini/gemini-3.7-flash': {
+            litellm_provider: 'gemini', mode: 'chat', input_cost_per_token: 1.5e-6,
+            tokenPricing: [{ serviceTier: 'standard', aboveInputTokens: 0, inputAudioCost: 2e-6, cacheReadAudioCost: 0.2e-6 }],
+        },
+    }))
+    const model = catalog['gemini-api']?.find(m => m.name === 'gemini-3.7-flash')
+    expect(model?.tokenPricing?.[0]).toMatchObject({ inputAudioCost: 2e-6, cacheReadAudioCost: 0.2e-6 })
+})
+
+it('requires positive Flash cache rates except Gemini API 3.7 Batch', async () => {
+    const catalog = await Bun.file(new URL('../model-list.json', import.meta.url)).json() as ReturnType<typeof buildModelPerProvider>
+    validateFlashPricing(catalog)
+    for (const provider of ['gemini-api', 'vertex-ai']) {
+        for (const name of ['gemini-3.6-flash', 'gemini-3.7-flash', 'gemini-3.8-flash']) {
+            const model = catalog[provider]?.find(m => m.name === name)
+            if (!model?.tokenPricing)
+                throw new Error(`Missing tiers for ${provider}/${name}`)
+            for (const rate of [model, ...model.tokenPricing.filter(t => t.serviceTier !== 'standard' && t.aboveInputTokens === 0)]) {
+                if (provider === 'gemini-api' && name === 'gemini-3.7-flash' && 'serviceTier' in rate && rate.serviceTier === 'batch') {
+                    expect(rate.cacheReadInputCost).toBeUndefined()
+                    continue
+                }
+                const original = rate.cacheReadInputCost
+                delete rate.cacheReadInputCost
+                expect(() => validateFlashPricing(catalog)).toThrow('cache')
+                rate.cacheReadInputCost = 0
+                expect(() => validateFlashPricing(catalog)).toThrow('cache')
+                rate.cacheReadInputCost = original
+            }
+        }
+    }
 })
 
 it('tracks unchanged rates across refreshes without restoring a blocking expiry', () => {
