@@ -32,6 +32,7 @@ export type RawModel = {
 type RawModelIndex = Record<string, RawModel>
 
 type IndexedModel = {
+    promotion?: { endsAt: string, unchanged: ('input' | 'output')[] }
     nonGlobalCostMultiplier?: number
     pricingValidUntil?: string
     tokenPricing?: TokenPricingTier[]
@@ -380,8 +381,7 @@ export function createModelListFileContent(modelPerProvider: Record<string, Inde
     return modelListFileContent
 }
 
-export function checkFlashPricing(modelPerProvider: Record<string, IndexedModel[]>, now = Date.now()) {
-    const stale: string[] = []
+export function validateFlashPricing(modelPerProvider: Record<string, IndexedModel[]>) {
     for (const provider of ['gemini-api', 'vertex-ai']) {
         for (const name of flashNames) {
             const rate = modelPerProvider[provider]?.find(m => m.name === name)
@@ -389,19 +389,43 @@ export function checkFlashPricing(modelPerProvider: Record<string, IndexedModel[
                 rate?.tokenPricing?.find(t => t.serviceTier === service && t.aboveInputTokens === 0))
             if ([rate, ...tiers].some(t => (t?.inputCost ?? 0) <= 0 || (t?.outputCost ?? 0) <= 0))
                 throw new Error(`Incomplete Flash pricing for ${provider}/${name}`)
-            if (rate?.inputCost === 0.75e-6 || rate?.outputCost === 3.75e-6)
-                stale.push(`${provider}/${name}`)
         }
     }
-    const warningFrom = Date.parse('2027-01-01T00:00:00Z') + 24 * 60 * 60 * 1000
-    if (stale.length && now >= warningFrom)
-        console.warn(`::warning::Flash standard pricing still uses promotional input ($0.75/M) or output ($3.75/M) after 24h: ${stale.join(', ')}`)
+}
+
+export function trackPromotions(previous: Record<string, IndexedModel[]>, current: Record<string, IndexedModel[]>, now = Date.now()) {
+    const stale: string[] = []
+    for (const [provider, models] of Object.entries(previous)) {
+        for (const old of models) {
+            const endsAt = old.pricingValidUntil ?? old.promotion?.endsAt
+            if (!endsAt)
+                continue
+            const model = current[provider]?.find(m => m.name === old.name)
+            if (!model || (model.pricingValidUntil && model.pricingValidUntil !== endsAt))
+                continue
+            const tracked = old.promotion?.unchanged ?? (['input', 'output'] as const)
+            const unchanged = tracked.filter(key =>
+                old[`${key}Cost`] != null && model[`${key}Cost`] === old[`${key}Cost`]
+                && model[`${key}CostUnit`] === old[`${key}CostUnit`])
+            if (!unchanged.length)
+                continue
+            if (!model.pricingValidUntil)
+                model.promotion = { endsAt, unchanged }
+            if (now >= Date.parse(endsAt) + 24 * 60 * 60 * 1000)
+                stale.push(`${provider}/${model.name} (${unchanged.join(' and ')})`)
+        }
+    }
+    if (stale.length)
+        console.warn(`::warning::Promotion ended at least 24h ago. Prices still unchanged: ${stale.join(', ').replaceAll('%', '%25').replace(/[\r\n]/g, ' ')}`)
 }
 
 async function main(): Promise<void> {
     const modelIndex = await fetchModelIndex()
     const modelPerProvider = mergeAdditionalModels(buildModelPerProvider(modelIndex))
-    checkFlashPricing(modelPerProvider)
+    validateFlashPricing(modelPerProvider)
+    const previous = Bun.file(MODEL_LIST_JSON_PATH)
+    if (await previous.exists())
+        trackPromotions(await previous.json(), modelPerProvider)
     const modelPerProviderContent = JSON.stringify(modelPerProvider, null, 4)
     const modelListFileContent = createModelListFileContent(modelPerProvider)
 

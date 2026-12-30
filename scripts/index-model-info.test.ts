@@ -1,6 +1,6 @@
 import { describe, expect, it, spyOn } from 'bun:test'
 import { AICostModelList } from '../src/model-list'
-import { buildModelPerProvider, checkFlashPricing, createModelListFileContent, mergeAdditionalModels } from './index-model-info'
+import { buildModelPerProvider, createModelListFileContent, mergeAdditionalModels, trackPromotions, validateFlashPricing } from './index-model-info'
 
 describe('manual model additions', () => {
     it('restores verified Vertex audio dimensions without erasing text prices or duplicating tiers', () => {
@@ -107,30 +107,29 @@ describe('manual model additions', () => {
     })
 })
 
-it('warns once per run only for Flash routes still on introductory rates after 24 hours', async () => {
-    const catalog = await Bun.file(new URL('../model-list.json', import.meta.url)).json() as ReturnType<typeof buildModelPerProvider>
-    const routes = ['gemini-api', 'vertex-ai'].flatMap(provider =>
-        catalog[provider]!.filter(m => /^gemini-3\.[678]-flash$/.test(m.name)))
-    expect(routes).toHaveLength(6)
-    for (const m of routes)
-        Object.assign(m, { inputCost: 0.75e-6, outputCost: 3.75e-6 })
+it('rejects incomplete Flash prices before replacing the catalog', () => {
+    expect(() => validateFlashPricing({})).toThrow('Incomplete Flash pricing')
+})
+
+it('tracks unchanged rates across refreshes without restoring a blocking expiry', () => {
+    const raw = { litellm_provider: 'other', mode: 'chat' as const, input_cost_per_token: 2e-6, output_cost_per_token: 6e-6 }
+    const promo = { ...raw, pricingValidUntil: '2028-04-01T00:00:00Z' }
+    const original = buildModelPerProvider({ first: promo, second: promo, unrelated: raw })
+    const before = buildModelPerProvider({ first: raw, second: raw, unrelated: raw })
+    const partial = buildModelPerProvider({ first: raw, second: { ...raw, input_cost_per_token: 4e-6 }, unrelated: raw })
+    const updated = { ...raw, input_cost_per_token: 4e-6, output_cost_per_token: 12e-6 }
+    const next = buildModelPerProvider({ first: updated, second: updated })
+    const afterDay = Date.parse('2028-04-02T00:00:00Z')
     const warn = spyOn(console, 'warn').mockImplementation(() => {})
     try {
-        const afterDay = Date.parse('2027-01-02T00:00:00Z')
-        checkFlashPricing(catalog, afterDay - 1)
+        trackPromotions(original, before, afterDay - 1)
         expect(warn).not.toHaveBeenCalled()
-        checkFlashPricing(catalog, afterDay)
+        expect(before.other?.[0]?.pricingValidUntil).toBeUndefined()
+        trackPromotions(before, partial, afterDay)
+        expect(warn).toHaveBeenCalledWith('::warning::Promotion ended at least 24h ago. Prices still unchanged: other/first (input and output), other/second (output)')
+        trackPromotions(partial, next, afterDay + 1)
         expect(warn).toHaveBeenCalledTimes(1)
-        expect(warn.mock.calls[0]?.[0].match(/gemini-3\.[678]-flash/g)).toHaveLength(6)
-        for (const m of routes)
-            Object.assign(m, { inputCost: 1.5e-6, outputCost: 7.5e-6 })
-        checkFlashPricing(catalog, afterDay)
-        expect(warn).toHaveBeenCalledTimes(1)
-        routes[0]!.outputCost = 3.75e-6
-        checkFlashPricing(catalog, afterDay)
-        expect(warn.mock.calls[1]?.[0]).toEndWith(`gemini-api/${routes[0]!.name}`)
-        routes[0]!.inputCost = null
-        expect(() => checkFlashPricing(catalog, afterDay)).toThrow('Incomplete Flash pricing')
+        expect(next.other?.every(m => !m.promotion)).toBe(true)
     }
     finally {
         warn.mockRestore()

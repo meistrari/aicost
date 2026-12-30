@@ -61447,7 +61447,14 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1
+            "nonGlobalCostMultiplier": 1.1,
+            "promotion": {
+                "endsAt": "2027-01-01T00:00:00Z",
+                "unchanged": [
+                    "input",
+                    "output"
+                ]
+            }
         },
         {
             "tokenPricing": [
@@ -61485,7 +61492,14 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1
+            "nonGlobalCostMultiplier": 1.1,
+            "promotion": {
+                "endsAt": "2027-01-01T00:00:00Z",
+                "unchanged": [
+                    "input",
+                    "output"
+                ]
+            }
         },
         {
             "tokenPricing": [
@@ -61523,7 +61537,14 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1
+            "nonGlobalCostMultiplier": 1.1,
+            "promotion": {
+                "endsAt": "2027-01-01T00:00:00Z",
+                "unchanged": [
+                    "input",
+                    "output"
+                ]
+            }
         },
         {
             "tokenPricing": [
@@ -110426,7 +110447,14 @@
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 3,
+            "promotion": {
+                "endsAt": "2027-01-01T00:00:00Z",
+                "unchanged": [
+                    "input",
+                    "output"
+                ]
+            }
         },
         {
             "tokenPricing": [
@@ -110473,7 +110501,14 @@
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 3,
+            "promotion": {
+                "endsAt": "2027-01-01T00:00:00Z",
+                "unchanged": [
+                    "input",
+                    "output"
+                ]
+            }
         },
         {
             "tokenPricing": [
@@ -110510,7 +110545,14 @@
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3
+            "priceTier": 3,
+            "promotion": {
+                "endsAt": "2027-01-01T00:00:00Z",
+                "unchanged": [
+                    "input",
+                    "output"
+                ]
+            }
         },
         {
             "tokenPricing": [

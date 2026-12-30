@@ -22,6 +22,7 @@ function tier(rates: Rates, serviceTier: string, aboveInputTokens = 0): TokenPri
 function model(standard: Rates, discounted: Rates, priority: Rates, options?: {
     batch?: Rates
     long?: { standard: Rates, discounted: Rates, priority: Rates }
+    pricingValidUntil?: string
 }): RawModel {
     return {
         litellm_provider: 'gemini-api',
@@ -29,6 +30,7 @@ function model(standard: Rates, discounted: Rates, priority: Rates, options?: {
         input_cost_per_token: standard.input / 1e6,
         output_cost_per_token: standard.output / 1e6,
         cache_read_input_token_cost: standard.cache / 1e6,
+        pricingValidUntil: options?.pricingValidUntil,
         tokenPricing: [
             tier(standard, 'standard'),
             tier(options?.batch ?? discounted, 'batch'),
@@ -50,9 +52,9 @@ function model(standard: Rates, discounted: Rates, priority: Rates, options?: {
 // SKUs remain active. These tiers are verified against Gemini API service
 // AEFD-7695-64FA at https://cloud.google.com/skus (2026-10-30).
 // No separate Batch cache tariff was verified; do not borrow Flex's cache rate.
-function skuModel(standard: Rates, flex: Rates & { audio: number }, priority: Rates): RawModel {
+function skuModel(standard: Rates, flex: Rates & { audio: number }, priority: Rates, pricingValidUntil?: string): RawModel {
     return {
-        ...model(standard, flex, priority),
+        ...model(standard, flex, priority, { pricingValidUntil }),
         tokenPricing: [
             tier(standard, 'standard'),
             { serviceTier: 'batch', aboveInputTokens: 0, inputCost: flex.input / 1e6, outputCost: flex.output / 1e6, inputAudioCost: flex.audio / 1e6 },
