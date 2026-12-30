@@ -6,8 +6,7 @@
     "scripts": {
         "release": "bunx bumpp && npm publish",
         "build": "bunx unbuild",
-        "index": "bun run scripts/index-model-info.ts",
-        "prepare": "mise-en-place postinstall"
+        "index": "bun run scripts/index-model-info.ts"
     },
     "keywords": [],
     "author": "Henrique Cunha <henrique@meistrari.com>",
