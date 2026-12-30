@@ -60465,6 +60465,20 @@
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+            "type": "chat",
+            "inputCost": 0.000003125,
+            "inputCostUnit": "token",
+            "outputCost": 0.000010625,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 3.75e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         }
     ],
     "friendliai": [
