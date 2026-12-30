@@ -1,6 +1,6 @@
 import { describe, expect, it, spyOn } from 'bun:test'
 import { AICostModelList } from '../src/model-list'
-import { buildModelPerProvider, createModelListFileContent, mergeAdditionalModels, trackPromotions, validateFlashPricing } from './index-model-info'
+import { buildModelPerProvider, createModelListFileContent, mergeAdditionalModels, parsePreviousCatalog, trackPromotions, validateFlashPricing } from './index-model-info'
 
 describe('manual model additions', () => {
     it('restores verified Vertex audio dimensions without erasing text prices or duplicating tiers', () => {
@@ -175,4 +175,57 @@ it('tracks unchanged rates across refreshes without restoring a blocking expiry'
     finally {
         warn.mockRestore()
     }
+})
+
+describe('promotion history', () => {
+    const expiry = '2028-04-01T00:00:00Z'
+    const afterDay = Date.parse('2028-04-02T00:00:00Z')
+    const raw = {
+        litellm_provider: 'other', mode: 'chat' as const, pricingValidUntil: expiry,
+        input_cost_per_token: 0.1 / 1e6, output_cost_per_token: 0.4 / 1e6,
+    }
+
+    it('explains how to recover a conflicted catalog without losing promotion history', () => {
+        expect(() => parsePreviousCatalog('<<<<<<< HEAD')).toThrow(/model-list.json.*restore.*main.*bun run index/i)
+    })
+
+    it('tracks equivalent per-million and per-token prices without hiding a real change', () => {
+        const before = buildModelPerProvider({ model: raw })
+        const current = buildModelPerProvider({ model: { ...raw, pricingValidUntil: undefined, input_cost_per_token: 1e-7, output_cost_per_token: 4e-7 } })
+        trackPromotions(before, current, Date.parse(expiry))
+        expect(current.other?.[0]?.promotion?.unchanged).toEqual(['input', 'output'])
+        const changed = buildModelPerProvider({ model: { ...raw, pricingValidUntil: undefined, input_cost_per_token: 1.000001e-7 } })
+        trackPromotions(current, changed, Date.parse(expiry))
+        expect(changed.other?.[0]?.promotion?.unchanged).toEqual(['output'])
+    })
+
+    it('does not restart tracking after a partial or full change with the same expiry', () => {
+        const partial = { ...raw, input_cost_per_token: 2e-7 }
+        const full = { ...partial, output_cost_per_token: 8e-7 }
+        const before = buildModelPerProvider({ a: raw, b: raw })
+        const changed = buildModelPerProvider({ a: partial, b: full })
+        const repeated = buildModelPerProvider({ a: partial, b: full })
+        trackPromotions(before, changed, Date.parse(expiry))
+        trackPromotions(changed, repeated, Date.parse(expiry))
+        expect(repeated.other?.map(m => m.promotion?.unchanged)).toEqual([['output'], []])
+        const released = buildModelPerProvider({ a: { ...partial, pricingValidUntil: undefined }, b: { ...full, pricingValidUntil: undefined } })
+        trackPromotions(repeated, released, Date.parse(expiry))
+        expect(released.other?.map(m => m.promotion?.unchanged)).toEqual([['output'], undefined])
+    })
+
+    it('reports missing models and stale rates in one warning without republishing missing entries', () => {
+        const previous = buildModelPerProvider({ missing: raw, stale: raw })
+        const current = buildModelPerProvider({ stale: raw })
+        const warn = spyOn(console, 'warn').mockImplementation(() => {})
+        try {
+            trackPromotions(previous, current, afterDay)
+            expect(warn).toHaveBeenCalledTimes(1)
+            expect(warn.mock.calls[0]?.[0]).toContain('other/missing')
+            expect(warn.mock.calls[0]?.[0]).toContain('other/stale')
+            expect(current.other?.map(m => m.name)).toEqual(['stale'])
+        }
+        finally {
+            warn.mockRestore()
+        }
+    })
 })

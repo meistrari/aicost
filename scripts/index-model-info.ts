@@ -397,39 +397,61 @@ export function validateFlashPricing(modelPerProvider: Record<string, IndexedMod
     }
 }
 
+function samePrice(a: number | null, b: number | null) {
+    return a != null && b != null && Math.abs(a - b) <= Number.EPSILON * Math.max(Math.abs(a), Math.abs(b))
+}
+
 export function trackPromotions(previous: Record<string, IndexedModel[]>, current: Record<string, IndexedModel[]>, now = Date.now()) {
     const stale: string[] = []
+    const missing: string[] = []
     for (const [provider, models] of Object.entries(previous)) {
         for (const old of models) {
             const endsAt = old.pricingValidUntil ?? old.promotion?.endsAt
             if (!endsAt)
                 continue
-            const model = current[provider]?.find(m => m.name === old.name)
-            if (!model || (model.pricingValidUntil && model.pricingValidUntil !== endsAt))
-                continue
             const tracked = old.promotion?.unchanged ?? (['input', 'output'] as const)
-            const unchanged = tracked.filter(key =>
-                old[`${key}Cost`] != null && model[`${key}Cost`] === old[`${key}Cost`]
-                && model[`${key}CostUnit`] === old[`${key}CostUnit`])
-            if (!unchanged.length)
+            const model = current[provider]?.find(m => m.name === old.name)
+            if (!model) {
+                if (tracked.length)
+                    missing.push(`${provider}/${old.name}`)
                 continue
-            if (!model.pricingValidUntil)
+            }
+            if (model.pricingValidUntil && model.pricingValidUntil !== endsAt)
+                continue
+            const unchanged = tracked.filter(key =>
+                samePrice(old[`${key}Cost`], model[`${key}Cost`])
+                && model[`${key}CostUnit`] === old[`${key}CostUnit`])
+            if (unchanged.length || model.pricingValidUntil)
                 model.promotion = { endsAt, unchanged }
-            if (now >= Date.parse(endsAt) + 24 * 60 * 60 * 1000)
+            if (unchanged.length && now >= Date.parse(endsAt) + 24 * 60 * 60 * 1000)
                 stale.push(`${provider}/${model.name} (${unchanged.join(' and ')})`)
         }
     }
+    const warnings = []
     if (stale.length)
-        console.warn(`::warning::Promotion ended at least 24h ago. Prices still unchanged: ${stale.join(', ').replaceAll('%', '%25').replace(/[\r\n]/g, ' ')}`)
+        warnings.push(`Promotion ended at least 24h ago. Prices still unchanged: ${stale.join(', ')}`)
+    if (missing.length)
+        warnings.push(`Promotion tracking lost for missing models: ${missing.join(', ')}`)
+    if (warnings.length)
+        console.warn(`::warning::${warnings.join(' | ').replaceAll('%', '%25').replace(/[\r\n]/g, ' ')}`)
+}
+
+export function parsePreviousCatalog(text: string): Record<string, IndexedModel[]> {
+    try {
+        return JSON.parse(text)
+    }
+    catch {
+        throw new Error('Invalid model-list.json. Restore a valid copy from main to preserve promotion history, then rerun bun run index.')
+    }
 }
 
 async function main(): Promise<void> {
+    const file = Bun.file(MODEL_LIST_JSON_PATH)
+    const previous = await file.exists() ? parsePreviousCatalog(await file.text()) : {}
     const modelIndex = await fetchModelIndex()
     const modelPerProvider = mergeAdditionalModels(buildModelPerProvider(modelIndex))
     validateFlashPricing(modelPerProvider)
-    const previous = Bun.file(MODEL_LIST_JSON_PATH)
-    if (await previous.exists())
-        trackPromotions(await previous.json(), modelPerProvider)
+    trackPromotions(previous, modelPerProvider)
     const modelPerProviderContent = JSON.stringify(modelPerProvider, null, 4)
     const modelListFileContent = createModelListFileContent(modelPerProvider)
 
