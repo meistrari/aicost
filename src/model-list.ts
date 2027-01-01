@@ -1,5 +1,5 @@
-// Last updated: 2027-01-01T00:15:58.652Z
-// Next update: 2027-01-01T06:15:58.652Z
+// Last updated: 2027-01-01T06:09:49.852Z
+// Next update: 2027-01-01T12:09:49.852Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "gnani" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "opencode_go" | "opencode" | "typesafe"
 
@@ -6950,11 +6950,11 @@ const provider1 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 100000,
-                    "inputCost": 6e-7,
-                    "outputCost": 0.000003,
                     "cacheCreationInputCost": 7.5e-7,
                     "cacheCreationInputCost1h": 0.0000012,
-                    "cacheReadInputCost": 6e-8
+                    "cacheReadInputCost": 6e-8,
+                    "inputCost": 6e-7,
+                    "outputCost": 0.000003
                 }
             ],
             "maxTokens": null,
@@ -31660,10 +31660,10 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.00006
                 },
                 {
                     "serviceTier": "priority",
@@ -31676,24 +31676,24 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "azure/gpt-5.6",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -31701,28 +31701,28 @@ const provider4 = [
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.000005,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
                     "cacheCreationInputCost12h": 0.00001,
-                    "cacheCreationInputCost": 0.000005,
-                    "cacheReadInputCost": 4e-7,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheCreationInputCost": 0.00000625,
+                    "cacheReadInputCost": 5e-7,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.00006
                 },
                 {
                     "serviceTier": "priority",
@@ -31742,24 +31742,24 @@ const provider4 = [
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
                     "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "azure/gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -31767,28 +31767,28 @@ const provider4 = [
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.000005,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
                     "cacheCreationInputCost12h": 0.00001,
-                    "cacheCreationInputCost": 0.000005,
-                    "cacheReadInputCost": 4e-7,
-                    "inputCost": 0.000004,
-                    "outputCost": 0.000015
+                    "cacheCreationInputCost": 0.00000625,
+                    "cacheReadInputCost": 5e-7,
+                    "inputCost": 0.000005,
+                    "outputCost": 0.0000225
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.00006
                 },
                 {
                     "serviceTier": "priority",
@@ -31808,24 +31808,24 @@ const provider4 = [
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
                     "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00003
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.000045
                 }
             ],
             "maxTokens": null,
             "name": "azure/gpt-5.6-sol-2026-07-09",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -32736,10 +32736,10 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000044
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.000066
                 },
                 {
                     "serviceTier": "priority",
@@ -32752,22 +32752,22 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000033
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.0000495
                 }
             ],
             "maxTokens": null,
             "name": "azure/us/gpt-5.6",
             "type": "chat",
-            "inputCost": 0.0000044,
+            "inputCost": 0.0000055,
             "inputCostUnit": "token",
-            "outputCost": 0.000022,
+            "outputCost": 0.000033,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 5.5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000055,
+            "cacheCreationInputCost": 0.000006875,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -32776,10 +32776,10 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000044
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.000066
                 },
                 {
                     "serviceTier": "priority",
@@ -32792,22 +32792,22 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000033
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.0000495
                 }
             ],
             "maxTokens": null,
             "name": "azure/us/gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.0000044,
+            "inputCost": 0.0000055,
             "inputCostUnit": "token",
-            "outputCost": 0.000022,
+            "outputCost": 0.000033,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 5.5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000055,
+            "cacheCreationInputCost": 0.000006875,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -33007,10 +33007,10 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000044
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.000066
                 },
                 {
                     "serviceTier": "priority",
@@ -33023,22 +33023,22 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000033
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.0000495
                 }
             ],
             "maxTokens": null,
             "name": "azure/eu/gpt-5.6",
             "type": "chat",
-            "inputCost": 0.0000044,
+            "inputCost": 0.0000055,
             "inputCostUnit": "token",
-            "outputCost": 0.000022,
+            "outputCost": 0.000033,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 5.5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000055,
+            "cacheCreationInputCost": 0.000006875,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -33047,10 +33047,10 @@ const provider4 = [
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000044
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.000066
                 },
                 {
                     "serviceTier": "priority",
@@ -33063,22 +33063,22 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.000011,
-                    "cacheReadInputCost": 8.8e-7,
-                    "inputCost": 0.0000088,
-                    "outputCost": 0.000033
+                    "cacheCreationInputCost": 0.00001375,
+                    "cacheReadInputCost": 0.0000011,
+                    "inputCost": 0.000011,
+                    "outputCost": 0.0000495
                 }
             ],
             "maxTokens": null,
             "name": "azure/eu/gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.0000044,
+            "inputCost": 0.0000055,
             "inputCostUnit": "token",
-            "outputCost": 0.000022,
+            "outputCost": 0.000033,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4.4e-7,
+            "cacheReadInputCost": 5.5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.0000055,
+            "cacheCreationInputCost": 0.000006875,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -34863,22 +34863,22 @@ const provider4 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "cacheCreationInputCost": 0.00001375,
-                    "cacheReadInputCost": 0.0000011,
-                    "inputCost": 0.000011,
-                    "outputCost": 0.00004125
+                    "cacheCreationInputCost": 0.0000171875,
+                    "cacheReadInputCost": 0.000001375,
+                    "inputCost": 0.00001375,
+                    "outputCost": 0.000061875
                 }
             ],
             "maxTokens": null,
             "name": "azure/us-gov/gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.0000055,
+            "inputCost": 0.000006875,
             "inputCostUnit": "token",
-            "outputCost": 0.0000275,
+            "outputCost": 0.00004125,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 5.5e-7,
+            "cacheReadInputCost": 6.875e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000006875,
+            "cacheCreationInputCost": 0.00000859375,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 5
         },
@@ -37540,28 +37540,28 @@ const provider5 = [
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.000005,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.000004,
-                    "cacheReadInputCost": 4e-7,
-                    "cacheCreationInputCost": 0.000005,
-                    "outputCost": 0.000015,
+                    "inputCost": 0.000005,
+                    "cacheReadInputCost": 5e-7,
+                    "cacheCreationInputCost": 0.00000625,
+                    "outputCost": 0.0000225,
                     "cacheCreationInputCost12h": 0.00001
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.00006
                 },
                 {
                     "serviceTier": "priority",
@@ -37577,25 +37577,25 @@ const provider5 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.000008,
-                    "cacheReadInputCost": 8e-7,
-                    "cacheCreationInputCost": 0.00001,
-                    "outputCost": 0.00003,
+                    "inputCost": 0.00001,
+                    "cacheReadInputCost": 0.000001,
+                    "cacheCreationInputCost": 0.0000125,
+                    "outputCost": 0.000045,
                     "cacheCreationInputCost12h": 0.00002
                 }
             ],
             "maxTokens": null,
             "name": "azure_ai/gpt-5.6-sol",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -37603,28 +37603,28 @@ const provider5 = [
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.000005,
-                    "cacheCreationInputCost": 0.0000025,
-                    "cacheReadInputCost": 2e-7,
-                    "inputCost": 0.000002,
-                    "outputCost": 0.00001
+                    "cacheCreationInputCost": 0.000003125,
+                    "cacheReadInputCost": 2.5e-7,
+                    "inputCost": 0.0000025,
+                    "outputCost": 0.000015
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.000004,
-                    "cacheReadInputCost": 4e-7,
-                    "cacheCreationInputCost": 0.000005,
-                    "outputCost": 0.000015,
+                    "inputCost": 0.000005,
+                    "cacheReadInputCost": 5e-7,
+                    "cacheCreationInputCost": 0.00000625,
+                    "outputCost": 0.0000225,
                     "cacheCreationInputCost12h": 0.00001
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
                     "cacheCreationInputCost12h": 0.00002,
-                    "cacheCreationInputCost": 0.00001,
-                    "cacheReadInputCost": 8e-7,
-                    "inputCost": 0.000008,
-                    "outputCost": 0.00004
+                    "cacheCreationInputCost": 0.0000125,
+                    "cacheReadInputCost": 0.000001,
+                    "inputCost": 0.00001,
+                    "outputCost": 0.00006
                 },
                 {
                     "serviceTier": "priority",
@@ -37640,25 +37640,25 @@ const provider5 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 272000,
-                    "inputCost": 0.000008,
-                    "cacheReadInputCost": 8e-7,
-                    "cacheCreationInputCost": 0.00001,
-                    "outputCost": 0.00003,
+                    "inputCost": 0.00001,
+                    "cacheReadInputCost": 0.000001,
+                    "cacheCreationInputCost": 0.0000125,
+                    "outputCost": 0.000045,
                     "cacheCreationInputCost12h": 0.00002
                 }
             ],
             "maxTokens": null,
             "name": "azure_ai/gpt-5.6-sol-2026-07-09",
             "type": "chat",
-            "inputCost": 0.000004,
+            "inputCost": 0.000005,
             "inputCostUnit": "token",
-            "outputCost": 0.00002,
+            "outputCost": 0.00003,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 4e-7,
+            "cacheReadInputCost": 5e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 0.000005,
+            "cacheCreationInputCost": 0.00000625,
             "cacheCreationInputCostUnit": "token",
-            "priceTier": 4
+            "priceTier": 5
         },
         {
             "tokenPricing": [
@@ -62156,7 +62156,7 @@ const provider30 = [
             "inputCostUnit": "token",
             "outputCost": 6e-7,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 3e-9,
+            "cacheReadInputCost": 0,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -82696,9 +82696,9 @@ const provider75 = [
             "maxTokens": null,
             "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
             "type": "chat",
-            "inputCost": 7.5e-8,
+            "inputCost": 9e-8,
             "inputCostUnit": "token",
-            "outputCost": 3e-7,
+            "outputCost": 3.6e-7,
             "outputCostUnit": "token",
             "cacheReadInputCost": 1.5e-9,
             "cacheReadInputCostUnit": "token",
@@ -82719,6 +82719,20 @@ const provider75 = [
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 2
+        },
+        {
+            "maxTokens": null,
+            "name": "together_ai/moonshotai/Kimi-K3.1-Pro-spot",
+            "type": "chat",
+            "inputCost": 0.000001,
+            "inputCostUnit": "token",
+            "outputCost": 0.000005,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
         }
     ] as const
 
@@ -89673,6 +89687,43 @@ const provider92 = [
             "outputCostUnit": "token",
             "cacheReadInputCost": 5e-7,
             "cacheReadInputCostAbove200kTokens": 0.000001,
+            "cacheReadInputCostUnit": "token",
+            "cacheCreationInputCost": null,
+            "cacheCreationInputCostUnit": null,
+            "priceTier": 3
+        },
+        {
+            "tokenPricing": [
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 0,
+                    "cacheReadInputCost": 1e-7,
+                    "inputCost": 0.000001,
+                    "outputCost": 0.000003
+                },
+                {
+                    "serviceTier": "batch",
+                    "aboveInputTokens": 256000,
+                    "cacheReadInputCost": 2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000006
+                },
+                {
+                    "serviceTier": "standard",
+                    "aboveInputTokens": 256000,
+                    "cacheReadInputCost": 2e-7,
+                    "inputCost": 0.000002,
+                    "outputCost": 0.000006
+                }
+            ],
+            "maxTokens": null,
+            "name": "xai/grok-5-beta",
+            "type": "responses",
+            "inputCost": 0.000001,
+            "inputCostUnit": "token",
+            "outputCost": 0.000003,
+            "outputCostUnit": "token",
+            "cacheReadInputCost": 1e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
