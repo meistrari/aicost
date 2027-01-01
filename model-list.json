@@ -50234,22 +50234,22 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135002,
-                    "outputCost": 0.00000675003,
-                    "cacheReadInputCost": 1.3503e-7,
-                    "cacheCreationInputCost": 0.00000135002
+                    "cacheCreationInputCost": 0.00000270004,
+                    "cacheReadInputCost": 2.7006e-7,
+                    "inputCost": 0.00000270004,
+                    "outputCost": 0.00001350006
                 }
             ],
             "maxTokens": null,
             "name": "databricks/databricks-gemini-3-8-flash",
             "type": "chat",
-            "inputCost": 7.4998e-7,
+            "inputCost": 0.00000149996,
             "inputCostUnit": "token",
-            "outputCost": 0.00000374997,
+            "outputCost": 0.00000749994,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.497e-8,
+            "cacheReadInputCost": 1.4994e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 7.4998e-7,
+            "cacheCreationInputCost": 0.00000149996,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -50258,22 +50258,22 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135002,
-                    "outputCost": 0.00000675003,
-                    "cacheReadInputCost": 1.3503e-7,
-                    "cacheCreationInputCost": 0.00000135002
+                    "cacheCreationInputCost": 0.00000270004,
+                    "cacheReadInputCost": 2.7006e-7,
+                    "inputCost": 0.00000270004,
+                    "outputCost": 0.00001350006
                 }
             ],
             "maxTokens": null,
             "name": "databricks/databricks-gemini-3-7-flash",
             "type": "chat",
-            "inputCost": 7.4998e-7,
+            "inputCost": 0.00000149996,
             "inputCostUnit": "token",
-            "outputCost": 0.00000374997,
+            "outputCost": 0.00000749994,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.497e-8,
+            "cacheReadInputCost": 1.4994e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 7.4998e-7,
+            "cacheCreationInputCost": 0.00000149996,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -52598,22 +52598,22 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.00000135002,
-                    "cacheReadInputCost": 1.3503e-7,
-                    "inputCost": 0.00000135002,
-                    "outputCost": 0.00000675003
+                    "cacheCreationInputCost": 0.00000270004,
+                    "cacheReadInputCost": 2.7006e-7,
+                    "inputCost": 0.00000270004,
+                    "outputCost": 0.00001350006
                 }
             ],
             "maxTokens": null,
             "name": "databricks/system.ai.gemini-3-7-flash",
             "type": "chat",
-            "inputCost": 7.4998e-7,
+            "inputCost": 0.00000149996,
             "inputCostUnit": "token",
-            "outputCost": 0.00000374997,
+            "outputCost": 0.00000749994,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.497e-8,
+            "cacheReadInputCost": 1.4994e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 7.4998e-7,
+            "cacheCreationInputCost": 0.00000149996,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -52622,22 +52622,22 @@
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheCreationInputCost": 0.00000135002,
-                    "cacheReadInputCost": 1.3503e-7,
-                    "inputCost": 0.00000135002,
-                    "outputCost": 0.00000675003
+                    "cacheCreationInputCost": 0.00000270004,
+                    "cacheReadInputCost": 2.7006e-7,
+                    "inputCost": 0.00000270004,
+                    "outputCost": 0.00001350006
                 }
             ],
             "maxTokens": null,
             "name": "databricks/system.ai.gemini-3-8-flash",
             "type": "chat",
-            "inputCost": 7.4998e-7,
+            "inputCost": 0.00000149996,
             "inputCostUnit": "token",
-            "outputCost": 0.00000374997,
+            "outputCost": 0.00000749994,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.497e-8,
+            "cacheReadInputCost": 1.4994e-7,
             "cacheReadInputCostUnit": "token",
-            "cacheCreationInputCost": 7.4998e-7,
+            "cacheCreationInputCost": 0.00000149996,
             "cacheCreationInputCostUnit": "token",
             "priceTier": 3
         },
@@ -63061,135 +63061,114 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135,
+                    "cacheReadInputCost": 2.7e-7
                 }
             ],
             "maxTokens": null,
             "name": "gemini-3.6-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "promotion": {
-                "endsAt": "2027-01-01T00:00:00Z",
-                "unchanged": [
-                    "input",
-                    "output"
-                ]
-            }
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135,
+                    "cacheReadInputCost": 2.7e-7
                 }
             ],
             "maxTokens": null,
             "name": "gemini-3.7-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "promotion": {
-                "endsAt": "2027-01-01T00:00:00Z",
-                "unchanged": [
-                    "input",
-                    "output"
-                ]
-            }
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.35e-7,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675
+                    "cacheReadInputCost": 2.7e-7,
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135
                 }
             ],
             "maxTokens": null,
             "name": "gemini-3.8-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
             "priceTier": 3,
-            "nonGlobalCostMultiplier": 1.1,
-            "promotion": {
-                "endsAt": "2027-01-01T00:00:00Z",
-                "unchanged": [
-                    "input",
-                    "output"
-                ]
-            }
+            "nonGlobalCostMultiplier": 1.1
         },
         {
             "tokenPricing": [
@@ -63624,17 +63603,17 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 0.000001
+                    "inputAudioCost": 0.000002
                 }
             ],
             "maxTokens": null,
             "name": "gemini-robotics-er-2-preview",
             "type": "chat",
-            "inputCost": 0.000001,
+            "inputCost": 0.000002,
             "inputCostUnit": "token",
-            "outputCost": 0.000005,
+            "outputCost": 0.00001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -64309,33 +64288,33 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135,
+                    "cacheReadInputCost": 2.7e-7
                 }
             ],
             "maxTokens": null,
             "name": "vertex_ai/gemini-3.6-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -64346,33 +64325,33 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135,
+                    "cacheReadInputCost": 2.7e-7
                 }
             ],
             "maxTokens": null,
             "name": "vertex_ai/gemini-3.7-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -64383,33 +64362,33 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 1.35e-7,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675
+                    "cacheReadInputCost": 2.7e-7,
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135
                 }
             ],
             "maxTokens": null,
             "name": "vertex_ai/gemini-3.8-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -65044,17 +65023,17 @@
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 0.000001
+                    "inputAudioCost": 0.000002
                 }
             ],
             "maxTokens": null,
             "name": "vertex_ai/gemini-robotics-er-2-preview",
             "type": "chat",
-            "inputCost": 0.000001,
+            "inputCost": 0.000002,
             "inputCostUnit": "token",
-            "outputCost": 0.000005,
+            "outputCost": 0.00001,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 1e-7,
+            "cacheReadInputCost": 2e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -112169,44 +112148,37 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "cacheReadInputCost": 2.7e-7,
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135
                 }
             ],
             "maxTokens": null,
             "name": "gemini-3.6-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3,
-            "promotion": {
-                "endsAt": "2027-01-01T00:00:00Z",
-                "unchanged": [
-                    "input",
-                    "output"
-                ]
-            }
+            "priceTier": 3
         },
         {
             "tokenPricing": [
@@ -112267,44 +112239,37 @@
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "cacheReadInputCost": 2.7e-7,
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135
                 }
             ],
             "maxTokens": null,
             "name": "gemini-3.8-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3,
-            "promotion": {
-                "endsAt": "2027-01-01T00:00:00Z",
-                "unchanged": [
-                    "input",
-                    "output"
-                ]
-            }
+            "priceTier": 3
         },
         {
             "tokenPricing": [
