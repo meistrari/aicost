@@ -1,5 +1,5 @@
-// Last updated: 2027-01-02T00:13:05.329Z
-// Next update: 2027-01-02T06:13:05.329Z
+// Last updated: 2027-01-02T06:08:13.334Z
+// Next update: 2027-01-02T12:08:13.334Z
 
 export type AICostModelProvider = "abliteration" | "bedrock" | "bedrock_converse" | "anyscale" | "azure" | "azure_ai" | "azure_text" | "text-completion-openai" | "cerebras" | "nlp_cloud" | "anthropic" | "cloudflare" | "codestral" | "cohere" | "cohere_chat" | "coralbricks" | "openai" | "deepseek" | "cysuo" | "dashscope" | "qwencloud" | "qwen_ai_platform" | "databricks" | "deepinfra" | "volcengine" | "sail" | "gnani" | "fal_ai" | "featherless_ai" | "fireworks_ai-embedding-models" | "fireworks_ai" | "friendliai" | "vertex-ai" | "vertex_ai" | "github_copilot" | "chatgpt" | "gigachat" | "gmi" | "baseten" | "gradient_ai" | "lemonade" | "amazon_nova" | "groq" | "heroku" | "hostinger_router" | "hyperbolic" | "ai21" | "coreweave" | "crusoe" | "inception" | "inferenceapis" | "text-completion-inception" | "lambda_ai" | "meta" | "meta_llama" | "minimax" | "mistral" | "moonshot" | "morph" | "nscale" | "nebius" | "oci" | "ollama" | "ollama_chat" | "ovhcloud" | "perplexity" | "publicai" | "replicate" | "resetdata" | "nvidia_nim" | "sagemaker" | "sambanova" | "scx-ai" | "snowflake" | "text-completion-codestral" | "together_ai" | "v0" | "vispark" | "vercel_ai_gateway" | "vertex_ai-anthropic_models" | "vertex_ai-mistral_models" | "vertex_ai-deepseek_models" | "vertex_ai-ai21_models" | "vertex_ai-llama_models" | "vertex_ai-minimax_models" | "vertex_ai-moonshot_models" | "vertex_ai-zai_models" | "vertex_ai-openai_models" | "vertex_ai-qwen_models" | "voyage" | "wandb" | "watsonx" | "xai" | "zai" | "scaleway" | "novita" | "llamagate" | "libertai" | "sarvam" | "bedrock_mantle" | "tensormesh" | "streamlake" | "tencent" | "cognition" | "pinstripes" | "darkbloom" | "zerogpu" | "aihubmix" | "aiand" | "xiaomi_mimo" | "perplexity_orchestrator" | "prism" | "microsoft_365_copilot" | "scaledown" | "gemini-api" | "openinfer" | "oathbreaker" | "refuseless" | "clf_ai_gateway" | "kyma" | "bigmodel" | "empiriolabs" | "wally" | "openrouter" | "jina_ai" | "huawei_maas" | "lyceum" | "anthropic_google_cloud" | "opencode_go" | "opencode" | "typesafe"
 
@@ -112304,54 +112304,47 @@ const provider114 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 7.5e-7,
-                    "cacheReadAudioCost": 7.5e-8
+                    "inputAudioCost": 0.0000015,
+                    "cacheReadAudioCost": 1.5e-7
                 },
                 {
                     "serviceTier": "batch",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 3.75e-7,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "inputAudioCost": 7.5e-7,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "flex",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 3.75e-7,
+                    "inputAudioCost": 7.5e-7,
                     "cacheReadAudioCost": 7.5e-8,
-                    "cacheReadInputCost": 3.75e-8,
-                    "inputCost": 3.75e-7,
-                    "outputCost": 0.000001875
+                    "cacheReadInputCost": 7.5e-8,
+                    "inputCost": 7.5e-7,
+                    "outputCost": 0.00000375
                 },
                 {
                     "serviceTier": "priority",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 0.00000135,
-                    "cacheReadAudioCost": 1.35e-7,
-                    "inputCost": 0.00000135,
-                    "outputCost": 0.00000675,
-                    "cacheReadInputCost": 1.35e-7
+                    "inputAudioCost": 0.0000027,
+                    "cacheReadAudioCost": 2.7e-7,
+                    "inputCost": 0.0000027,
+                    "outputCost": 0.0000135,
+                    "cacheReadInputCost": 2.7e-7
                 }
             ],
             "maxTokens": null,
             "name": "gemini-3.7-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
-            "priceTier": 3,
-            "promotion": {
-                "endsAt": "2027-01-01T00:00:00Z",
-                "unchanged": [
-                    "input",
-                    "output"
-                ]
-            }
+            "priceTier": 3
         },
         {
             "tokenPricing": [
@@ -118649,17 +118642,17 @@ const provider129 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 7.5e-7
+                    "inputAudioCost": 0.0000015
                 }
             ],
             "maxTokens": null,
             "name": "opencode/gemini-3.6-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -118670,17 +118663,17 @@ const provider129 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 7.5e-7
+                    "inputAudioCost": 0.0000015
                 }
             ],
             "maxTokens": null,
             "name": "opencode/gemini-3.7-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
@@ -118699,17 +118692,17 @@ const provider129 = [
                 {
                     "serviceTier": "standard",
                     "aboveInputTokens": 0,
-                    "inputAudioCost": 7.5e-7
+                    "inputAudioCost": 0.0000015
                 }
             ],
             "maxTokens": null,
             "name": "opencode/gemini-3.8-flash",
             "type": "chat",
-            "inputCost": 7.5e-7,
+            "inputCost": 0.0000015,
             "inputCostUnit": "token",
-            "outputCost": 0.00000375,
+            "outputCost": 0.0000075,
             "outputCostUnit": "token",
-            "cacheReadInputCost": 7.5e-8,
+            "cacheReadInputCost": 1.5e-7,
             "cacheReadInputCostUnit": "token",
             "cacheCreationInputCost": null,
             "cacheCreationInputCostUnit": null,
